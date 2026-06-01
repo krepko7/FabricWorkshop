@@ -1,0 +1,2001 @@
+SalesKey,DateKey,ProductKey,ProductName,CustomerKey,Region,Channel,Status,Quantity,UnitPrice,DiscountAmount,GrossSalesAmount
+1,20241123,101,Analytics Starter,5062,emea ,Direct,Completed,1,29.0,1.45,29.0
+2,20241212,106,Embedded Dashboards,5151,LATAM,Direct,Completed,18,49.0,0.0,882.0
+3,20240217,102,Analytics Pro,5154,North America,Marketplace,Completed,8,79.0,94.8,632.0
+4,20241128,106,Embedded Dashboards,5056, latam,Marketplace,Completed,18,49.0,88.2,882.0
+5,20240104,102,Analytics Pro,5087,APAC,Direct,Completed,23,79.0,181.7,1817.0
+6,20240621,101,Analytics Starter,5024,apac,Partner,Cancelled,3,29.0,8.7,87.0
+7,20240515,101,Analytics Starter,5137,north america,Partner,Completed,24,29.0,69.6,696.0
+8,20241009,103,Analytics Enterprise,5092,emea ,Marketplace,Completed,21,199.0,626.85,4179.0
+9,20240124,106,Embedded Dashboards,5020,emea ,Direct,Completed,8,49.0,19.6,392.0
+10,20240522,104,Data Connector Pack,5041,apac,Partner,Completed,21,15.0,15.75,315.0
+11,20241209,103,Analytics Enterprise,5155,EMEA,Marketplace,Completed,23,199.0,0.0,4577.0
+12,20240324,104,Data Connector Pack,5163,emea ,Marketplace,Completed,13,15.0,9.75,195.0
+13,20240129,102,Analytics Pro,5102,APAC,Direct,Completed,2,79.0,7.9,158.0
+14,20241017,106,Embedded Dashboards,5167, latam,Partner,Completed,11,49.0,0.0,539.0
+15,20240314,103,Analytics Enterprise,5190,APAC,Marketplace,Cancelled,5,199.0,0.0,995.0
+16,20240807,105,Premium Support,5056,EMEA,Marketplace,Completed,13,120.0,78.0,1560.0
+17,20240216,101,Analytics Starter,5160,EMEA,Marketplace,Completed,4,29.0,0.0,116.0
+18,20241101,101,Analytics Starter,5152, latam,Marketplace,Completed,13,29.0,37.7,377.0
+19,20241010,101,Analytics Starter,5174,APAC,Marketplace,Completed,22,29.0,0.0,638.0
+20,20240227,103,Analytics Enterprise,5116,North America,Marketplace,Completed,14,199.0,0.0,2786.0
+21,20240913,102,Analytics Pro,5160,APAC,Marketplace,Cancelled,17,79.0,0.0,1343.0
+22,20241107,102,Analytics Pro,5195,EMEA,Marketplace,Cancelled,5,79.0,19.75,395.0
+23,20240101,105,Premium Support,5004,north america,Partner,Completed,11,120.0,132.0,1320.0
+24,20240502,101,Analytics Starter,5020,north america,Marketplace,Completed,8,29.0,34.8,232.0
+25,20240205,105,Premium Support,5032, latam,Marketplace,Completed,25,120.0,0.0,3000.0
+26,20240515,105,Premium Support,5054,emea ,Marketplace,Completed,20,120.0,240.0,2400.0
+27,20240723,106,Embedded Dashboards,5112, latam,Direct,Completed,21,49.0,51.45,1029.0
+28,20240425,101,Analytics Starter,5150,emea ,Marketplace,Completed,11,29.0,0.0,319.0
+29,20240104,101,Analytics Starter,5058,north america,Direct,Completed,23,29.0,0.0,667.0
+30,20240206,105,Premium Support,5171, latam,Direct,Cancelled,8,120.0,48.0,960.0
+31,20240308,106,Embedded Dashboards,5121,emea ,Partner,Completed,19,49.0,139.65,931.0
+32,20240407,101,Analytics Starter,5090,LATAM,Partner,Completed,4,29.0,11.6,116.0
+33,20240128,106,Embedded Dashboards,5015,LATAM,Marketplace,Completed,21,49.0,0.0,1029.0
+34,20240225,102,Analytics Pro,5137, latam,Direct,Completed,7,79.0,0.0,553.0
+35,20240403,103,Analytics Enterprise,5019, latam,Marketplace,Completed,15,199.0,0.0,2985.0
+36,20240126,106,Embedded Dashboards,5023,emea ,Direct,Completed,18,49.0,0.0,882.0
+37,20240905,104,Data Connector Pack,5015,EMEA,Partner,Completed,7,15.0,10.5,105.0
+38,20240718,103,Analytics Enterprise,5108, latam,Direct,Completed,15,199.0,149.25,2985.0
+39,20240531,102,Analytics Pro,5188,North America,Marketplace,Completed,2,79.0,23.7,158.0
+40,20240130,101,Analytics Starter,5128,EMEA,Direct,Cancelled,19,29.0,55.1,551.0
+41,20240211,102,Analytics Pro,5017,emea ,Partner,Completed,3,79.0,35.55,237.0
+42,20241018,102,Analytics Pro,5010,north america,Partner,Cancelled,19,79.0,225.15,1501.0
+43,20241016,105,Premium Support,5052,apac,Direct,Completed,11,120.0,66.0,1320.0
+44,20240721,102,Analytics Pro,5117,apac,Direct,Completed,22,79.0,86.9,1738.0
+45,20240822,105,Premium Support,5018,emea ,Marketplace,Completed,19,120.0,0.0,2280.0
+46,20240308,103,Analytics Enterprise,5094,APAC,Direct,Completed,3,199.0,0.0,597.0
+47,20241005,106,Embedded Dashboards,5167,North America,Marketplace,Cancelled,10,49.0,73.5,490.0
+48,20240602,106,Embedded Dashboards,5067,north america,Direct,Cancelled,4,49.0,0.0,196.0
+49,20240320,103,Analytics Enterprise,5053,apac,Direct,Completed,10,199.0,298.5,1990.0
+50,20240915,104,Data Connector Pack,5023,LATAM,Partner,Completed,9,15.0,0.0,135.0
+51,20240102,103,Analytics Enterprise,5163,APAC,Direct,Completed,25,199.0,0.0,4975.0
+52,20241009,106,Embedded Dashboards,5002,north america,Direct,Completed,14,49.0,102.9,686.0
+53,20241006,101,Analytics Starter,5141,EMEA,Partner,Completed,12,29.0,52.2,348.0
+54,20240122,103,Analytics Enterprise,5091,emea ,Marketplace,Completed,12,199.0,0.0,2388.0
+55,20241207,101,Analytics Starter,5104,EMEA,Direct,Completed,12,29.0,52.2,348.0
+56,20240331,104,Data Connector Pack,5188,apac,Partner,Completed,1,15.0,0.0,15.0
+57,20240516,102,Analytics Pro,5097,North America,Partner,Completed,23,79.0,0.0,1817.0
+58,20240412,104,Data Connector Pack,5058,emea ,Direct,Completed,12,15.0,9.0,180.0
+59,20240723,103,Analytics Enterprise,5197,APAC,Partner,Cancelled,9,199.0,0.0,1791.0
+60,20240723,106,Embedded Dashboards,5007,north america,Partner,Completed,18,49.0,44.1,882.0
+61,20241024,103,Analytics Enterprise,5152,LATAM,Partner,Completed,2,199.0,0.0,398.0
+62,20240811,105,Premium Support,5098,emea ,Partner,Completed,17,120.0,0.0,2040.0
+63,20241228,104,Data Connector Pack,5137,emea ,Partner,Completed,1,15.0,2.25,15.0
+64,20240205,106,Embedded Dashboards,5080,north america,Marketplace,Completed,11,49.0,80.85,539.0
+65,20240916,103,Analytics Enterprise,5083,LATAM,Marketplace,Completed,22,199.0,437.8,4378.0
+66,20241010,102,Analytics Pro,5170,LATAM,Marketplace,Completed,7,79.0,55.3,553.0
+67,20241111,105,Premium Support,5140,North America,Partner,Completed,10,120.0,120.0,1200.0
+68,20240417,104,Data Connector Pack,5167,apac,Partner,Completed,19,15.0,42.75,285.0
+69,20240814,106,Embedded Dashboards,5121,EMEA,Marketplace,Completed,7,49.0,51.45,343.0
+70,20240525,105,Premium Support,5085,north america,Direct,Completed,22,120.0,396.0,2640.0
+71,20240425,102,Analytics Pro,5011,emea ,Partner,Cancelled,5,79.0,0.0,395.0
+72,20240207,104,Data Connector Pack,5049,LATAM,Partner,Completed,14,15.0,31.5,210.0
+73,20240504,102,Analytics Pro,5192,north america,Partner,Completed,21,79.0,0.0,1659.0
+74,20240331,106,Embedded Dashboards,5012,emea ,Direct,Completed,17,49.0,83.3,833.0
+75,20240309,104,Data Connector Pack,5143,apac,Partner,Cancelled,22,15.0,49.5,330.0
+76,20240915,104,Data Connector Pack,5040, latam,Partner,Completed,18,15.0,27.0,270.0
+77,20240506,106,Embedded Dashboards,5124,emea ,Partner,Completed,9,49.0,66.15,441.0
+78,20240209,106,Embedded Dashboards,5069,apac,Partner,Cancelled,10,49.0,0.0,490.0
+79,20240211,102,Analytics Pro,5098,EMEA,Marketplace,Completed,5,79.0,0.0,395.0
+80,20240202,104,Data Connector Pack,5138, latam,Partner,Completed,14,15.0,10.5,210.0
+81,20240415,104,Data Connector Pack,5178,North America,Marketplace,Completed,13,15.0,29.25,195.0
+82,20240901,101,Analytics Starter,5192,LATAM,Partner,Cancelled,12,29.0,17.4,348.0
+83,20241006,105,Premium Support,5056,APAC,Partner,Completed,8,120.0,96.0,960.0
+84,20240115,104,Data Connector Pack,5185,EMEA,Partner,Completed,11,15.0,16.5,165.0
+85,20241114,105,Premium Support,5151,North America,Direct,Completed,1,120.0,12.0,120.0
+86,20240310,104,Data Connector Pack,5066,LATAM,Partner,Completed,6,15.0,0.0,90.0
+87,20240820,103,Analytics Enterprise,5071,LATAM,Partner,Completed,11,199.0,218.9,2189.0
+88,20240828,101,Analytics Starter,5013,apac,Direct,Completed,24,29.0,104.4,696.0
+89,20241129,101,Analytics Starter,5063,emea ,Direct,Cancelled,25,29.0,0.0,725.0
+90,20240319,102,Analytics Pro,5171,north america,Marketplace,Completed,5,79.0,39.5,395.0
+91,20240826,106,Embedded Dashboards,5042,north america,Direct,Completed,9,49.0,22.05,441.0
+92,20240225,105,Premium Support,5147,LATAM,Partner,Completed,1,120.0,6.0,120.0
+93,20240208,105,Premium Support,5026,APAC,Marketplace,Cancelled,23,120.0,0.0,2760.0
+94,20240302,105,Premium Support,5136,LATAM,Marketplace,Completed,2,120.0,12.0,240.0
+95,20240205,105,Premium Support,5003,LATAM,Partner,Completed,21,120.0,126.0,2520.0
+96,20240809,103,Analytics Enterprise,5181,EMEA,Partner,Completed,21,199.0,417.9,4179.0
+97,20240924,106,Embedded Dashboards,5137, latam,Partner,Completed,9,49.0,66.15,441.0
+98,20241030,103,Analytics Enterprise,5022,APAC,Partner,Completed,11,199.0,0.0,2189.0
+99,20240825,105,Premium Support,5086,North America,Partner,Completed,20,120.0,240.0,2400.0
+100,20240403,104,Data Connector Pack,5066,apac,Partner,Cancelled,7,15.0,5.25,105.0
+101,20241225,103,Analytics Enterprise,5132,emea ,Direct,Completed,18,199.0,0.0,3582.0
+102,20240727,104,Data Connector Pack,5176, latam,Marketplace,Completed,18,15.0,0.0,270.0
+103,20240817,101,Analytics Starter,5056,LATAM,Marketplace,Completed,3,29.0,4.35,87.0
+104,20240605,106,Embedded Dashboards,5121,apac,Partner,Cancelled,19,49.0,46.55,931.0
+105,20240618,103,Analytics Enterprise,5069,APAC,Partner,Completed,23,199.0,457.7,4577.0
+106,20240302,106,Embedded Dashboards,5030,EMEA,Direct,Completed,7,49.0,17.15,343.0
+107,20240904,103,Analytics Enterprise,5194,APAC,Direct,Completed,24,199.0,716.4,4776.0
+108,20240531,102,Analytics Pro,5077,North America,Marketplace,Cancelled,12,79.0,0.0,948.0
+109,20240305,103,Analytics Enterprise,5141,APAC,Marketplace,Completed,2,199.0,0.0,398.0
+110,20241122,104,Data Connector Pack,5146,APAC,Partner,Completed,4,15.0,0.0,60.0
+111,20240813,103,Analytics Enterprise,5064, latam,Direct,Completed,6,199.0,0.0,1194.0
+112,20240724,104,Data Connector Pack,5161,North America,Direct,Completed,3,15.0,6.75,45.0
+113,20241015,103,Analytics Enterprise,5030,LATAM,Marketplace,Cancelled,3,199.0,0.0,597.0
+114,20241112,102,Analytics Pro,5097, latam,Partner,Completed,25,79.0,296.25,1975.0
+115,20241028,104,Data Connector Pack,5158,North America,Marketplace,Completed,10,15.0,22.5,150.0
+116,20240416,106,Embedded Dashboards,5169,north america,Direct,Completed,7,49.0,17.15,343.0
+117,20240329,105,Premium Support,5000,LATAM,Partner,Cancelled,3,120.0,0.0,360.0
+118,20240828,103,Analytics Enterprise,5073,APAC,Marketplace,Completed,2,199.0,0.0,398.0
+119,20240206,106,Embedded Dashboards,5160,emea ,Partner,Completed,8,49.0,19.6,392.0
+120,20241005,102,Analytics Pro,5068,EMEA,Direct,Completed,21,79.0,0.0,1659.0
+121,20240325,103,Analytics Enterprise,5073, latam,Direct,Completed,20,199.0,597.0,3980.0
+122,20241218,103,Analytics Enterprise,5069, latam,Partner,Completed,23,199.0,457.7,4577.0
+123,20241102,101,Analytics Starter,5154,APAC,Direct,Completed,14,29.0,20.3,406.0
+124,20240427,106,Embedded Dashboards,5005,APAC,Marketplace,Completed,19,49.0,139.65,931.0
+125,20240330,104,Data Connector Pack,5071,EMEA,Marketplace,Completed,17,15.0,25.5,255.0
+126,20241121,104,Data Connector Pack,5089,LATAM,Partner,Completed,3,15.0,4.5,45.0
+127,20241209,101,Analytics Starter,5105, latam,Partner,Completed,6,29.0,8.7,174.0
+128,20241008,101,Analytics Starter,5080,APAC,Partner,Completed,15,29.0,0.0,435.0
+129,20240725,105,Premium Support,5118,LATAM,Direct,Completed,1,120.0,18.0,120.0
+130,20240922,103,Analytics Enterprise,5160, latam,Direct,Completed,20,199.0,398.0,3980.0
+131,20240516,105,Premium Support,5112, latam,Direct,Completed,5,120.0,30.0,600.0
+132,20241118,105,Premium Support,5079,North America,Marketplace,Completed,8,120.0,0.0,960.0
+133,20240217,102,Analytics Pro,5030,EMEA,Partner,Completed,4,79.0,31.6,316.0
+134,20240917,106,Embedded Dashboards,5123, latam,Direct,Completed,9,49.0,44.1,441.0
+135,20241009,102,Analytics Pro,5153,EMEA,Direct,Completed,13,79.0,0.0,1027.0
+136,20240731,103,Analytics Enterprise,5000,APAC,Marketplace,Completed,17,199.0,169.15,3383.0
+137,20241027,105,Premium Support,5038, latam,Marketplace,Completed,22,120.0,264.0,2640.0
+138,20240625,103,Analytics Enterprise,5096, latam,Partner,Completed,18,199.0,537.3,3582.0
+139,20241223,102,Analytics Pro,5059,LATAM,Direct,Completed,19,79.0,150.1,1501.0
+140,20240830,106,Embedded Dashboards,5169,EMEA,Partner,Completed,13,49.0,63.7,637.0
+141,20240305,105,Premium Support,5025, latam,Direct,Cancelled,19,120.0,114.0,2280.0
+142,20240821,101,Analytics Starter,5104,EMEA,Direct,Completed,24,29.0,0.0,696.0
+143,20240515,103,Analytics Enterprise,5166,north america,Partner,Cancelled,20,199.0,398.0,3980.0
+144,20240713,103,Analytics Enterprise,5138,North America,Marketplace,Completed,21,199.0,417.9,4179.0
+145,20240430,106,Embedded Dashboards,5058,north america,Partner,Completed,22,49.0,53.9,1078.0
+146,20241120,106,Embedded Dashboards,5042,APAC,Direct,Completed,4,49.0,19.6,196.0
+147,20240615,101,Analytics Starter,5095,LATAM,Direct,Completed,10,29.0,14.5,290.0
+148,20240928,104,Data Connector Pack,5043,EMEA,Direct,Cancelled,19,15.0,0.0,285.0
+149,20240714,105,Premium Support,5127,EMEA,Direct,Completed,22,120.0,0.0,2640.0
+150,20241122,103,Analytics Enterprise,5170,North America,Partner,Completed,15,199.0,149.25,2985.0
+151,20241212,105,Premium Support,5113,apac,Marketplace,Completed,6,120.0,0.0,720.0
+152,20241123,104,Data Connector Pack,5116,APAC,Direct,Completed,23,15.0,17.25,345.0
+153,20240904,101,Analytics Starter,5146,apac,Marketplace,Completed,8,29.0,23.2,232.0
+154,20241224,103,Analytics Enterprise,5070,North America,Marketplace,Completed,1,199.0,19.9,199.0
+155,20241106,106,Embedded Dashboards,5198,emea ,Marketplace,Completed,16,49.0,39.2,784.0
+156,20240422,106,Embedded Dashboards,5064,EMEA,Marketplace,Completed,7,49.0,51.45,343.0
+157,20241117,106,Embedded Dashboards,5112,North America,Marketplace,Completed,2,49.0,4.9,98.0
+158,20240308,101,Analytics Starter,5191,LATAM,Direct,Completed,10,29.0,14.5,290.0
+159,20240308,105,Premium Support,5128,APAC,Direct,Completed,12,120.0,216.0,1440.0
+160,20240903,103,Analytics Enterprise,5029, latam,Direct,Completed,24,199.0,238.8,4776.0
+161,20240425,106,Embedded Dashboards,5142,apac,Direct,Completed,24,49.0,117.6,1176.0
+162,20240108,103,Analytics Enterprise,5116,apac,Marketplace,Completed,18,199.0,0.0,3582.0
+163,20241026,104,Data Connector Pack,5027,emea ,Partner,Completed,21,15.0,15.75,315.0
+164,20241113,105,Premium Support,5056,north america,Marketplace,Completed,11,120.0,198.0,1320.0
+165,20241224,103,Analytics Enterprise,5029,EMEA,Direct,Completed,21,199.0,417.9,4179.0
+166,20240604,104,Data Connector Pack,5060,EMEA,Partner,Completed,4,15.0,0.0,60.0
+167,20240708,106,Embedded Dashboards,5107,EMEA,Partner,Completed,24,49.0,176.4,1176.0
+168,20240907,105,Premium Support,5008,apac,Direct,Completed,14,120.0,84.0,1680.0
+169,20240815,102,Analytics Pro,5175,apac,Marketplace,Completed,12,79.0,0.0,948.0
+170,20240201,104,Data Connector Pack,5031, latam,Direct,Completed,9,15.0,0.0,135.0
+171,20241124,106,Embedded Dashboards,5012,apac,Direct,Completed,20,49.0,0.0,980.0
+172,20241016,102,Analytics Pro,5053,emea ,Direct,Completed,3,79.0,35.55,237.0
+173,20240316,105,Premium Support,5037,EMEA,Marketplace,Completed,1,120.0,6.0,120.0
+174,20240330,101,Analytics Starter,5033,North America,Partner,Completed,22,29.0,0.0,638.0
+175,20241028,103,Analytics Enterprise,5067,North America,Direct,Completed,1,199.0,0.0,199.0
+176,20240926,101,Analytics Starter,5121, latam,Partner,Cancelled,24,29.0,0.0,696.0
+177,20241030,101,Analytics Starter,5056,North America,Marketplace,Cancelled,15,29.0,65.25,435.0
+178,20240603,104,Data Connector Pack,5015, latam,Partner,Completed,21,15.0,0.0,315.0
+179,20241217,101,Analytics Starter,5018,north america,Partner,Cancelled,16,29.0,46.4,464.0
+180,20240316,101,Analytics Starter,5159,apac,Partner,Cancelled,5,29.0,7.25,145.0
+181,20240928,103,Analytics Enterprise,5154,LATAM,Direct,Completed,15,199.0,447.75,2985.0
+182,20241201,106,Embedded Dashboards,5184,emea ,Partner,Completed,25,49.0,183.75,1225.0
+183,20240426,104,Data Connector Pack,5102,LATAM,Marketplace,Completed,11,15.0,16.5,165.0
+184,20240609,104,Data Connector Pack,5095,EMEA,Marketplace,Completed,11,15.0,8.25,165.0
+185,20240204,101,Analytics Starter,5110,north america,Marketplace,Completed,3,29.0,0.0,87.0
+186,20240307,105,Premium Support,5143,apac,Marketplace,Completed,2,120.0,36.0,240.0
+187,20240729,103,Analytics Enterprise,5184,North America,Partner,Cancelled,22,199.0,437.8,4378.0
+188,20240608,103,Analytics Enterprise,5129,emea ,Direct,Completed,4,199.0,119.4,796.0
+189,20240424,101,Analytics Starter,5094,north america,Partner,Cancelled,12,29.0,52.2,348.0
+190,20240425,104,Data Connector Pack,5157,North America,Marketplace,Completed,18,15.0,40.5,270.0
+191,20240115,102,Analytics Pro,5086,apac,Direct,Completed,9,79.0,35.55,711.0
+192,20240314,105,Premium Support,5017,EMEA,Marketplace,Completed,22,120.0,264.0,2640.0
+193,20240216,106,Embedded Dashboards,5096,LATAM,Partner,Completed,17,49.0,0.0,833.0
+194,20240321,103,Analytics Enterprise,5198,north america,Direct,Completed,10,199.0,99.5,1990.0
+195,20240321,105,Premium Support,5069, latam,Marketplace,Completed,2,120.0,0.0,240.0
+196,20240905,105,Premium Support,5069,emea ,Marketplace,Completed,15,120.0,180.0,1800.0
+197,20240625,104,Data Connector Pack,5173, latam,Marketplace,Completed,4,15.0,3.0,60.0
+198,20240124,102,Analytics Pro,5014,North America,Direct,Completed,13,79.0,154.05,1027.0
+199,20240418,102,Analytics Pro,5074,apac,Direct,Completed,25,79.0,98.75,1975.0
+200,20240911,106,Embedded Dashboards,5033,LATAM,Marketplace,Completed,14,49.0,0.0,686.0
+201,20240913,105,Premium Support,5018,LATAM,Marketplace,Completed,22,120.0,132.0,2640.0
+202,20240811,101,Analytics Starter,5080,LATAM,Marketplace,Completed,15,29.0,0.0,435.0
+203,20241229,106,Embedded Dashboards,5029,LATAM,Direct,Completed,14,49.0,34.3,686.0
+204,20240328,105,Premium Support,5022,LATAM,Direct,Completed,15,120.0,90.0,1800.0
+205,20240811,105,Premium Support,5020,LATAM,Partner,Completed,13,120.0,234.0,1560.0
+206,20240423,103,Analytics Enterprise,5019,north america,Marketplace,Cancelled,25,199.0,0.0,4975.0
+207,20240409,103,Analytics Enterprise,5060,north america,Direct,Completed,12,199.0,0.0,2388.0
+208,20240411,102,Analytics Pro,5194,north america,Direct,Completed,20,79.0,0.0,1580.0
+209,20240825,105,Premium Support,5114,apac,Marketplace,Completed,25,120.0,450.0,3000.0
+210,20240318,104,Data Connector Pack,5113,APAC,Partner,Cancelled,3,15.0,4.5,45.0
+211,20240129,103,Analytics Enterprise,5079, latam,Partner,Completed,17,199.0,0.0,3383.0
+212,20240130,103,Analytics Enterprise,5165,north america,Marketplace,Cancelled,10,199.0,0.0,1990.0
+213,20240916,104,Data Connector Pack,5141,North America,Partner,Cancelled,15,15.0,33.75,225.0
+214,20241129,102,Analytics Pro,5121,EMEA,Direct,Completed,11,79.0,130.35,869.0
+215,20240222,103,Analytics Enterprise,5129,EMEA,Direct,Completed,23,199.0,0.0,4577.0
+216,20241228,104,Data Connector Pack,5133,EMEA,Partner,Completed,15,15.0,33.75,225.0
+217,20240524,104,Data Connector Pack,5173,North America,Marketplace,Completed,14,15.0,10.5,210.0
+218,20240203,103,Analytics Enterprise,5173,LATAM,Partner,Completed,4,199.0,119.4,796.0
+219,20241202,105,Premium Support,5020,EMEA,Partner,Completed,5,120.0,30.0,600.0
+220,20241201,106,Embedded Dashboards,5033,north america,Partner,Cancelled,22,49.0,107.8,1078.0
+221,20240711,106,Embedded Dashboards,5171,north america,Marketplace,Completed,11,49.0,0.0,539.0
+222,20240917,103,Analytics Enterprise,5079,EMEA,Direct,Completed,1,199.0,9.95,199.0
+223,20240905,102,Analytics Pro,5039,north america,Partner,Completed,8,79.0,0.0,632.0
+224,20240916,105,Premium Support,5009,apac,Marketplace,Completed,24,120.0,432.0,2880.0
+225,20241101,104,Data Connector Pack,5046,EMEA,Marketplace,Completed,5,15.0,0.0,75.0
+226,20240123,104,Data Connector Pack,5113,APAC,Marketplace,Completed,12,15.0,0.0,180.0
+227,20240429,105,Premium Support,5120,emea ,Partner,Cancelled,8,120.0,48.0,960.0
+228,20240813,104,Data Connector Pack,5199,LATAM,Marketplace,Cancelled,25,15.0,18.75,375.0
+229,20240802,102,Analytics Pro,5035,APAC,Direct,Completed,7,79.0,82.95,553.0
+230,20240709,105,Premium Support,5031,APAC,Direct,Completed,4,120.0,72.0,480.0
+231,20240519,104,Data Connector Pack,5111,north america,Direct,Completed,17,15.0,0.0,255.0
+232,20240627,101,Analytics Starter,5101,apac,Direct,Completed,14,29.0,0.0,406.0
+233,20240211,103,Analytics Enterprise,5081,north america,Marketplace,Completed,8,199.0,0.0,1592.0
+234,20240315,102,Analytics Pro,5120,EMEA,Marketplace,Completed,2,79.0,7.9,158.0
+235,20240817,105,Premium Support,5004,APAC,Direct,Completed,1,120.0,0.0,120.0
+236,20241007,106,Embedded Dashboards,5108,north america,Partner,Completed,20,49.0,147.0,980.0
+237,20240603,101,Analytics Starter,5107, latam,Direct,Completed,2,29.0,0.0,58.0
+238,20240912,105,Premium Support,5161,emea ,Marketplace,Completed,18,120.0,0.0,2160.0
+239,20240529,104,Data Connector Pack,5090,emea ,Marketplace,Completed,1,15.0,2.25,15.0
+240,20240405,106,Embedded Dashboards,5134,apac,Direct,Cancelled,22,49.0,0.0,1078.0
+241,20241005,105,Premium Support,5005,LATAM,Partner,Completed,17,120.0,306.0,2040.0
+242,20241121,104,Data Connector Pack,5191,North America,Partner,Completed,12,15.0,9.0,180.0
+243,20240625,102,Analytics Pro,5197,apac,Direct,Completed,24,79.0,0.0,1896.0
+244,20240629,105,Premium Support,5199, latam,Marketplace,Completed,11,120.0,0.0,1320.0
+245,20241119,102,Analytics Pro,5183, latam,Direct,Completed,5,79.0,0.0,395.0
+246,20240413,101,Analytics Starter,5080,APAC,Marketplace,Completed,7,29.0,0.0,203.0
+247,20241005,104,Data Connector Pack,5192,emea ,Partner,Completed,9,15.0,0.0,135.0
+248,20240125,106,Embedded Dashboards,5031,apac,Partner,Completed,11,49.0,26.95,539.0
+249,20240813,104,Data Connector Pack,5127, latam,Partner,Cancelled,11,15.0,0.0,165.0
+250,20240516,101,Analytics Starter,5020,LATAM,Marketplace,Completed,24,29.0,69.6,696.0
+251,20241006,103,Analytics Enterprise,5020,apac,Marketplace,Completed,11,199.0,0.0,2189.0
+252,20240605,104,Data Connector Pack,5042, latam,Partner,Completed,20,15.0,30.0,300.0
+253,20240122,106,Embedded Dashboards,5111,APAC,Marketplace,Completed,12,49.0,88.2,588.0
+254,20240208,106,Embedded Dashboards,5093,EMEA,Direct,Completed,21,49.0,102.9,1029.0
+255,20241107,106,Embedded Dashboards,5032,north america,Direct,Completed,15,49.0,0.0,735.0
+256,20240704,104,Data Connector Pack,5154,EMEA,Marketplace,Completed,19,15.0,0.0,285.0
+257,20240708,103,Analytics Enterprise,5146,EMEA,Marketplace,Completed,15,199.0,0.0,2985.0
+258,20240722,103,Analytics Enterprise,5063,north america,Direct,Completed,21,199.0,208.95,4179.0
+259,20240912,105,Premium Support,5030,APAC,Partner,Completed,13,120.0,234.0,1560.0
+260,20240419,105,Premium Support,5051,north america,Direct,Completed,10,120.0,120.0,1200.0
+261,20240819,102,Analytics Pro,5022,apac,Marketplace,Completed,23,79.0,181.7,1817.0
+262,20241229,101,Analytics Starter,5074,APAC,Direct,Completed,18,29.0,78.3,522.0
+263,20240704,105,Premium Support,5051,EMEA,Direct,Completed,8,120.0,0.0,960.0
+264,20240114,103,Analytics Enterprise,5094, latam,Marketplace,Completed,18,199.0,537.3,3582.0
+265,20241109,101,Analytics Starter,5101, latam,Marketplace,Completed,3,29.0,4.35,87.0
+266,20240728,105,Premium Support,5081,north america,Partner,Completed,3,120.0,0.0,360.0
+267,20241214,105,Premium Support,5199,EMEA,Direct,Completed,12,120.0,0.0,1440.0
+268,20240914,101,Analytics Starter,5039,APAC,Direct,Completed,4,29.0,17.4,116.0
+269,20240614,106,Embedded Dashboards,5132,APAC,Direct,Completed,8,49.0,19.6,392.0
+270,20240410,106,Embedded Dashboards,5032,APAC,Marketplace,Cancelled,18,49.0,44.1,882.0
+271,20240217,105,Premium Support,5151,EMEA,Direct,Cancelled,21,120.0,0.0,2520.0
+272,20241105,103,Analytics Enterprise,5007,north america,Direct,Cancelled,19,199.0,0.0,3781.0
+273,20240515,106,Embedded Dashboards,5106,North America,Partner,Cancelled,7,49.0,51.45,343.0
+274,20240528,106,Embedded Dashboards,5062,LATAM,Partner,Completed,10,49.0,49.0,490.0
+275,20240207,106,Embedded Dashboards,5112,LATAM,Partner,Completed,2,49.0,0.0,98.0
+276,20240414,103,Analytics Enterprise,5080,apac,Marketplace,Completed,20,199.0,0.0,3980.0
+277,20240723,102,Analytics Pro,5131,north america,Partner,Completed,25,79.0,98.75,1975.0
+278,20240826,101,Analytics Starter,5063,EMEA,Direct,Completed,9,29.0,26.1,261.0
+279,20240528,104,Data Connector Pack,5063,EMEA,Partner,Cancelled,20,15.0,30.0,300.0
+280,20240609,102,Analytics Pro,5127, latam,Partner,Completed,25,79.0,0.0,1975.0
+281,20240911,101,Analytics Starter,5129, latam,Direct,Completed,3,29.0,8.7,87.0
+282,20241025,103,Analytics Enterprise,5072, latam,Marketplace,Completed,2,199.0,0.0,398.0
+283,20240526,105,Premium Support,5110,EMEA,Partner,Completed,1,120.0,0.0,120.0
+284,20240725,103,Analytics Enterprise,5013,emea ,Partner,Cancelled,2,199.0,39.8,398.0
+285,20240527,101,Analytics Starter,5115,APAC,Marketplace,Cancelled,13,29.0,56.55,377.0
+286,20240301,102,Analytics Pro,5095,apac,Marketplace,Completed,4,79.0,31.6,316.0
+287,20240314,102,Analytics Pro,5102,North America,Direct,Completed,20,79.0,237.0,1580.0
+288,20240311,106,Embedded Dashboards,5132, latam,Direct,Cancelled,11,49.0,53.9,539.0
+289,20240920,102,Analytics Pro,5081,EMEA,Partner,Cancelled,11,79.0,130.35,869.0
+290,20240602,105,Premium Support,5130, latam,Marketplace,Cancelled,11,120.0,198.0,1320.0
+291,20240602,104,Data Connector Pack,5084,north america,Partner,Cancelled,1,15.0,0.75,15.0
+292,20240606,106,Embedded Dashboards,5152, latam,Partner,Cancelled,23,49.0,0.0,1127.0
+293,20241022,102,Analytics Pro,5149, latam,Direct,Cancelled,24,79.0,0.0,1896.0
+294,20241118,106,Embedded Dashboards,5037,emea ,Direct,Cancelled,20,49.0,98.0,980.0
+295,20241224,101,Analytics Starter,5112,apac,Partner,Completed,7,29.0,0.0,203.0
+296,20240730,106,Embedded Dashboards,5128, latam,Marketplace,Completed,7,49.0,34.3,343.0
+297,20241227,102,Analytics Pro,5143,apac,Marketplace,Completed,17,79.0,0.0,1343.0
+298,20240926,104,Data Connector Pack,5117,apac,Marketplace,Completed,11,15.0,0.0,165.0
+299,20241212,106,Embedded Dashboards,5156, latam,Direct,Completed,22,49.0,53.9,1078.0
+300,20240522,105,Premium Support,5076,APAC,Marketplace,Completed,10,120.0,0.0,1200.0
+301,20241219,106,Embedded Dashboards,5122,apac,Marketplace,Completed,16,49.0,39.2,784.0
+302,20240527,101,Analytics Starter,5097,LATAM,Partner,Completed,19,29.0,82.65,551.0
+303,20240528,101,Analytics Starter,5088, latam,Marketplace,Completed,10,29.0,0.0,290.0
+304,20240902,102,Analytics Pro,5069,APAC,Direct,Completed,7,79.0,82.95,553.0
+305,20241111,106,Embedded Dashboards,5062,North America,Marketplace,Cancelled,19,49.0,0.0,931.0
+306,20240425,106,Embedded Dashboards,5025,LATAM,Partner,Completed,8,49.0,0.0,392.0
+307,20240221,106,Embedded Dashboards,5001,EMEA,Partner,Completed,25,49.0,0.0,1225.0
+308,20240901,106,Embedded Dashboards,5082,APAC,Marketplace,Completed,7,49.0,17.15,343.0
+309,20240215,106,Embedded Dashboards,5136,North America,Direct,Completed,19,49.0,0.0,931.0
+310,20240331,101,Analytics Starter,5047,APAC,Direct,Completed,13,29.0,37.7,377.0
+311,20240601,105,Premium Support,5085,APAC,Partner,Cancelled,20,120.0,0.0,2400.0
+312,20240925,104,Data Connector Pack,5119,APAC,Direct,Completed,5,15.0,11.25,75.0
+313,20240618,102,Analytics Pro,5165,APAC,Marketplace,Completed,24,79.0,189.6,1896.0
+314,20240108,106,Embedded Dashboards,5145,emea ,Direct,Cancelled,11,49.0,26.95,539.0
+315,20241123,104,Data Connector Pack,5083,north america,Partner,Completed,14,15.0,31.5,210.0
+316,20240404,102,Analytics Pro,5063,North America,Partner,Completed,16,79.0,63.2,1264.0
+317,20240430,104,Data Connector Pack,5084,APAC,Marketplace,Cancelled,25,15.0,18.75,375.0
+318,20240106,103,Analytics Enterprise,5177,emea ,Direct,Completed,21,199.0,208.95,4179.0
+319,20240826,103,Analytics Enterprise,5175,APAC,Marketplace,Completed,6,199.0,119.4,1194.0
+320,20241123,103,Analytics Enterprise,5056,emea ,Direct,Completed,12,199.0,358.2,2388.0
+321,20240319,104,Data Connector Pack,5095,LATAM,Marketplace,Cancelled,24,15.0,54.0,360.0
+322,20240829,105,Premium Support,5195,emea ,Marketplace,Cancelled,22,120.0,0.0,2640.0
+323,20240211,105,Premium Support,5180,apac,Direct,Cancelled,15,120.0,270.0,1800.0
+324,20240227,101,Analytics Starter,5051,EMEA,Direct,Completed,18,29.0,78.3,522.0
+325,20240923,104,Data Connector Pack,5183, latam,Direct,Cancelled,4,15.0,0.0,60.0
+326,20240816,101,Analytics Starter,5131,LATAM,Partner,Cancelled,15,29.0,0.0,435.0
+327,20240130,105,Premium Support,5185,North America,Partner,Completed,15,120.0,90.0,1800.0
+328,20240102,106,Embedded Dashboards,5018,North America,Partner,Completed,7,49.0,51.45,343.0
+329,20241224,101,Analytics Starter,5017, latam,Direct,Completed,18,29.0,0.0,522.0
+330,20240728,102,Analytics Pro,5196,LATAM,Partner,Completed,25,79.0,0.0,1975.0
+331,20240817,104,Data Connector Pack,5174,EMEA,Marketplace,Completed,13,15.0,0.0,195.0
+332,20240301,102,Analytics Pro,5135,EMEA,Marketplace,Completed,18,79.0,142.2,1422.0
+333,20240102,101,Analytics Starter,5172,LATAM,Marketplace,Completed,10,29.0,29.0,290.0
+334,20240427,102,Analytics Pro,5039,APAC,Direct,Completed,15,79.0,59.25,1185.0
+335,20240117,106,Embedded Dashboards,5196,North America,Direct,Completed,14,49.0,102.9,686.0
+336,20240204,101,Analytics Starter,5114,North America,Direct,Completed,20,29.0,0.0,580.0
+337,20240724,104,Data Connector Pack,5055,North America,Direct,Cancelled,8,15.0,18.0,120.0
+338,20240528,102,Analytics Pro,5081,apac,Direct,Completed,24,79.0,284.4,1896.0
+339,20240314,106,Embedded Dashboards,5105,APAC,Partner,Completed,17,49.0,0.0,833.0
+340,20241012,105,Premium Support,5160,LATAM,Marketplace,Completed,24,120.0,0.0,2880.0
+341,20240125,103,Analytics Enterprise,5134,apac,Marketplace,Completed,21,199.0,417.9,4179.0
+342,20240728,102,Analytics Pro,5047, latam,Direct,Completed,10,79.0,79.0,790.0
+343,20240602,106,Embedded Dashboards,5014,LATAM,Partner,Cancelled,5,49.0,24.5,245.0
+344,20240928,102,Analytics Pro,5065,emea ,Partner,Completed,13,79.0,0.0,1027.0
+345,20240818,103,Analytics Enterprise,5185,emea ,Direct,Completed,3,199.0,89.55,597.0
+346,20240712,106,Embedded Dashboards,5010,north america,Direct,Cancelled,20,49.0,147.0,980.0
+347,20241209,105,Premium Support,5053,apac,Partner,Completed,7,120.0,84.0,840.0
+348,20240418,102,Analytics Pro,5191, latam,Direct,Cancelled,24,79.0,0.0,1896.0
+349,20241226,102,Analytics Pro,5141,apac,Partner,Completed,13,79.0,0.0,1027.0
+350,20240826,105,Premium Support,5078,APAC,Partner,Cancelled,21,120.0,126.0,2520.0
+351,20240911,104,Data Connector Pack,5194,apac,Direct,Completed,4,15.0,6.0,60.0
+352,20240609,104,Data Connector Pack,5056,EMEA,Direct,Completed,2,15.0,4.5,30.0
+353,20241010,105,Premium Support,5075,EMEA,Direct,Completed,19,120.0,228.0,2280.0
+354,20240427,104,Data Connector Pack,5127,apac,Partner,Completed,19,15.0,0.0,285.0
+355,20241124,106,Embedded Dashboards,5043,apac,Direct,Completed,16,49.0,78.4,784.0
+356,20241006,104,Data Connector Pack,5164,North America,Marketplace,Completed,6,15.0,13.5,90.0
+357,20240208,106,Embedded Dashboards,5105,EMEA,Marketplace,Completed,2,49.0,0.0,98.0
+358,20240204,106,Embedded Dashboards,5055, latam,Partner,Completed,5,49.0,0.0,245.0
+359,20241112,106,Embedded Dashboards,5123, latam,Direct,Completed,22,49.0,161.7,1078.0
+360,20240929,105,Premium Support,5004,APAC,Marketplace,Completed,14,120.0,0.0,1680.0
+361,20240109,105,Premium Support,5045,north america,Direct,Cancelled,23,120.0,276.0,2760.0
+362,20240317,102,Analytics Pro,5134,APAC,Partner,Completed,7,79.0,82.95,553.0
+363,20240722,101,Analytics Starter,5117,emea ,Marketplace,Completed,12,29.0,34.8,348.0
+364,20240602,106,Embedded Dashboards,5023,LATAM,Partner,Completed,3,49.0,0.0,147.0
+365,20241009,104,Data Connector Pack,5179,EMEA,Direct,Completed,2,15.0,0.0,30.0
+366,20240810,106,Embedded Dashboards,5024,North America,Direct,Completed,11,49.0,80.85,539.0
+367,20241220,105,Premium Support,5011,north america,Marketplace,Completed,16,120.0,96.0,1920.0
+368,20241005,105,Premium Support,5045,apac,Direct,Completed,22,120.0,0.0,2640.0
+369,20241027,102,Analytics Pro,5019,APAC,Direct,Cancelled,25,79.0,197.5,1975.0
+370,20240503,105,Premium Support,5084,LATAM,Marketplace,Completed,13,120.0,234.0,1560.0
+371,20241218,106,Embedded Dashboards,5190,apac,Direct,Completed,3,49.0,22.05,147.0
+372,20240811,102,Analytics Pro,5154,LATAM,Partner,Completed,3,79.0,11.85,237.0
+373,20241120,103,Analytics Enterprise,5058,apac,Marketplace,Completed,15,199.0,298.5,2985.0
+374,20240809,102,Analytics Pro,5169,LATAM,Direct,Cancelled,22,79.0,260.7,1738.0
+375,20240531,102,Analytics Pro,5021,APAC,Direct,Completed,23,79.0,0.0,1817.0
+376,20241230,106,Embedded Dashboards,5081,apac,Direct,Completed,5,49.0,24.5,245.0
+377,20240103,103,Analytics Enterprise,5194,APAC,Direct,Completed,15,199.0,149.25,2985.0
+378,20240214,102,Analytics Pro,5142,LATAM,Direct,Completed,14,79.0,110.6,1106.0
+379,20240215,103,Analytics Enterprise,5152,apac,Partner,Completed,18,199.0,0.0,3582.0
+380,20240529,104,Data Connector Pack,5185,emea ,Marketplace,Cancelled,13,15.0,0.0,195.0
+381,20240327,106,Embedded Dashboards,5035,APAC,Partner,Completed,13,49.0,0.0,637.0
+382,20240909,102,Analytics Pro,5111,APAC,Partner,Completed,3,79.0,0.0,237.0
+383,20240904,101,Analytics Starter,5063, latam,Marketplace,Cancelled,12,29.0,17.4,348.0
+384,20240410,104,Data Connector Pack,5077,North America,Partner,Completed,4,15.0,0.0,60.0
+385,20241113,104,Data Connector Pack,5085,LATAM,Marketplace,Cancelled,11,15.0,16.5,165.0
+386,20240310,103,Analytics Enterprise,5177,emea ,Partner,Completed,11,199.0,328.35,2189.0
+387,20240331,104,Data Connector Pack,5188, latam,Marketplace,Completed,11,15.0,8.25,165.0
+388,20240615,104,Data Connector Pack,5093,north america,Marketplace,Completed,9,15.0,13.5,135.0
+389,20241030,105,Premium Support,5006, latam,Marketplace,Completed,6,120.0,108.0,720.0
+390,20240812,103,Analytics Enterprise,5104, latam,Direct,Completed,23,199.0,0.0,4577.0
+391,20240503,103,Analytics Enterprise,5183,LATAM,Partner,Completed,22,199.0,0.0,4378.0
+392,20240817,105,Premium Support,5102,LATAM,Marketplace,Completed,16,120.0,288.0,1920.0
+393,20240703,106,Embedded Dashboards,5163,north america,Direct,Completed,18,49.0,132.3,882.0
+394,20241202,106,Embedded Dashboards,5165,North America,Marketplace,Completed,12,49.0,0.0,588.0
+395,20240618,104,Data Connector Pack,5025,APAC,Direct,Cancelled,4,15.0,0.0,60.0
+396,20240922,105,Premium Support,5056, latam,Partner,Completed,19,120.0,342.0,2280.0
+397,20240825,106,Embedded Dashboards,5038,apac,Direct,Completed,19,49.0,139.65,931.0
+398,20240223,103,Analytics Enterprise,5029,EMEA,Partner,Completed,14,199.0,0.0,2786.0
+399,20240624,104,Data Connector Pack,5123,apac,Partner,Completed,7,15.0,15.75,105.0
+400,20240812,106,Embedded Dashboards,5081,north america,Partner,Completed,23,49.0,112.7,1127.0
+401,20241229,101,Analytics Starter,5165,north america,Marketplace,Completed,1,29.0,1.45,29.0
+402,20240504,105,Premium Support,5040,apac,Marketplace,Completed,6,120.0,108.0,720.0
+403,20240824,102,Analytics Pro,5047,LATAM,Partner,Completed,13,79.0,0.0,1027.0
+404,20241110,102,Analytics Pro,5109,LATAM,Direct,Completed,15,79.0,177.75,1185.0
+405,20240415,103,Analytics Enterprise,5147,north america,Marketplace,Completed,25,199.0,0.0,4975.0
+406,20240706,103,Analytics Enterprise,5029,APAC,Marketplace,Completed,7,199.0,139.3,1393.0
+407,20240927,106,Embedded Dashboards,5099,LATAM,Marketplace,Completed,11,49.0,80.85,539.0
+408,20240627,103,Analytics Enterprise,5044,APAC,Marketplace,Cancelled,15,199.0,447.75,2985.0
+409,20240213,106,Embedded Dashboards,5030,emea ,Partner,Completed,5,49.0,12.25,245.0
+410,20240403,103,Analytics Enterprise,5130,LATAM,Partner,Cancelled,23,199.0,0.0,4577.0
+411,20240311,105,Premium Support,5047, latam,Marketplace,Cancelled,13,120.0,156.0,1560.0
+412,20241221,106,Embedded Dashboards,5042, latam,Partner,Completed,6,49.0,44.1,294.0
+413,20240405,103,Analytics Enterprise,5013,apac,Direct,Completed,15,199.0,447.75,2985.0
+414,20240310,102,Analytics Pro,5129, latam,Partner,Completed,13,79.0,154.05,1027.0
+415,20240731,106,Embedded Dashboards,5042,north america,Marketplace,Completed,15,49.0,73.5,735.0
+416,20240422,103,Analytics Enterprise,5057,APAC,Direct,Completed,2,199.0,19.9,398.0
+417,20241016,106,Embedded Dashboards,5140,north america,Marketplace,Completed,25,49.0,122.5,1225.0
+418,20240517,105,Premium Support,5193,North America,Marketplace,Completed,12,120.0,216.0,1440.0
+419,20241006,102,Analytics Pro,5188,emea ,Partner,Completed,14,79.0,0.0,1106.0
+420,20240818,103,Analytics Enterprise,5112,north america,Direct,Completed,12,199.0,0.0,2388.0
+421,20241028,106,Embedded Dashboards,5161,LATAM,Direct,Cancelled,12,49.0,88.2,588.0
+422,20240312,102,Analytics Pro,5145,apac,Marketplace,Completed,7,79.0,0.0,553.0
+423,20241101,105,Premium Support,5180,APAC,Partner,Cancelled,6,120.0,36.0,720.0
+424,20240516,105,Premium Support,5034,LATAM,Direct,Completed,22,120.0,0.0,2640.0
+425,20241201,102,Analytics Pro,5063,EMEA,Marketplace,Completed,23,79.0,0.0,1817.0
+426,20240506,106,Embedded Dashboards,5036,APAC,Marketplace,Completed,13,49.0,63.7,637.0
+427,20240711,104,Data Connector Pack,5103,APAC,Marketplace,Completed,3,15.0,0.0,45.0
+428,20240820,104,Data Connector Pack,5000,north america,Marketplace,Completed,11,15.0,24.75,165.0
+429,20241121,106,Embedded Dashboards,5016,LATAM,Direct,Completed,23,49.0,56.35,1127.0
+430,20240418,104,Data Connector Pack,5072,apac,Marketplace,Cancelled,9,15.0,6.75,135.0
+431,20240307,105,Premium Support,5174,North America,Direct,Completed,16,120.0,96.0,1920.0
+432,20241116,104,Data Connector Pack,5040, latam,Partner,Completed,1,15.0,0.0,15.0
+433,20240807,102,Analytics Pro,5166,APAC,Direct,Completed,23,79.0,0.0,1817.0
+434,20240217,106,Embedded Dashboards,5021,apac,Marketplace,Completed,12,49.0,29.4,588.0
+435,20240127,104,Data Connector Pack,5185,emea ,Partner,Completed,21,15.0,15.75,315.0
+436,20241226,101,Analytics Starter,5122,north america,Direct,Cancelled,1,29.0,0.0,29.0
+437,20240425,105,Premium Support,5002,North America,Marketplace,Completed,22,120.0,264.0,2640.0
+438,20240302,104,Data Connector Pack,5122,north america,Direct,Completed,23,15.0,0.0,345.0
+439,20240215,106,Embedded Dashboards,5080,apac,Partner,Completed,4,49.0,0.0,196.0
+440,20240714,102,Analytics Pro,5017,North America,Marketplace,Completed,21,79.0,0.0,1659.0
+441,20240813,103,Analytics Enterprise,5160,EMEA,Partner,Cancelled,24,199.0,0.0,4776.0
+442,20241217,104,Data Connector Pack,5025,EMEA,Direct,Cancelled,7,15.0,0.0,105.0
+443,20240715,103,Analytics Enterprise,5035,emea ,Partner,Completed,14,199.0,139.3,2786.0
+444,20240507,105,Premium Support,5184,APAC,Marketplace,Completed,20,120.0,360.0,2400.0
+445,20241203,103,Analytics Enterprise,5155,emea ,Marketplace,Completed,7,199.0,208.95,1393.0
+446,20240531,106,Embedded Dashboards,5126,LATAM,Direct,Completed,2,49.0,0.0,98.0
+447,20240912,106,Embedded Dashboards,5135,North America,Partner,Completed,20,49.0,0.0,980.0
+448,20240308,104,Data Connector Pack,5093,EMEA,Partner,Completed,19,15.0,28.5,285.0
+449,20240109,105,Premium Support,5067,emea ,Direct,Completed,3,120.0,0.0,360.0
+450,20240722,105,Premium Support,5196,LATAM,Partner,Completed,10,120.0,180.0,1200.0
+451,20240212,106,Embedded Dashboards,5157,EMEA,Partner,Completed,18,49.0,132.3,882.0
+452,20240607,101,Analytics Starter,5039,apac,Partner,Cancelled,17,29.0,0.0,493.0
+453,20241120,106,Embedded Dashboards,5079,LATAM,Marketplace,Completed,22,49.0,0.0,1078.0
+454,20240130,102,Analytics Pro,5029, latam,Marketplace,Cancelled,3,79.0,23.7,237.0
+455,20240129,103,Analytics Enterprise,5030,North America,Marketplace,Completed,22,199.0,0.0,4378.0
+456,20241225,101,Analytics Starter,5088,APAC,Direct,Completed,6,29.0,17.4,174.0
+457,20240305,106,Embedded Dashboards,5187,north america,Direct,Completed,25,49.0,61.25,1225.0
+458,20240807,103,Analytics Enterprise,5067,north america,Partner,Completed,17,199.0,0.0,3383.0
+459,20240918,103,Analytics Enterprise,5145,EMEA,Partner,Completed,2,199.0,39.8,398.0
+460,20240510,101,Analytics Starter,5058,North America,Direct,Completed,19,29.0,0.0,551.0
+461,20240505,101,Analytics Starter,5098,EMEA,Direct,Completed,16,29.0,23.2,464.0
+462,20241010,106,Embedded Dashboards,5057,apac,Direct,Completed,24,49.0,117.6,1176.0
+463,20240612,103,Analytics Enterprise,5095,north america,Marketplace,Completed,3,199.0,89.55,597.0
+464,20240401,102,Analytics Pro,5102,north america,Partner,Completed,17,79.0,0.0,1343.0
+465,20240608,103,Analytics Enterprise,5116,North America,Partner,Completed,3,199.0,89.55,597.0
+466,20240529,105,Premium Support,5062, latam,Partner,Cancelled,10,120.0,180.0,1200.0
+467,20240909,102,Analytics Pro,5194,emea ,Direct,Completed,24,79.0,284.4,1896.0
+468,20240728,101,Analytics Starter,5088,North America,Partner,Completed,8,29.0,34.8,232.0
+469,20241202,104,Data Connector Pack,5026,emea ,Marketplace,Completed,24,15.0,18.0,360.0
+470,20240802,104,Data Connector Pack,5182,APAC,Direct,Completed,2,15.0,0.0,30.0
+471,20240428,105,Premium Support,5117,north america,Marketplace,Completed,14,120.0,84.0,1680.0
+472,20240915,102,Analytics Pro,5019,North America,Partner,Completed,21,79.0,165.9,1659.0
+473,20240501,103,Analytics Enterprise,5100,apac,Partner,Completed,9,199.0,89.55,1791.0
+474,20240519,102,Analytics Pro,5034,north america,Direct,Completed,3,79.0,0.0,237.0
+475,20240325,104,Data Connector Pack,5104,north america,Marketplace,Completed,15,15.0,11.25,225.0
+476,20240416,104,Data Connector Pack,5067,north america,Direct,Completed,10,15.0,15.0,150.0
+477,20241217,103,Analytics Enterprise,5010,emea ,Partner,Completed,23,199.0,686.55,4577.0
+478,20240216,106,Embedded Dashboards,5101,North America,Marketplace,Completed,8,49.0,19.6,392.0
+479,20240513,102,Analytics Pro,5115,emea ,Direct,Completed,1,79.0,7.9,79.0
+480,20240222,102,Analytics Pro,5015,emea ,Direct,Completed,4,79.0,0.0,316.0
+481,20240724,103,Analytics Enterprise,5149,APAC,Direct,Completed,22,199.0,0.0,4378.0
+482,20240203,102,Analytics Pro,5032,north america,Partner,Completed,21,79.0,165.9,1659.0
+483,20240122,104,Data Connector Pack,5146,LATAM,Marketplace,Completed,2,15.0,0.0,30.0
+484,20240911,101,Analytics Starter,5044,apac,Direct,Completed,13,29.0,37.7,377.0
+485,20240520,103,Analytics Enterprise,5008,emea ,Marketplace,Completed,15,199.0,0.0,2985.0
+486,20240912,104,Data Connector Pack,5015,north america,Partner,Completed,18,15.0,27.0,270.0
+487,20240311,104,Data Connector Pack,5063,North America,Partner,Completed,7,15.0,15.75,105.0
+488,20240902,105,Premium Support,5144,apac,Partner,Completed,16,120.0,96.0,1920.0
+489,20240402,101,Analytics Starter,5056,North America,Partner,Completed,11,29.0,47.85,319.0
+490,20240829,105,Premium Support,5059,EMEA,Direct,Completed,12,120.0,216.0,1440.0
+491,20241202,102,Analytics Pro,5188,North America,Direct,Cancelled,9,79.0,106.65,711.0
+492,20240717,103,Analytics Enterprise,5060,apac,Marketplace,Completed,6,199.0,0.0,1194.0
+493,20241029,101,Analytics Starter,5145,EMEA,Marketplace,Completed,23,29.0,33.35,667.0
+494,20240909,105,Premium Support,5125,North America,Direct,Completed,10,120.0,0.0,1200.0
+495,20240429,105,Premium Support,5134, latam,Direct,Completed,8,120.0,0.0,960.0
+496,20241110,102,Analytics Pro,5183,EMEA,Partner,Completed,5,79.0,19.75,395.0
+497,20240112,102,Analytics Pro,5198,north america,Marketplace,Completed,19,79.0,0.0,1501.0
+498,20240207,103,Analytics Enterprise,5150,north america,Partner,Completed,23,199.0,457.7,4577.0
+499,20240614,102,Analytics Pro,5163, latam,Marketplace,Completed,6,79.0,47.4,474.0
+500,20240330,106,Embedded Dashboards,5091,emea ,Marketplace,Cancelled,18,49.0,132.3,882.0
+501,20240330,104,Data Connector Pack,5032,EMEA,Marketplace,Completed,10,15.0,7.5,150.0
+502,20241225,105,Premium Support,5008,EMEA,Marketplace,Completed,13,120.0,234.0,1560.0
+503,20241109,102,Analytics Pro,5026, latam,Direct,Completed,21,79.0,248.85,1659.0
+504,20240209,102,Analytics Pro,5042,north america,Marketplace,Completed,12,79.0,47.4,948.0
+505,20240816,101,Analytics Starter,5063,north america,Partner,Completed,9,29.0,0.0,261.0
+506,20240225,106,Embedded Dashboards,5098, latam,Marketplace,Completed,1,49.0,0.0,49.0
+507,20240326,104,Data Connector Pack,5089,LATAM,Direct,Completed,16,15.0,24.0,240.0
+508,20241022,106,Embedded Dashboards,5041, latam,Direct,Completed,25,49.0,0.0,1225.0
+509,20240530,101,Analytics Starter,5026,north america,Partner,Completed,11,29.0,15.95,319.0
+510,20240711,102,Analytics Pro,5140,north america,Partner,Cancelled,24,79.0,0.0,1896.0
+511,20241110,104,Data Connector Pack,5110,EMEA,Marketplace,Completed,23,15.0,0.0,345.0
+512,20240321,101,Analytics Starter,5052,emea ,Partner,Cancelled,4,29.0,5.8,116.0
+513,20241003,103,Analytics Enterprise,5076,emea ,Direct,Completed,22,199.0,218.9,4378.0
+514,20240720,105,Premium Support,5039,North America,Partner,Completed,18,120.0,216.0,2160.0
+515,20240806,101,Analytics Starter,5122,emea ,Direct,Completed,10,29.0,43.5,290.0
+516,20240415,102,Analytics Pro,5020, latam,Direct,Completed,21,79.0,82.95,1659.0
+517,20240722,104,Data Connector Pack,5023,LATAM,Direct,Completed,16,15.0,12.0,240.0
+518,20240714,103,Analytics Enterprise,5011,APAC,Partner,Completed,6,199.0,119.4,1194.0
+519,20240514,102,Analytics Pro,5015,EMEA,Marketplace,Completed,9,79.0,106.65,711.0
+520,20240213,106,Embedded Dashboards,5105,emea ,Marketplace,Completed,12,49.0,88.2,588.0
+521,20240717,105,Premium Support,5175, latam,Marketplace,Completed,14,120.0,252.0,1680.0
+522,20240831,103,Analytics Enterprise,5182,North America,Marketplace,Cancelled,3,199.0,59.7,597.0
+523,20240921,105,Premium Support,5037,north america,Partner,Completed,22,120.0,396.0,2640.0
+524,20240326,102,Analytics Pro,5010,LATAM,Direct,Completed,7,79.0,0.0,553.0
+525,20240413,106,Embedded Dashboards,5066,apac,Marketplace,Completed,5,49.0,36.75,245.0
+526,20240214,104,Data Connector Pack,5141,apac,Partner,Cancelled,18,15.0,27.0,270.0
+527,20240822,101,Analytics Starter,5150,LATAM,Direct,Completed,23,29.0,100.05,667.0
+528,20240317,102,Analytics Pro,5149,north america,Direct,Cancelled,19,79.0,225.15,1501.0
+529,20240221,103,Analytics Enterprise,5105,APAC,Partner,Completed,18,199.0,179.1,3582.0
+530,20241019,105,Premium Support,5044,APAC,Partner,Completed,16,120.0,0.0,1920.0
+531,20241112,105,Premium Support,5009,LATAM,Partner,Completed,22,120.0,264.0,2640.0
+532,20240126,106,Embedded Dashboards,5095,North America,Partner,Completed,16,49.0,39.2,784.0
+533,20240608,103,Analytics Enterprise,5058,EMEA,Partner,Completed,16,199.0,0.0,3184.0
+534,20240613,103,Analytics Enterprise,5154,north america,Direct,Completed,24,199.0,477.6,4776.0
+535,20240418,104,Data Connector Pack,5194,apac,Direct,Cancelled,24,15.0,36.0,360.0
+536,20240322,101,Analytics Starter,5103,EMEA,Marketplace,Cancelled,10,29.0,43.5,290.0
+537,20240115,102,Analytics Pro,5014,emea ,Direct,Completed,7,79.0,0.0,553.0
+538,20240126,103,Analytics Enterprise,5070,apac,Partner,Cancelled,23,199.0,0.0,4577.0
+539,20240722,106,Embedded Dashboards,5061,apac,Partner,Cancelled,4,49.0,0.0,196.0
+540,20240816,102,Analytics Pro,5141,apac,Partner,Completed,16,79.0,189.6,1264.0
+541,20240512,106,Embedded Dashboards,5072,North America,Partner,Completed,23,49.0,0.0,1127.0
+542,20240324,105,Premium Support,5056,emea ,Marketplace,Completed,25,120.0,0.0,3000.0
+543,20240517,106,Embedded Dashboards,5005,North America,Partner,Completed,14,49.0,102.9,686.0
+544,20241127,102,Analytics Pro,5057,APAC,Marketplace,Completed,20,79.0,0.0,1580.0
+545,20241230,106,Embedded Dashboards,5108,LATAM,Partner,Completed,21,49.0,51.45,1029.0
+546,20240509,102,Analytics Pro,5173,LATAM,Marketplace,Completed,15,79.0,59.25,1185.0
+547,20240104,105,Premium Support,5143,APAC,Partner,Completed,22,120.0,132.0,2640.0
+548,20240903,101,Analytics Starter,5163,apac,Partner,Completed,11,29.0,15.95,319.0
+549,20241201,106,Embedded Dashboards,5048,EMEA,Marketplace,Completed,21,49.0,51.45,1029.0
+550,20240130,105,Premium Support,5174,EMEA,Marketplace,Completed,13,120.0,78.0,1560.0
+551,20241201,104,Data Connector Pack,5107,LATAM,Partner,Completed,10,15.0,7.5,150.0
+552,20241025,106,Embedded Dashboards,5087,emea ,Marketplace,Cancelled,19,49.0,0.0,931.0
+553,20241122,104,Data Connector Pack,5129,APAC,Direct,Cancelled,22,15.0,16.5,330.0
+554,20240402,103,Analytics Enterprise,5032,APAC,Marketplace,Cancelled,4,199.0,79.6,796.0
+555,20240403,106,Embedded Dashboards,5056,apac,Direct,Completed,11,49.0,0.0,539.0
+556,20240803,103,Analytics Enterprise,5149,APAC,Partner,Completed,12,199.0,119.4,2388.0
+557,20240828,101,Analytics Starter,5148,north america,Partner,Completed,21,29.0,91.35,609.0
+558,20240913,101,Analytics Starter,5135,APAC,Partner,Completed,22,29.0,63.8,638.0
+559,20240318,102,Analytics Pro,5104, latam,Direct,Completed,7,79.0,27.65,553.0
+560,20240402,101,Analytics Starter,5161,EMEA,Partner,Completed,16,29.0,23.2,464.0
+561,20240103,104,Data Connector Pack,5194,EMEA,Marketplace,Completed,9,15.0,0.0,135.0
+562,20240907,101,Analytics Starter,5111,LATAM,Partner,Completed,5,29.0,21.75,145.0
+563,20240901,104,Data Connector Pack,5136,emea ,Marketplace,Completed,1,15.0,0.0,15.0
+564,20240108,103,Analytics Enterprise,5048,North America,Marketplace,Completed,25,199.0,746.25,4975.0
+565,20241116,106,Embedded Dashboards,5177,apac,Partner,Completed,8,49.0,0.0,392.0
+566,20240222,104,Data Connector Pack,5078,EMEA,Direct,Completed,17,15.0,38.25,255.0
+567,20240601,103,Analytics Enterprise,5152,apac,Partner,Completed,15,199.0,447.75,2985.0
+568,20240624,104,Data Connector Pack,5042,LATAM,Direct,Completed,12,15.0,0.0,180.0
+569,20240424,106,Embedded Dashboards,5187,North America,Marketplace,Cancelled,5,49.0,0.0,245.0
+570,20240327,101,Analytics Starter,5096,APAC,Marketplace,Cancelled,12,29.0,0.0,348.0
+571,20240125,105,Premium Support,5167,North America,Direct,Completed,2,120.0,0.0,240.0
+572,20240801,104,Data Connector Pack,5140,APAC,Partner,Completed,13,15.0,0.0,195.0
+573,20240415,106,Embedded Dashboards,5077,LATAM,Marketplace,Completed,22,49.0,0.0,1078.0
+574,20241205,105,Premium Support,5155,EMEA,Partner,Completed,9,120.0,162.0,1080.0
+575,20240918,106,Embedded Dashboards,5072,north america,Direct,Completed,20,49.0,0.0,980.0
+576,20240411,105,Premium Support,5133,emea ,Partner,Completed,7,120.0,42.0,840.0
+577,20240531,102,Analytics Pro,5127,emea ,Marketplace,Completed,2,79.0,23.7,158.0
+578,20240618,102,Analytics Pro,5171,north america,Direct,Cancelled,1,79.0,0.0,79.0
+579,20241208,104,Data Connector Pack,5199,north america,Marketplace,Completed,5,15.0,0.0,75.0
+580,20240511,106,Embedded Dashboards,5075,APAC,Partner,Completed,8,49.0,39.2,392.0
+581,20240221,102,Analytics Pro,5092,apac,Partner,Completed,2,79.0,7.9,158.0
+582,20240218,101,Analytics Starter,5169,EMEA,Partner,Completed,1,29.0,0.0,29.0
+583,20240812,105,Premium Support,5095,apac,Direct,Completed,9,120.0,0.0,1080.0
+584,20240724,104,Data Connector Pack,5098, latam,Partner,Completed,15,15.0,11.25,225.0
+585,20240227,102,Analytics Pro,5040,north america,Partner,Cancelled,23,79.0,0.0,1817.0
+586,20240904,105,Premium Support,5046,LATAM,Partner,Cancelled,22,120.0,264.0,2640.0
+587,20240115,106,Embedded Dashboards,5123, latam,Direct,Completed,24,49.0,0.0,1176.0
+588,20240813,101,Analytics Starter,5167,apac,Direct,Cancelled,3,29.0,4.35,87.0
+589,20241022,106,Embedded Dashboards,5171,apac,Marketplace,Cancelled,19,49.0,0.0,931.0
+590,20241218,106,Embedded Dashboards,5110,emea ,Partner,Completed,20,49.0,0.0,980.0
+591,20241205,106,Embedded Dashboards,5038,North America,Direct,Completed,21,49.0,102.9,1029.0
+592,20240915,104,Data Connector Pack,5019, latam,Partner,Completed,16,15.0,0.0,240.0
+593,20240618,103,Analytics Enterprise,5057,LATAM,Partner,Completed,2,199.0,59.7,398.0
+594,20240210,104,Data Connector Pack,5114,north america,Partner,Completed,15,15.0,33.75,225.0
+595,20240610,101,Analytics Starter,5026,LATAM,Partner,Completed,16,29.0,0.0,464.0
+596,20241012,105,Premium Support,5154,APAC,Marketplace,Cancelled,1,120.0,0.0,120.0
+597,20240415,106,Embedded Dashboards,5087,apac,Direct,Completed,22,49.0,107.8,1078.0
+598,20240820,103,Analytics Enterprise,5153, latam,Marketplace,Completed,18,199.0,537.3,3582.0
+599,20240819,101,Analytics Starter,5000,apac,Partner,Completed,4,29.0,0.0,116.0
+600,20241007,105,Premium Support,5011,EMEA,Partner,Completed,12,120.0,0.0,1440.0
+601,20240728,101,Analytics Starter,5050,emea ,Direct,Completed,9,29.0,39.15,261.0
+602,20240420,104,Data Connector Pack,5027,LATAM,Direct,Cancelled,7,15.0,5.25,105.0
+603,20240304,104,Data Connector Pack,5129,EMEA,Partner,Completed,15,15.0,33.75,225.0
+604,20240928,106,Embedded Dashboards,5110, latam,Marketplace,Completed,2,49.0,14.7,98.0
+605,20241220,105,Premium Support,5026,LATAM,Marketplace,Cancelled,6,120.0,0.0,720.0
+606,20241106,103,Analytics Enterprise,5107,emea ,Partner,Completed,17,199.0,338.3,3383.0
+607,20240624,103,Analytics Enterprise,5035,LATAM,Marketplace,Cancelled,15,199.0,0.0,2985.0
+608,20240602,106,Embedded Dashboards,5182,emea ,Direct,Completed,18,49.0,44.1,882.0
+609,20241115,106,Embedded Dashboards,5172,EMEA,Marketplace,Completed,10,49.0,24.5,490.0
+610,20240914,105,Premium Support,5181,north america,Partner,Cancelled,23,120.0,138.0,2760.0
+611,20240902,105,Premium Support,5172,APAC,Partner,Completed,19,120.0,228.0,2280.0
+612,20240924,101,Analytics Starter,5037,North America,Marketplace,Completed,1,29.0,2.9,29.0
+613,20240412,103,Analytics Enterprise,5073,APAC,Direct,Completed,25,199.0,0.0,4975.0
+614,20241219,103,Analytics Enterprise,5008,apac,Partner,Completed,7,199.0,208.95,1393.0
+615,20241111,106,Embedded Dashboards,5057,LATAM,Direct,Cancelled,24,49.0,176.4,1176.0
+616,20241222,103,Analytics Enterprise,5097,LATAM,Partner,Completed,23,199.0,0.0,4577.0
+617,20241009,101,Analytics Starter,5051, latam,Direct,Completed,1,29.0,1.45,29.0
+618,20241028,105,Premium Support,5050,emea ,Partner,Completed,24,120.0,432.0,2880.0
+619,20240331,106,Embedded Dashboards,5044,north america,Partner,Completed,3,49.0,0.0,147.0
+620,20240807,103,Analytics Enterprise,5033,EMEA,Marketplace,Completed,18,199.0,179.1,3582.0
+621,20240103,103,Analytics Enterprise,5010,EMEA,Partner,Cancelled,15,199.0,0.0,2985.0
+622,20240127,106,Embedded Dashboards,5125,apac,Direct,Completed,20,49.0,49.0,980.0
+623,20240926,102,Analytics Pro,5017,EMEA,Partner,Cancelled,6,79.0,71.1,474.0
+624,20241001,104,Data Connector Pack,5056,emea ,Marketplace,Completed,3,15.0,2.25,45.0
+625,20240618,103,Analytics Enterprise,5192, latam,Marketplace,Completed,10,199.0,0.0,1990.0
+626,20240228,106,Embedded Dashboards,5061,emea ,Direct,Completed,12,49.0,58.8,588.0
+627,20240714,101,Analytics Starter,5138,APAC,Direct,Cancelled,13,29.0,18.85,377.0
+628,20240710,105,Premium Support,5124,North America,Partner,Completed,17,120.0,204.0,2040.0
+629,20240613,105,Premium Support,5042,North America,Marketplace,Completed,3,120.0,0.0,360.0
+630,20240417,106,Embedded Dashboards,5175,LATAM,Direct,Completed,21,49.0,0.0,1029.0
+631,20241002,106,Embedded Dashboards,5165,north america,Marketplace,Completed,24,49.0,117.6,1176.0
+632,20240113,104,Data Connector Pack,5009,north america,Direct,Completed,23,15.0,17.25,345.0
+633,20240401,103,Analytics Enterprise,5147,emea ,Partner,Completed,18,199.0,0.0,3582.0
+634,20240717,104,Data Connector Pack,5110,apac,Direct,Completed,21,15.0,31.5,315.0
+635,20241210,101,Analytics Starter,5164,north america,Marketplace,Cancelled,18,29.0,0.0,522.0
+636,20240124,106,Embedded Dashboards,5128,north america,Partner,Completed,3,49.0,7.35,147.0
+637,20241106,101,Analytics Starter,5097,LATAM,Marketplace,Completed,10,29.0,29.0,290.0
+638,20240830,102,Analytics Pro,5034,LATAM,Marketplace,Completed,18,79.0,0.0,1422.0
+639,20241120,102,Analytics Pro,5002,EMEA,Direct,Completed,10,79.0,39.5,790.0
+640,20240103,105,Premium Support,5137,north america,Partner,Completed,20,120.0,240.0,2400.0
+641,20240625,102,Analytics Pro,5036,EMEA,Direct,Completed,14,79.0,165.9,1106.0
+642,20241111,103,Analytics Enterprise,5046,North America,Marketplace,Completed,7,199.0,0.0,1393.0
+643,20241126,105,Premium Support,5171,north america,Partner,Completed,3,120.0,18.0,360.0
+644,20240411,106,Embedded Dashboards,5084,apac,Direct,Completed,19,49.0,93.1,931.0
+645,20240221,103,Analytics Enterprise,5049,apac,Partner,Completed,20,199.0,0.0,3980.0
+646,20240617,105,Premium Support,5177,EMEA,Marketplace,Cancelled,22,120.0,132.0,2640.0
+647,20240705,103,Analytics Enterprise,5001,apac,Direct,Completed,14,199.0,0.0,2786.0
+648,20241230,106,Embedded Dashboards,5070,apac,Direct,Completed,21,49.0,102.9,1029.0
+649,20240902,104,Data Connector Pack,5198,APAC,Partner,Cancelled,15,15.0,11.25,225.0
+650,20240225,102,Analytics Pro,5020,APAC,Direct,Cancelled,21,79.0,248.85,1659.0
+651,20240410,103,Analytics Enterprise,5186,north america,Direct,Cancelled,24,199.0,0.0,4776.0
+652,20241119,101,Analytics Starter,5103,emea ,Direct,Cancelled,19,29.0,82.65,551.0
+653,20240513,105,Premium Support,5167,EMEA,Partner,Completed,18,120.0,216.0,2160.0
+654,20240424,105,Premium Support,5034, latam,Marketplace,Cancelled,24,120.0,144.0,2880.0
+655,20240216,104,Data Connector Pack,5002,emea ,Marketplace,Completed,12,15.0,27.0,180.0
+656,20240920,102,Analytics Pro,5045,EMEA,Marketplace,Completed,15,79.0,0.0,1185.0
+657,20240702,101,Analytics Starter,5059,north america,Partner,Completed,8,29.0,23.2,232.0
+658,20240429,101,Analytics Starter,5132,apac,Partner,Completed,22,29.0,0.0,638.0
+659,20240820,101,Analytics Starter,5026,APAC,Marketplace,Completed,2,29.0,2.9,58.0
+660,20241023,105,Premium Support,5096,LATAM,Partner,Cancelled,19,120.0,0.0,2280.0
+661,20241130,101,Analytics Starter,5096,emea ,Marketplace,Completed,17,29.0,24.65,493.0
+662,20240629,103,Analytics Enterprise,5154,North America,Marketplace,Completed,16,199.0,318.4,3184.0
+663,20240813,102,Analytics Pro,5131,APAC,Direct,Completed,8,79.0,0.0,632.0
+664,20240405,102,Analytics Pro,5183,north america,Marketplace,Completed,12,79.0,142.2,948.0
+665,20240731,103,Analytics Enterprise,5123, latam,Partner,Completed,24,199.0,0.0,4776.0
+666,20241029,102,Analytics Pro,5005,emea ,Direct,Completed,21,79.0,165.9,1659.0
+667,20241020,105,Premium Support,5161,North America,Marketplace,Completed,6,120.0,0.0,720.0
+668,20240129,102,Analytics Pro,5132,LATAM,Marketplace,Cancelled,9,79.0,0.0,711.0
+669,20241122,101,Analytics Starter,5021,emea ,Partner,Cancelled,24,29.0,34.8,696.0
+670,20240829,104,Data Connector Pack,5105,EMEA,Marketplace,Completed,6,15.0,0.0,90.0
+671,20241115,106,Embedded Dashboards,5042,apac,Partner,Cancelled,17,49.0,41.65,833.0
+672,20241029,101,Analytics Starter,5098,EMEA,Direct,Completed,8,29.0,23.2,232.0
+673,20240413,105,Premium Support,5038,north america,Direct,Completed,17,120.0,204.0,2040.0
+674,20241110,105,Premium Support,5128,north america,Direct,Completed,2,120.0,36.0,240.0
+675,20241203,102,Analytics Pro,5000,LATAM,Marketplace,Completed,20,79.0,237.0,1580.0
+676,20240708,101,Analytics Starter,5109,emea ,Partner,Completed,23,29.0,100.05,667.0
+677,20240628,105,Premium Support,5025,LATAM,Direct,Completed,24,120.0,432.0,2880.0
+678,20240901,102,Analytics Pro,5153,LATAM,Partner,Completed,3,79.0,11.85,237.0
+679,20240103,106,Embedded Dashboards,5147,north america,Marketplace,Completed,24,49.0,0.0,1176.0
+680,20240711,106,Embedded Dashboards,5104,apac,Direct,Completed,7,49.0,17.15,343.0
+681,20240806,106,Embedded Dashboards,5066,LATAM,Marketplace,Completed,19,49.0,46.55,931.0
+682,20241109,103,Analytics Enterprise,5193,emea ,Partner,Cancelled,22,199.0,437.8,4378.0
+683,20241012,104,Data Connector Pack,5143, latam,Partner,Completed,6,15.0,4.5,90.0
+684,20241022,103,Analytics Enterprise,5188,EMEA,Marketplace,Completed,25,199.0,497.5,4975.0
+685,20240427,104,Data Connector Pack,5025,emea ,Marketplace,Completed,23,15.0,0.0,345.0
+686,20240622,105,Premium Support,5041,LATAM,Marketplace,Completed,20,120.0,0.0,2400.0
+687,20240216,102,Analytics Pro,5111,north america,Direct,Completed,16,79.0,189.6,1264.0
+688,20240423,103,Analytics Enterprise,5009,LATAM,Partner,Cancelled,3,199.0,89.55,597.0
+689,20241201,105,Premium Support,5014,EMEA,Marketplace,Completed,10,120.0,180.0,1200.0
+690,20240812,101,Analytics Starter,5073,emea ,Direct,Cancelled,7,29.0,30.45,203.0
+691,20240918,105,Premium Support,5157,EMEA,Marketplace,Completed,23,120.0,0.0,2760.0
+692,20240703,102,Analytics Pro,5040,north america,Partner,Completed,21,79.0,0.0,1659.0
+693,20240629,106,Embedded Dashboards,5150,emea ,Marketplace,Completed,13,49.0,63.7,637.0
+694,20241226,101,Analytics Starter,5072,apac,Partner,Completed,3,29.0,13.05,87.0
+695,20240425,105,Premium Support,5103,North America,Partner,Completed,7,120.0,84.0,840.0
+696,20240727,105,Premium Support,5018,APAC,Partner,Completed,4,120.0,72.0,480.0
+697,20240919,103,Analytics Enterprise,5064, latam,Partner,Cancelled,18,199.0,537.3,3582.0
+698,20240904,102,Analytics Pro,5198, latam,Marketplace,Completed,25,79.0,98.75,1975.0
+699,20241027,101,Analytics Starter,5066,north america,Partner,Completed,16,29.0,0.0,464.0
+700,20241212,106,Embedded Dashboards,5105,apac,Marketplace,Cancelled,8,49.0,19.6,392.0
+701,20240105,106,Embedded Dashboards,5073,north america,Partner,Completed,9,49.0,0.0,441.0
+702,20240208,105,Premium Support,5080,apac,Direct,Cancelled,6,120.0,72.0,720.0
+703,20240517,102,Analytics Pro,5127,emea ,Direct,Completed,24,79.0,0.0,1896.0
+704,20240515,102,Analytics Pro,5063,apac,Direct,Completed,8,79.0,0.0,632.0
+705,20240302,101,Analytics Starter,5157,North America,Marketplace,Completed,22,29.0,63.8,638.0
+706,20240903,103,Analytics Enterprise,5126,APAC,Partner,Completed,20,199.0,199.0,3980.0
+707,20240918,103,Analytics Enterprise,5192,EMEA,Direct,Cancelled,13,199.0,0.0,2587.0
+708,20240804,104,Data Connector Pack,5128,apac,Partner,Completed,18,15.0,0.0,270.0
+709,20240822,101,Analytics Starter,5117,apac,Marketplace,Completed,23,29.0,100.05,667.0
+710,20240107,106,Embedded Dashboards,5148,north america,Partner,Completed,7,49.0,34.3,343.0
+711,20241109,103,Analytics Enterprise,5067,emea ,Partner,Completed,6,199.0,179.1,1194.0
+712,20241109,103,Analytics Enterprise,5127,LATAM,Direct,Completed,12,199.0,0.0,2388.0
+713,20241224,103,Analytics Enterprise,5071, latam,Direct,Cancelled,12,199.0,238.8,2388.0
+714,20240308,105,Premium Support,5025,APAC,Direct,Cancelled,22,120.0,0.0,2640.0
+715,20240809,104,Data Connector Pack,5189,EMEA,Partner,Completed,7,15.0,0.0,105.0
+716,20240331,104,Data Connector Pack,5161,apac,Partner,Completed,16,15.0,0.0,240.0
+717,20240508,105,Premium Support,5101,north america,Marketplace,Completed,19,120.0,0.0,2280.0
+718,20240131,102,Analytics Pro,5161,north america,Partner,Completed,9,79.0,71.1,711.0
+719,20240513,103,Analytics Enterprise,5142,APAC,Partner,Completed,12,199.0,358.2,2388.0
+720,20240729,101,Analytics Starter,5050,EMEA,Partner,Completed,12,29.0,52.2,348.0
+721,20240615,106,Embedded Dashboards,5198, latam,Direct,Completed,17,49.0,83.3,833.0
+722,20241110,103,Analytics Enterprise,5042,apac,Partner,Cancelled,15,199.0,0.0,2985.0
+723,20241019,104,Data Connector Pack,5041,apac,Direct,Completed,3,15.0,0.0,45.0
+724,20240611,106,Embedded Dashboards,5154,LATAM,Partner,Completed,10,49.0,24.5,490.0
+725,20240704,106,Embedded Dashboards,5115,LATAM,Direct,Completed,19,49.0,139.65,931.0
+726,20240112,102,Analytics Pro,5169,APAC,Marketplace,Completed,24,79.0,0.0,1896.0
+727,20240417,102,Analytics Pro,5024,north america,Partner,Cancelled,13,79.0,0.0,1027.0
+728,20240128,101,Analytics Starter,5134,north america,Direct,Completed,25,29.0,72.5,725.0
+729,20241112,102,Analytics Pro,5079,emea ,Direct,Completed,3,79.0,23.7,237.0
+730,20240814,106,Embedded Dashboards,5134,EMEA,Direct,Completed,5,49.0,0.0,245.0
+731,20241205,103,Analytics Enterprise,5119,APAC,Marketplace,Completed,11,199.0,218.9,2189.0
+732,20240310,106,Embedded Dashboards,5151, latam,Marketplace,Cancelled,18,49.0,0.0,882.0
+733,20240810,105,Premium Support,5079,apac,Partner,Cancelled,21,120.0,378.0,2520.0
+734,20240426,101,Analytics Starter,5093,LATAM,Partner,Completed,15,29.0,21.75,435.0
+735,20240604,101,Analytics Starter,5194,EMEA,Partner,Completed,1,29.0,4.35,29.0
+736,20240828,105,Premium Support,5193, latam,Partner,Completed,1,120.0,12.0,120.0
+737,20240808,103,Analytics Enterprise,5001,apac,Direct,Completed,20,199.0,0.0,3980.0
+738,20241014,104,Data Connector Pack,5041,LATAM,Partner,Completed,13,15.0,0.0,195.0
+739,20240514,101,Analytics Starter,5132,APAC,Partner,Cancelled,14,29.0,0.0,406.0
+740,20240517,104,Data Connector Pack,5046,EMEA,Partner,Completed,7,15.0,0.0,105.0
+741,20241122,104,Data Connector Pack,5069, latam,Direct,Completed,20,15.0,30.0,300.0
+742,20240110,102,Analytics Pro,5005,EMEA,Direct,Completed,2,79.0,23.7,158.0
+743,20240517,102,Analytics Pro,5186,North America,Direct,Completed,23,79.0,181.7,1817.0
+744,20240318,101,Analytics Starter,5087,LATAM,Partner,Completed,16,29.0,0.0,464.0
+745,20240709,104,Data Connector Pack,5084,north america,Direct,Completed,23,15.0,0.0,345.0
+746,20240516,104,Data Connector Pack,5120,EMEA,Direct,Completed,3,15.0,6.75,45.0
+747,20240714,101,Analytics Starter,5098, latam,Direct,Completed,4,29.0,0.0,116.0
+748,20240411,104,Data Connector Pack,5133,emea ,Partner,Completed,24,15.0,0.0,360.0
+749,20241214,103,Analytics Enterprise,5161,North America,Marketplace,Cancelled,11,199.0,0.0,2189.0
+750,20240923,101,Analytics Starter,5163,APAC,Direct,Completed,9,29.0,26.1,261.0
+751,20240127,106,Embedded Dashboards,5060,LATAM,Partner,Completed,7,49.0,0.0,343.0
+752,20240326,103,Analytics Enterprise,5101,emea ,Direct,Completed,19,199.0,0.0,3781.0
+753,20241024,106,Embedded Dashboards,5039,apac,Direct,Completed,16,49.0,117.6,784.0
+754,20240321,104,Data Connector Pack,5086,North America,Direct,Completed,3,15.0,6.75,45.0
+755,20241126,102,Analytics Pro,5027,EMEA,Partner,Completed,23,79.0,272.55,1817.0
+756,20240611,105,Premium Support,5112,emea ,Direct,Completed,21,120.0,126.0,2520.0
+757,20240702,106,Embedded Dashboards,5010, latam,Marketplace,Completed,5,49.0,12.25,245.0
+758,20241013,103,Analytics Enterprise,5048,EMEA,Marketplace,Completed,18,199.0,358.2,3582.0
+759,20240614,106,Embedded Dashboards,5153,EMEA,Direct,Cancelled,15,49.0,36.75,735.0
+760,20240320,104,Data Connector Pack,5138,apac,Partner,Completed,10,15.0,7.5,150.0
+761,20241122,105,Premium Support,5004,apac,Marketplace,Completed,13,120.0,0.0,1560.0
+762,20240613,106,Embedded Dashboards,5099,emea ,Marketplace,Completed,3,49.0,22.05,147.0
+763,20241009,102,Analytics Pro,5082,LATAM,Marketplace,Completed,20,79.0,79.0,1580.0
+764,20240226,101,Analytics Starter,5011,EMEA,Direct,Completed,17,29.0,0.0,493.0
+765,20240413,101,Analytics Starter,5025,North America,Marketplace,Completed,16,29.0,0.0,464.0
+766,20241202,104,Data Connector Pack,5179,APAC,Direct,Completed,17,15.0,38.25,255.0
+767,20240423,105,Premium Support,5003,emea ,Marketplace,Completed,23,120.0,0.0,2760.0
+768,20240210,104,Data Connector Pack,5092,LATAM,Partner,Completed,21,15.0,0.0,315.0
+769,20241111,103,Analytics Enterprise,5187,north america,Partner,Completed,17,199.0,0.0,3383.0
+770,20240420,105,Premium Support,5185,emea ,Marketplace,Completed,4,120.0,0.0,480.0
+771,20240407,102,Analytics Pro,5145,EMEA,Marketplace,Cancelled,17,79.0,0.0,1343.0
+772,20240731,106,Embedded Dashboards,5091, latam,Marketplace,Completed,4,49.0,29.4,196.0
+773,20240223,102,Analytics Pro,5102,apac,Marketplace,Completed,6,79.0,71.1,474.0
+774,20240930,105,Premium Support,5080,apac,Partner,Completed,15,120.0,90.0,1800.0
+775,20241120,104,Data Connector Pack,5155,emea ,Marketplace,Cancelled,24,15.0,18.0,360.0
+776,20240419,104,Data Connector Pack,5190,APAC,Partner,Completed,25,15.0,56.25,375.0
+777,20240817,104,Data Connector Pack,5072,North America,Marketplace,Completed,1,15.0,0.0,15.0
+778,20240603,101,Analytics Starter,5054,apac,Direct,Completed,10,29.0,0.0,290.0
+779,20241010,105,Premium Support,5146,EMEA,Direct,Completed,18,120.0,324.0,2160.0
+780,20240823,103,Analytics Enterprise,5067,apac,Marketplace,Completed,5,199.0,0.0,995.0
+781,20240429,103,Analytics Enterprise,5146,LATAM,Marketplace,Completed,10,199.0,0.0,1990.0
+782,20240209,106,Embedded Dashboards,5044, latam,Marketplace,Cancelled,11,49.0,53.9,539.0
+783,20240218,105,Premium Support,5009,LATAM,Direct,Completed,21,120.0,126.0,2520.0
+784,20240620,103,Analytics Enterprise,5030,emea ,Marketplace,Cancelled,14,199.0,278.6,2786.0
+785,20240106,106,Embedded Dashboards,5013,APAC,Marketplace,Completed,25,49.0,122.5,1225.0
+786,20240612,105,Premium Support,5083,emea ,Direct,Completed,19,120.0,0.0,2280.0
+787,20241210,106,Embedded Dashboards,5192,north america,Direct,Completed,13,49.0,63.7,637.0
+788,20240528,104,Data Connector Pack,5086,north america,Partner,Cancelled,5,15.0,0.0,75.0
+789,20240126,105,Premium Support,5021,LATAM,Marketplace,Completed,13,120.0,78.0,1560.0
+790,20241223,102,Analytics Pro,5123,emea ,Partner,Completed,25,79.0,0.0,1975.0
+791,20241129,105,Premium Support,5157,emea ,Direct,Completed,7,120.0,126.0,840.0
+792,20240516,104,Data Connector Pack,5022,north america,Marketplace,Completed,11,15.0,24.75,165.0
+793,20240804,103,Analytics Enterprise,5082,apac,Marketplace,Completed,12,199.0,0.0,2388.0
+794,20240605,102,Analytics Pro,5113,EMEA,Partner,Completed,12,79.0,142.2,948.0
+795,20240429,102,Analytics Pro,5039,north america,Direct,Completed,22,79.0,86.9,1738.0
+796,20240504,105,Premium Support,5003,apac,Marketplace,Completed,5,120.0,30.0,600.0
+797,20240605,104,Data Connector Pack,5084,emea ,Marketplace,Cancelled,16,15.0,0.0,240.0
+798,20240418,102,Analytics Pro,5192,APAC,Marketplace,Completed,18,79.0,213.3,1422.0
+799,20241114,106,Embedded Dashboards,5096,North America,Partner,Completed,5,49.0,0.0,245.0
+800,20240131,103,Analytics Enterprise,5069,North America,Partner,Completed,7,199.0,208.95,1393.0
+801,20240204,104,Data Connector Pack,5169,apac,Direct,Completed,22,15.0,16.5,330.0
+802,20240529,106,Embedded Dashboards,5097,north america,Partner,Completed,13,49.0,0.0,637.0
+803,20241101,105,Premium Support,5050, latam,Marketplace,Completed,3,120.0,0.0,360.0
+804,20240121,102,Analytics Pro,5085, latam,Partner,Completed,17,79.0,67.15,1343.0
+805,20240110,103,Analytics Enterprise,5090,APAC,Direct,Cancelled,22,199.0,218.9,4378.0
+806,20240521,101,Analytics Starter,5099,North America,Marketplace,Completed,21,29.0,30.45,609.0
+807,20240425,102,Analytics Pro,5168,EMEA,Direct,Completed,11,79.0,86.9,869.0
+808,20240923,106,Embedded Dashboards,5106,emea ,Marketplace,Completed,20,49.0,0.0,980.0
+809,20240806,103,Analytics Enterprise,5114,EMEA,Direct,Completed,20,199.0,199.0,3980.0
+810,20241024,105,Premium Support,5035,APAC,Marketplace,Cancelled,22,120.0,0.0,2640.0
+811,20240310,104,Data Connector Pack,5167,EMEA,Partner,Completed,25,15.0,0.0,375.0
+812,20241012,105,Premium Support,5047,apac,Direct,Completed,24,120.0,0.0,2880.0
+813,20240612,104,Data Connector Pack,5113,APAC,Direct,Completed,14,15.0,10.5,210.0
+814,20240224,102,Analytics Pro,5195,APAC,Marketplace,Cancelled,6,79.0,0.0,474.0
+815,20241109,102,Analytics Pro,5059,North America,Partner,Completed,20,79.0,0.0,1580.0
+816,20241218,104,Data Connector Pack,5154, latam,Marketplace,Completed,5,15.0,11.25,75.0
+817,20240404,104,Data Connector Pack,5035,EMEA,Direct,Completed,16,15.0,24.0,240.0
+818,20240117,104,Data Connector Pack,5069,LATAM,Direct,Completed,25,15.0,0.0,375.0
+819,20240414,101,Analytics Starter,5157, latam,Marketplace,Completed,6,29.0,17.4,174.0
+820,20240822,102,Analytics Pro,5198,North America,Marketplace,Completed,14,79.0,110.6,1106.0
+821,20240609,104,Data Connector Pack,5152,North America,Marketplace,Completed,20,15.0,45.0,300.0
+822,20240819,104,Data Connector Pack,5132,LATAM,Marketplace,Completed,2,15.0,0.0,30.0
+823,20241012,104,Data Connector Pack,5048,APAC,Partner,Completed,17,15.0,0.0,255.0
+824,20240604,103,Analytics Enterprise,5108,APAC,Marketplace,Completed,15,199.0,0.0,2985.0
+825,20241219,105,Premium Support,5165, latam,Direct,Cancelled,5,120.0,60.0,600.0
+826,20240227,102,Analytics Pro,5178,EMEA,Partner,Completed,25,79.0,296.25,1975.0
+827,20240614,104,Data Connector Pack,5116,emea ,Partner,Completed,1,15.0,0.0,15.0
+828,20240508,103,Analytics Enterprise,5183,north america,Direct,Completed,23,199.0,0.0,4577.0
+829,20241227,104,Data Connector Pack,5021,LATAM,Marketplace,Cancelled,21,15.0,15.75,315.0
+830,20241109,102,Analytics Pro,5097,North America,Direct,Completed,13,79.0,154.05,1027.0
+831,20241016,106,Embedded Dashboards,5037,EMEA,Marketplace,Completed,5,49.0,0.0,245.0
+832,20240802,103,Analytics Enterprise,5073,EMEA,Direct,Completed,10,199.0,199.0,1990.0
+833,20240413,101,Analytics Starter,5003, latam,Partner,Completed,20,29.0,29.0,580.0
+834,20241005,101,Analytics Starter,5060,emea ,Marketplace,Completed,20,29.0,58.0,580.0
+835,20240820,104,Data Connector Pack,5153,North America,Direct,Cancelled,15,15.0,0.0,225.0
+836,20240522,105,Premium Support,5053,North America,Direct,Completed,21,120.0,378.0,2520.0
+837,20240129,106,Embedded Dashboards,5037,North America,Marketplace,Cancelled,12,49.0,0.0,588.0
+838,20241104,103,Analytics Enterprise,5012,north america,Partner,Completed,11,199.0,0.0,2189.0
+839,20240323,106,Embedded Dashboards,5169,EMEA,Partner,Cancelled,10,49.0,73.5,490.0
+840,20240703,101,Analytics Starter,5082,apac,Partner,Completed,3,29.0,4.35,87.0
+841,20240806,105,Premium Support,5120,EMEA,Direct,Completed,3,120.0,18.0,360.0
+842,20240617,105,Premium Support,5053,emea ,Marketplace,Completed,14,120.0,252.0,1680.0
+843,20240225,105,Premium Support,5022, latam,Marketplace,Cancelled,24,120.0,432.0,2880.0
+844,20241227,103,Analytics Enterprise,5081,APAC,Marketplace,Cancelled,14,199.0,417.9,2786.0
+845,20241115,103,Analytics Enterprise,5144, latam,Marketplace,Completed,5,199.0,149.25,995.0
+846,20240909,102,Analytics Pro,5181,APAC,Direct,Completed,20,79.0,0.0,1580.0
+847,20240301,101,Analytics Starter,5188,emea ,Marketplace,Completed,15,29.0,0.0,435.0
+848,20240730,101,Analytics Starter,5143,emea ,Direct,Completed,11,29.0,15.95,319.0
+849,20241219,103,Analytics Enterprise,5078,APAC,Marketplace,Cancelled,9,199.0,0.0,1791.0
+850,20240614,101,Analytics Starter,5087,LATAM,Marketplace,Cancelled,4,29.0,5.8,116.0
+851,20241111,101,Analytics Starter,5084,apac,Marketplace,Completed,6,29.0,0.0,174.0
+852,20240830,101,Analytics Starter,5123,EMEA,Marketplace,Completed,21,29.0,0.0,609.0
+853,20241001,103,Analytics Enterprise,5190,North America,Marketplace,Completed,15,199.0,298.5,2985.0
+854,20241016,106,Embedded Dashboards,5142,North America,Direct,Cancelled,22,49.0,53.9,1078.0
+855,20241216,103,Analytics Enterprise,5038,APAC,Direct,Completed,12,199.0,0.0,2388.0
+856,20240711,106,Embedded Dashboards,5146,LATAM,Direct,Cancelled,18,49.0,0.0,882.0
+857,20240229,103,Analytics Enterprise,5181,North America,Partner,Completed,23,199.0,228.85,4577.0
+858,20240214,104,Data Connector Pack,5115,APAC,Direct,Cancelled,8,15.0,6.0,120.0
+859,20240603,102,Analytics Pro,5009,emea ,Direct,Completed,4,79.0,15.8,316.0
+860,20240916,101,Analytics Starter,5039,emea ,Partner,Completed,16,29.0,69.6,464.0
+861,20240925,103,Analytics Enterprise,5036,north america,Marketplace,Completed,25,199.0,248.75,4975.0
+862,20240415,106,Embedded Dashboards,5099,north america,Direct,Completed,2,49.0,9.8,98.0
+863,20240123,106,Embedded Dashboards,5085, latam,Direct,Completed,20,49.0,0.0,980.0
+864,20240923,106,Embedded Dashboards,5005,APAC,Marketplace,Completed,24,49.0,58.8,1176.0
+865,20240613,102,Analytics Pro,5070,apac,Partner,Completed,7,79.0,27.65,553.0
+866,20240519,102,Analytics Pro,5029,North America,Marketplace,Cancelled,6,79.0,23.7,474.0
+867,20240920,101,Analytics Starter,5089,apac,Partner,Completed,7,29.0,30.45,203.0
+868,20241226,103,Analytics Enterprise,5043,north america,Partner,Cancelled,19,199.0,0.0,3781.0
+869,20240622,105,Premium Support,5033,North America,Partner,Completed,15,120.0,0.0,1800.0
+870,20240224,104,Data Connector Pack,5109,LATAM,Direct,Cancelled,2,15.0,0.0,30.0
+871,20241030,106,Embedded Dashboards,5157,apac,Partner,Completed,23,49.0,112.7,1127.0
+872,20240411,106,Embedded Dashboards,5020, latam,Marketplace,Completed,25,49.0,183.75,1225.0
+873,20240217,106,Embedded Dashboards,5116,APAC,Marketplace,Completed,15,49.0,0.0,735.0
+874,20240828,102,Analytics Pro,5157,APAC,Partner,Completed,8,79.0,0.0,632.0
+875,20240403,106,Embedded Dashboards,5083, latam,Partner,Completed,22,49.0,53.9,1078.0
+876,20240203,104,Data Connector Pack,5122, latam,Direct,Completed,4,15.0,3.0,60.0
+877,20240627,105,Premium Support,5130,north america,Partner,Completed,19,120.0,0.0,2280.0
+878,20240615,105,Premium Support,5077, latam,Partner,Cancelled,21,120.0,0.0,2520.0
+879,20240730,102,Analytics Pro,5140,EMEA,Partner,Completed,20,79.0,0.0,1580.0
+880,20240203,103,Analytics Enterprise,5110,LATAM,Marketplace,Completed,7,199.0,208.95,1393.0
+881,20241005,106,Embedded Dashboards,5169,north america,Marketplace,Cancelled,8,49.0,0.0,392.0
+882,20240906,101,Analytics Starter,5118,apac,Marketplace,Completed,19,29.0,82.65,551.0
+883,20240815,102,Analytics Pro,5017,north america,Marketplace,Cancelled,10,79.0,79.0,790.0
+884,20240713,103,Analytics Enterprise,5023,emea ,Direct,Cancelled,16,199.0,0.0,3184.0
+885,20241121,101,Analytics Starter,5169,EMEA,Partner,Cancelled,25,29.0,0.0,725.0
+886,20240529,104,Data Connector Pack,5114,emea ,Direct,Completed,20,15.0,45.0,300.0
+887,20240602,105,Premium Support,5111,apac,Direct,Cancelled,22,120.0,132.0,2640.0
+888,20240105,105,Premium Support,5032,APAC,Direct,Completed,17,120.0,204.0,2040.0
+889,20241008,101,Analytics Starter,5091,north america,Partner,Completed,1,29.0,4.35,29.0
+890,20240430,104,Data Connector Pack,5100,apac,Marketplace,Completed,23,15.0,51.75,345.0
+891,20240726,104,Data Connector Pack,5054,EMEA,Partner,Completed,14,15.0,31.5,210.0
+892,20240406,105,Premium Support,5106,EMEA,Partner,Completed,13,120.0,78.0,1560.0
+893,20240309,101,Analytics Starter,5036, latam,Marketplace,Completed,3,29.0,0.0,87.0
+894,20240310,101,Analytics Starter,5116,LATAM,Marketplace,Completed,5,29.0,14.5,145.0
+895,20240820,105,Premium Support,5115,LATAM,Partner,Completed,14,120.0,252.0,1680.0
+896,20240405,104,Data Connector Pack,5147, latam,Marketplace,Completed,20,15.0,0.0,300.0
+897,20241230,105,Premium Support,5139,apac,Direct,Completed,9,120.0,108.0,1080.0
+898,20241017,104,Data Connector Pack,5028, latam,Marketplace,Completed,23,15.0,17.25,345.0
+899,20240313,106,Embedded Dashboards,5192,APAC,Partner,Cancelled,24,49.0,176.4,1176.0
+900,20240210,105,Premium Support,5062, latam,Marketplace,Completed,20,120.0,0.0,2400.0
+901,20241216,106,Embedded Dashboards,5079,North America,Partner,Cancelled,18,49.0,132.3,882.0
+902,20240106,104,Data Connector Pack,5120,apac,Partner,Completed,15,15.0,33.75,225.0
+903,20240530,103,Analytics Enterprise,5177,APAC,Marketplace,Cancelled,6,199.0,0.0,1194.0
+904,20240513,101,Analytics Starter,5148,EMEA,Marketplace,Completed,21,29.0,60.9,609.0
+905,20241202,103,Analytics Enterprise,5006,APAC,Partner,Completed,24,199.0,716.4,4776.0
+906,20240305,105,Premium Support,5064,EMEA,Marketplace,Completed,3,120.0,18.0,360.0
+907,20240520,103,Analytics Enterprise,5154,EMEA,Marketplace,Completed,1,199.0,0.0,199.0
+908,20241203,104,Data Connector Pack,5066,emea ,Partner,Completed,12,15.0,0.0,180.0
+909,20240927,101,Analytics Starter,5037,EMEA,Partner,Completed,11,29.0,0.0,319.0
+910,20240715,102,Analytics Pro,5185,EMEA,Direct,Cancelled,22,79.0,173.8,1738.0
+911,20240625,101,Analytics Starter,5193,north america,Direct,Completed,21,29.0,30.45,609.0
+912,20240825,104,Data Connector Pack,5121,emea ,Partner,Completed,16,15.0,12.0,240.0
+913,20240830,103,Analytics Enterprise,5111,North America,Partner,Completed,5,199.0,149.25,995.0
+914,20240714,106,Embedded Dashboards,5174,North America,Direct,Cancelled,11,49.0,80.85,539.0
+915,20241122,103,Analytics Enterprise,5166,APAC,Partner,Completed,14,199.0,417.9,2786.0
+916,20240516,101,Analytics Starter,5100, latam,Marketplace,Completed,9,29.0,39.15,261.0
+917,20241210,105,Premium Support,5133,apac,Marketplace,Completed,25,120.0,0.0,3000.0
+918,20240609,105,Premium Support,5017,North America,Partner,Completed,1,120.0,0.0,120.0
+919,20240925,101,Analytics Starter,5089,emea ,Marketplace,Completed,22,29.0,63.8,638.0
+920,20240508,102,Analytics Pro,5158,north america,Direct,Cancelled,2,79.0,0.0,158.0
+921,20241202,102,Analytics Pro,5181,north america,Direct,Cancelled,20,79.0,0.0,1580.0
+922,20240307,104,Data Connector Pack,5047,north america,Marketplace,Completed,22,15.0,49.5,330.0
+923,20240509,103,Analytics Enterprise,5163, latam,Partner,Completed,15,199.0,0.0,2985.0
+924,20241220,106,Embedded Dashboards,5065,EMEA,Direct,Completed,25,49.0,61.25,1225.0
+925,20240201,104,Data Connector Pack,5015,APAC,Partner,Completed,13,15.0,9.75,195.0
+926,20240813,101,Analytics Starter,5156,LATAM,Direct,Completed,16,29.0,0.0,464.0
+927,20240225,102,Analytics Pro,5055,north america,Partner,Completed,18,79.0,142.2,1422.0
+928,20240222,101,Analytics Starter,5146,APAC,Partner,Completed,3,29.0,0.0,87.0
+929,20240911,102,Analytics Pro,5009,LATAM,Partner,Completed,21,79.0,0.0,1659.0
+930,20241224,103,Analytics Enterprise,5000, latam,Partner,Completed,13,199.0,388.05,2587.0
+931,20240725,106,Embedded Dashboards,5138,emea ,Direct,Completed,25,49.0,0.0,1225.0
+932,20241218,104,Data Connector Pack,5137,apac,Partner,Completed,4,15.0,9.0,60.0
+933,20240724,101,Analytics Starter,5093,apac,Direct,Completed,21,29.0,0.0,609.0
+934,20240528,106,Embedded Dashboards,5141,North America,Partner,Completed,7,49.0,0.0,343.0
+935,20240602,106,Embedded Dashboards,5161,apac,Partner,Completed,13,49.0,0.0,637.0
+936,20241119,104,Data Connector Pack,5035,North America,Direct,Completed,24,15.0,0.0,360.0
+937,20241030,102,Analytics Pro,5016,APAC,Partner,Cancelled,16,79.0,126.4,1264.0
+938,20240818,101,Analytics Starter,5014,apac,Marketplace,Completed,2,29.0,2.9,58.0
+939,20240726,101,Analytics Starter,5117,EMEA,Marketplace,Cancelled,7,29.0,30.45,203.0
+940,20240429,101,Analytics Starter,5125,North America,Partner,Cancelled,2,29.0,0.0,58.0
+941,20240124,102,Analytics Pro,5003,EMEA,Marketplace,Completed,23,79.0,0.0,1817.0
+942,20240606,101,Analytics Starter,5043,north america,Direct,Completed,15,29.0,65.25,435.0
+943,20240911,105,Premium Support,5016,emea ,Partner,Completed,20,120.0,0.0,2400.0
+944,20241213,104,Data Connector Pack,5175,EMEA,Partner,Completed,11,15.0,0.0,165.0
+945,20240124,105,Premium Support,5016,north america,Partner,Completed,6,120.0,36.0,720.0
+946,20240731,102,Analytics Pro,5141,EMEA,Partner,Completed,23,79.0,90.85,1817.0
+947,20241024,101,Analytics Starter,5161,LATAM,Direct,Completed,5,29.0,0.0,145.0
+948,20240906,101,Analytics Starter,5045,north america,Marketplace,Cancelled,1,29.0,0.0,29.0
+949,20240525,104,Data Connector Pack,5177,EMEA,Direct,Completed,23,15.0,34.5,345.0
+950,20241123,103,Analytics Enterprise,5105,emea ,Direct,Cancelled,17,199.0,338.3,3383.0
+951,20241220,101,Analytics Starter,5183, latam,Marketplace,Completed,20,29.0,0.0,580.0
+952,20241117,103,Analytics Enterprise,5001,emea ,Direct,Completed,12,199.0,238.8,2388.0
+953,20240928,101,Analytics Starter,5194,emea ,Partner,Completed,20,29.0,29.0,580.0
+954,20240521,101,Analytics Starter,5038, latam,Partner,Completed,7,29.0,0.0,203.0
+955,20240322,106,Embedded Dashboards,5165,apac,Partner,Completed,2,49.0,0.0,98.0
+956,20240810,103,Analytics Enterprise,5194, latam,Direct,Completed,11,199.0,328.35,2189.0
+957,20240127,105,Premium Support,5007, latam,Marketplace,Completed,6,120.0,0.0,720.0
+958,20240206,102,Analytics Pro,5151,apac,Partner,Completed,24,79.0,189.6,1896.0
+959,20241212,103,Analytics Enterprise,5083,emea ,Direct,Completed,8,199.0,0.0,1592.0
+960,20240730,102,Analytics Pro,5018, latam,Marketplace,Completed,13,79.0,0.0,1027.0
+961,20240128,104,Data Connector Pack,5156, latam,Direct,Completed,5,15.0,0.0,75.0
+962,20240710,102,Analytics Pro,5161,apac,Partner,Completed,15,79.0,0.0,1185.0
+963,20240620,102,Analytics Pro,5015,APAC,Direct,Completed,2,79.0,23.7,158.0
+964,20240826,104,Data Connector Pack,5194,apac,Direct,Completed,14,15.0,0.0,210.0
+965,20241105,102,Analytics Pro,5043,emea ,Direct,Completed,21,79.0,248.85,1659.0
+966,20240924,104,Data Connector Pack,5121, latam,Partner,Completed,7,15.0,15.75,105.0
+967,20240807,106,Embedded Dashboards,5083,LATAM,Marketplace,Completed,8,49.0,0.0,392.0
+968,20241029,102,Analytics Pro,5106,North America,Direct,Completed,19,79.0,0.0,1501.0
+969,20240915,101,Analytics Starter,5100, latam,Marketplace,Completed,14,29.0,60.9,406.0
+970,20240819,104,Data Connector Pack,5142,North America,Marketplace,Completed,8,15.0,0.0,120.0
+971,20240421,102,Analytics Pro,5061,north america,Direct,Completed,12,79.0,47.4,948.0
+972,20241208,103,Analytics Enterprise,5146,North America,Partner,Completed,6,199.0,119.4,1194.0
+973,20240311,106,Embedded Dashboards,5094, latam,Marketplace,Completed,13,49.0,0.0,637.0
+974,20241117,101,Analytics Starter,5135,North America,Partner,Completed,13,29.0,18.85,377.0
+975,20240518,106,Embedded Dashboards,5147,emea ,Marketplace,Completed,20,49.0,147.0,980.0
+976,20241113,103,Analytics Enterprise,5131,apac,Direct,Completed,24,199.0,0.0,4776.0
+977,20240715,103,Analytics Enterprise,5010,apac,Partner,Completed,15,199.0,447.75,2985.0
+978,20241127,105,Premium Support,5143,emea ,Direct,Completed,23,120.0,0.0,2760.0
+979,20240502,105,Premium Support,5188,emea ,Marketplace,Completed,4,120.0,48.0,480.0
+980,20240613,103,Analytics Enterprise,5174,LATAM,Partner,Completed,9,199.0,268.65,1791.0
+981,20240202,103,Analytics Enterprise,5124,north america,Partner,Cancelled,12,199.0,238.8,2388.0
+982,20241213,105,Premium Support,5158,apac,Marketplace,Completed,10,120.0,120.0,1200.0
+983,20240406,104,Data Connector Pack,5100,EMEA,Partner,Completed,3,15.0,0.0,45.0
+984,20240225,102,Analytics Pro,5178,EMEA,Partner,Completed,9,79.0,0.0,711.0
+985,20240414,105,Premium Support,5075,LATAM,Marketplace,Cancelled,21,120.0,0.0,2520.0
+986,20240308,104,Data Connector Pack,5113,North America,Partner,Completed,12,15.0,18.0,180.0
+987,20240202,101,Analytics Starter,5165,apac,Partner,Cancelled,8,29.0,34.8,232.0
+988,20240624,106,Embedded Dashboards,5124, latam,Partner,Completed,21,49.0,51.45,1029.0
+989,20241017,102,Analytics Pro,5066,emea ,Partner,Completed,10,79.0,0.0,790.0
+990,20240527,101,Analytics Starter,5072, latam,Direct,Cancelled,5,29.0,7.25,145.0
+991,20240323,106,Embedded Dashboards,5046,EMEA,Marketplace,Completed,18,49.0,44.1,882.0
+992,20240323,102,Analytics Pro,5081,EMEA,Partner,Completed,4,79.0,0.0,316.0
+993,20240708,102,Analytics Pro,5181,North America,Marketplace,Completed,7,79.0,82.95,553.0
+994,20240625,102,Analytics Pro,5138,EMEA,Marketplace,Completed,12,79.0,94.8,948.0
+995,20240303,101,Analytics Starter,5196,EMEA,Partner,Completed,13,29.0,37.7,377.0
+996,20240320,101,Analytics Starter,5129,apac,Marketplace,Completed,24,29.0,104.4,696.0
+997,20240830,103,Analytics Enterprise,5170,EMEA,Marketplace,Completed,25,199.0,746.25,4975.0
+998,20240622,106,Embedded Dashboards,5010,EMEA,Marketplace,Cancelled,4,49.0,19.6,196.0
+999,20240229,103,Analytics Enterprise,5158,emea ,Partner,Completed,1,199.0,19.9,199.0
+1000,20240217,103,Analytics Enterprise,5164,emea ,Marketplace,Cancelled,2,199.0,59.7,398.0
+1001,20240423,103,Analytics Enterprise,5021, latam,Marketplace,Completed,7,199.0,0.0,1393.0
+1002,20240919,104,Data Connector Pack,5081,North America,Marketplace,Completed,7,15.0,10.5,105.0
+1003,20240722,102,Analytics Pro,5094,LATAM,Partner,Completed,23,79.0,181.7,1817.0
+1004,20240525,103,Analytics Enterprise,5114,north america,Direct,Completed,12,199.0,119.4,2388.0
+1005,20240731,104,Data Connector Pack,5186,LATAM,Marketplace,Completed,10,15.0,0.0,150.0
+1006,20240312,105,Premium Support,5036,emea ,Partner,Completed,20,120.0,0.0,2400.0
+1007,20240925,103,Analytics Enterprise,5193,LATAM,Direct,Completed,3,199.0,89.55,597.0
+1008,20240728,106,Embedded Dashboards,5044, latam,Marketplace,Cancelled,9,49.0,44.1,441.0
+1009,20240311,102,Analytics Pro,5074, latam,Direct,Completed,6,79.0,47.4,474.0
+1010,20241026,103,Analytics Enterprise,5189, latam,Direct,Completed,16,199.0,477.6,3184.0
+1011,20240102,102,Analytics Pro,5163, latam,Direct,Completed,9,79.0,35.55,711.0
+1012,20240801,102,Analytics Pro,5007,north america,Partner,Completed,16,79.0,0.0,1264.0
+1013,20240204,105,Premium Support,5148, latam,Marketplace,Completed,24,120.0,144.0,2880.0
+1014,20240512,106,Embedded Dashboards,5177,north america,Partner,Cancelled,22,49.0,107.8,1078.0
+1015,20241021,101,Analytics Starter,5148,North America,Direct,Completed,9,29.0,0.0,261.0
+1016,20240824,106,Embedded Dashboards,5041,North America,Partner,Completed,5,49.0,12.25,245.0
+1017,20240802,106,Embedded Dashboards,5074,APAC,Marketplace,Completed,12,49.0,0.0,588.0
+1018,20240920,102,Analytics Pro,5195,north america,Marketplace,Completed,25,79.0,0.0,1975.0
+1019,20241005,103,Analytics Enterprise,5069,apac,Direct,Cancelled,11,199.0,109.45,2189.0
+1020,20241023,103,Analytics Enterprise,5035,APAC,Partner,Completed,5,199.0,0.0,995.0
+1021,20240729,103,Analytics Enterprise,5055,EMEA,Marketplace,Completed,6,199.0,0.0,1194.0
+1022,20240406,105,Premium Support,5136,north america,Partner,Completed,20,120.0,360.0,2400.0
+1023,20240209,101,Analytics Starter,5122,apac,Partner,Completed,5,29.0,0.0,145.0
+1024,20240312,104,Data Connector Pack,5195,apac,Direct,Completed,20,15.0,45.0,300.0
+1025,20240115,106,Embedded Dashboards,5032,EMEA,Marketplace,Completed,4,49.0,0.0,196.0
+1026,20240606,102,Analytics Pro,5020,LATAM,Marketplace,Completed,7,79.0,0.0,553.0
+1027,20240209,101,Analytics Starter,5193,LATAM,Direct,Completed,25,29.0,72.5,725.0
+1028,20240225,101,Analytics Starter,5151,North America,Partner,Completed,22,29.0,95.7,638.0
+1029,20240509,101,Analytics Starter,5170,North America,Direct,Completed,3,29.0,4.35,87.0
+1030,20241104,102,Analytics Pro,5047,apac,Direct,Completed,19,79.0,0.0,1501.0
+1031,20240315,106,Embedded Dashboards,5089,apac,Direct,Cancelled,9,49.0,66.15,441.0
+1032,20241109,102,Analytics Pro,5017,north america,Marketplace,Completed,17,79.0,201.45,1343.0
+1033,20240927,102,Analytics Pro,5072,EMEA,Marketplace,Completed,23,79.0,0.0,1817.0
+1034,20240220,102,Analytics Pro,5093,EMEA,Partner,Completed,17,79.0,134.3,1343.0
+1035,20240402,103,Analytics Enterprise,5054,emea ,Partner,Completed,13,199.0,258.7,2587.0
+1036,20240609,101,Analytics Starter,5133,EMEA,Partner,Completed,15,29.0,0.0,435.0
+1037,20241226,103,Analytics Enterprise,5021,apac,Partner,Completed,18,199.0,0.0,3582.0
+1038,20240716,103,Analytics Enterprise,5188,APAC,Marketplace,Completed,15,199.0,447.75,2985.0
+1039,20240425,105,Premium Support,5109,emea ,Direct,Completed,14,120.0,84.0,1680.0
+1040,20241213,103,Analytics Enterprise,5172, latam,Marketplace,Completed,6,199.0,0.0,1194.0
+1041,20240721,104,Data Connector Pack,5030,EMEA,Partner,Completed,17,15.0,0.0,255.0
+1042,20241221,105,Premium Support,5016,apac,Direct,Completed,4,120.0,0.0,480.0
+1043,20240412,105,Premium Support,5059,LATAM,Marketplace,Completed,13,120.0,0.0,1560.0
+1044,20240522,106,Embedded Dashboards,5151,APAC,Marketplace,Completed,25,49.0,183.75,1225.0
+1045,20240701,104,Data Connector Pack,5103, latam,Marketplace,Completed,22,15.0,49.5,330.0
+1046,20240316,104,Data Connector Pack,5064, latam,Partner,Completed,4,15.0,0.0,60.0
+1047,20241117,102,Analytics Pro,5188,North America,Direct,Completed,1,79.0,0.0,79.0
+1048,20241213,101,Analytics Starter,5154,apac,Direct,Completed,6,29.0,17.4,174.0
+1049,20241114,105,Premium Support,5169, latam,Partner,Completed,4,120.0,0.0,480.0
+1050,20240530,106,Embedded Dashboards,5129,APAC,Marketplace,Completed,16,49.0,78.4,784.0
+1051,20241003,105,Premium Support,5110,north america,Partner,Completed,1,120.0,0.0,120.0
+1052,20240610,104,Data Connector Pack,5009,North America,Direct,Cancelled,15,15.0,22.5,225.0
+1053,20241203,103,Analytics Enterprise,5125,LATAM,Direct,Completed,23,199.0,0.0,4577.0
+1054,20240718,104,Data Connector Pack,5145, latam,Marketplace,Cancelled,25,15.0,0.0,375.0
+1055,20241216,105,Premium Support,5121,EMEA,Marketplace,Completed,19,120.0,228.0,2280.0
+1056,20240719,103,Analytics Enterprise,5096,apac,Partner,Completed,16,199.0,477.6,3184.0
+1057,20240201,101,Analytics Starter,5032,apac,Partner,Cancelled,19,29.0,0.0,551.0
+1058,20240114,106,Embedded Dashboards,5024,LATAM,Partner,Completed,11,49.0,53.9,539.0
+1059,20240729,103,Analytics Enterprise,5063,emea ,Marketplace,Completed,2,199.0,0.0,398.0
+1060,20241030,101,Analytics Starter,5078,north america,Partner,Completed,23,29.0,0.0,667.0
+1061,20240111,105,Premium Support,5117,LATAM,Marketplace,Cancelled,11,120.0,0.0,1320.0
+1062,20240803,103,Analytics Enterprise,5150,North America,Partner,Completed,1,199.0,19.9,199.0
+1063,20241019,104,Data Connector Pack,5025, latam,Direct,Completed,11,15.0,24.75,165.0
+1064,20240621,104,Data Connector Pack,5042,APAC,Partner,Completed,17,15.0,12.75,255.0
+1065,20240413,104,Data Connector Pack,5137,emea ,Partner,Completed,21,15.0,0.0,315.0
+1066,20240125,103,Analytics Enterprise,5057,north america,Marketplace,Cancelled,19,199.0,378.1,3781.0
+1067,20240218,105,Premium Support,5017, latam,Partner,Completed,11,120.0,66.0,1320.0
+1068,20240626,101,Analytics Starter,5129,APAC,Partner,Cancelled,21,29.0,30.45,609.0
+1069,20240609,102,Analytics Pro,5064, latam,Marketplace,Cancelled,14,79.0,110.6,1106.0
+1070,20240402,101,Analytics Starter,5047, latam,Direct,Completed,21,29.0,91.35,609.0
+1071,20240517,106,Embedded Dashboards,5196,LATAM,Marketplace,Completed,18,49.0,132.3,882.0
+1072,20240924,102,Analytics Pro,5037,emea ,Direct,Completed,12,79.0,94.8,948.0
+1073,20240810,104,Data Connector Pack,5162,emea ,Partner,Completed,11,15.0,0.0,165.0
+1074,20240526,106,Embedded Dashboards,5175,emea ,Partner,Completed,6,49.0,14.7,294.0
+1075,20240228,102,Analytics Pro,5062,APAC,Partner,Completed,7,79.0,0.0,553.0
+1076,20241013,104,Data Connector Pack,5051,EMEA,Partner,Completed,14,15.0,0.0,210.0
+1077,20240115,103,Analytics Enterprise,5045,North America,Marketplace,Completed,9,199.0,268.65,1791.0
+1078,20240111,101,Analytics Starter,5154,APAC,Direct,Completed,3,29.0,4.35,87.0
+1079,20240705,106,Embedded Dashboards,5101,EMEA,Direct,Completed,22,49.0,0.0,1078.0
+1080,20241019,106,Embedded Dashboards,5133,APAC,Partner,Completed,17,49.0,0.0,833.0
+1081,20240501,105,Premium Support,5084,LATAM,Marketplace,Completed,4,120.0,24.0,480.0
+1082,20240804,102,Analytics Pro,5044,emea ,Partner,Completed,5,79.0,0.0,395.0
+1083,20240728,103,Analytics Enterprise,5125,apac,Marketplace,Completed,19,199.0,0.0,3781.0
+1084,20240611,105,Premium Support,5174,emea ,Partner,Completed,14,120.0,168.0,1680.0
+1085,20240704,104,Data Connector Pack,5078,North America,Marketplace,Cancelled,23,15.0,17.25,345.0
+1086,20240118,106,Embedded Dashboards,5176,emea ,Partner,Cancelled,22,49.0,0.0,1078.0
+1087,20240715,103,Analytics Enterprise,5175,north america,Marketplace,Completed,21,199.0,208.95,4179.0
+1088,20240814,104,Data Connector Pack,5065,APAC,Direct,Completed,1,15.0,1.5,15.0
+1089,20240601,102,Analytics Pro,5161,apac,Marketplace,Completed,6,79.0,47.4,474.0
+1090,20240118,103,Analytics Enterprise,5120,LATAM,Partner,Completed,3,199.0,59.7,597.0
+1091,20240221,102,Analytics Pro,5129,north america,Partner,Completed,23,79.0,90.85,1817.0
+1092,20241104,106,Embedded Dashboards,5116,North America,Direct,Completed,18,49.0,44.1,882.0
+1093,20241118,104,Data Connector Pack,5000,LATAM,Direct,Completed,21,15.0,0.0,315.0
+1094,20240609,105,Premium Support,5040,emea ,Marketplace,Completed,3,120.0,0.0,360.0
+1095,20241031,106,Embedded Dashboards,5115, latam,Marketplace,Completed,14,49.0,34.3,686.0
+1096,20240513,102,Analytics Pro,5083,APAC,Direct,Completed,22,79.0,260.7,1738.0
+1097,20240731,103,Analytics Enterprise,5096,emea ,Direct,Completed,6,199.0,119.4,1194.0
+1098,20241012,106,Embedded Dashboards,5022, latam,Direct,Completed,20,49.0,0.0,980.0
+1099,20241225,102,Analytics Pro,5158,LATAM,Marketplace,Completed,2,79.0,15.8,158.0
+1100,20240317,101,Analytics Starter,5145,north america,Direct,Cancelled,12,29.0,0.0,348.0
+1101,20240810,104,Data Connector Pack,5030,emea ,Marketplace,Completed,22,15.0,33.0,330.0
+1102,20240407,103,Analytics Enterprise,5097,EMEA,Partner,Completed,10,199.0,199.0,1990.0
+1103,20241103,102,Analytics Pro,5107,EMEA,Partner,Completed,10,79.0,0.0,790.0
+1104,20240115,103,Analytics Enterprise,5158, latam,Direct,Completed,9,199.0,0.0,1791.0
+1105,20241025,106,Embedded Dashboards,5021,North America,Partner,Completed,21,49.0,102.9,1029.0
+1106,20240614,106,Embedded Dashboards,5182,LATAM,Marketplace,Completed,13,49.0,0.0,637.0
+1107,20241101,103,Analytics Enterprise,5142,North America,Direct,Completed,3,199.0,0.0,597.0
+1108,20240430,104,Data Connector Pack,5171,North America,Direct,Completed,12,15.0,27.0,180.0
+1109,20240915,105,Premium Support,5101,apac,Direct,Cancelled,13,120.0,78.0,1560.0
+1110,20240122,105,Premium Support,5043, latam,Partner,Completed,6,120.0,36.0,720.0
+1111,20240308,101,Analytics Starter,5110,EMEA,Partner,Completed,11,29.0,47.85,319.0
+1112,20240609,101,Analytics Starter,5071,apac,Partner,Completed,5,29.0,14.5,145.0
+1113,20240514,105,Premium Support,5132,apac,Partner,Completed,25,120.0,150.0,3000.0
+1114,20240610,106,Embedded Dashboards,5142, latam,Direct,Completed,16,49.0,0.0,784.0
+1115,20240317,101,Analytics Starter,5009, latam,Partner,Completed,8,29.0,0.0,232.0
+1116,20241227,104,Data Connector Pack,5126,North America,Partner,Completed,14,15.0,0.0,210.0
+1117,20241229,105,Premium Support,5126,north america,Marketplace,Completed,16,120.0,192.0,1920.0
+1118,20240304,103,Analytics Enterprise,5072,EMEA,Direct,Cancelled,3,199.0,0.0,597.0
+1119,20240519,105,Premium Support,5054,North America,Marketplace,Cancelled,22,120.0,396.0,2640.0
+1120,20240402,104,Data Connector Pack,5196, latam,Marketplace,Completed,3,15.0,0.0,45.0
+1121,20240617,101,Analytics Starter,5100,apac,Marketplace,Completed,10,29.0,0.0,290.0
+1122,20240614,102,Analytics Pro,5117, latam,Partner,Completed,1,79.0,0.0,79.0
+1123,20241031,106,Embedded Dashboards,5011, latam,Partner,Cancelled,1,49.0,2.45,49.0
+1124,20240307,102,Analytics Pro,5082,North America,Marketplace,Completed,2,79.0,7.9,158.0
+1125,20241007,105,Premium Support,5102,APAC,Direct,Completed,13,120.0,0.0,1560.0
+1126,20240723,101,Analytics Starter,5041,LATAM,Partner,Completed,1,29.0,0.0,29.0
+1127,20241127,106,Embedded Dashboards,5076, latam,Partner,Completed,5,49.0,0.0,245.0
+1128,20241216,105,Premium Support,5170,north america,Partner,Cancelled,5,120.0,30.0,600.0
+1129,20240412,104,Data Connector Pack,5121,APAC,Marketplace,Cancelled,15,15.0,22.5,225.0
+1130,20240804,101,Analytics Starter,5094,EMEA,Partner,Completed,25,29.0,72.5,725.0
+1131,20240217,101,Analytics Starter,5118,emea ,Marketplace,Completed,17,29.0,24.65,493.0
+1132,20240910,105,Premium Support,5021,APAC,Partner,Completed,21,120.0,378.0,2520.0
+1133,20240210,104,Data Connector Pack,5032,APAC,Direct,Cancelled,10,15.0,0.0,150.0
+1134,20240806,103,Analytics Enterprise,5141,north america,Direct,Cancelled,19,199.0,0.0,3781.0
+1135,20240225,105,Premium Support,5024, latam,Marketplace,Cancelled,14,120.0,168.0,1680.0
+1136,20240509,103,Analytics Enterprise,5020,North America,Direct,Completed,9,199.0,268.65,1791.0
+1137,20240401,102,Analytics Pro,5021,LATAM,Marketplace,Completed,13,79.0,0.0,1027.0
+1138,20240609,105,Premium Support,5193, latam,Marketplace,Completed,24,120.0,288.0,2880.0
+1139,20240623,102,Analytics Pro,5020,APAC,Marketplace,Completed,7,79.0,0.0,553.0
+1140,20240810,105,Premium Support,5101,north america,Direct,Completed,1,120.0,0.0,120.0
+1141,20241201,104,Data Connector Pack,5168, latam,Partner,Cancelled,15,15.0,22.5,225.0
+1142,20241111,103,Analytics Enterprise,5077,north america,Direct,Completed,23,199.0,457.7,4577.0
+1143,20240108,102,Analytics Pro,5178,emea ,Direct,Completed,4,79.0,0.0,316.0
+1144,20240903,106,Embedded Dashboards,5111,emea ,Direct,Completed,5,49.0,0.0,245.0
+1145,20240825,102,Analytics Pro,5005,north america,Direct,Completed,16,79.0,126.4,1264.0
+1146,20241225,104,Data Connector Pack,5005, latam,Marketplace,Completed,16,15.0,24.0,240.0
+1147,20240413,103,Analytics Enterprise,5013,apac,Direct,Completed,19,199.0,378.1,3781.0
+1148,20241118,106,Embedded Dashboards,5126,APAC,Direct,Completed,14,49.0,68.6,686.0
+1149,20240723,104,Data Connector Pack,5185, latam,Direct,Completed,17,15.0,38.25,255.0
+1150,20240927,101,Analytics Starter,5080,north america,Partner,Completed,14,29.0,60.9,406.0
+1151,20240830,101,Analytics Starter,5165,apac,Partner,Completed,16,29.0,69.6,464.0
+1152,20240111,102,Analytics Pro,5120,apac,Partner,Completed,10,79.0,0.0,790.0
+1153,20240916,102,Analytics Pro,5154, latam,Direct,Completed,19,79.0,75.05,1501.0
+1154,20241230,104,Data Connector Pack,5120,EMEA,Marketplace,Completed,14,15.0,10.5,210.0
+1155,20240524,106,Embedded Dashboards,5170, latam,Direct,Completed,24,49.0,0.0,1176.0
+1156,20240412,102,Analytics Pro,5025,LATAM,Partner,Completed,20,79.0,158.0,1580.0
+1157,20240430,102,Analytics Pro,5004,apac,Partner,Completed,18,79.0,0.0,1422.0
+1158,20241212,102,Analytics Pro,5008,north america,Partner,Completed,6,79.0,71.1,474.0
+1159,20240228,105,Premium Support,5143,emea ,Partner,Completed,8,120.0,0.0,960.0
+1160,20240623,103,Analytics Enterprise,5197,APAC,Direct,Cancelled,25,199.0,0.0,4975.0
+1161,20241105,106,Embedded Dashboards,5112, latam,Direct,Completed,4,49.0,0.0,196.0
+1162,20241108,105,Premium Support,5010,north america,Direct,Completed,4,120.0,72.0,480.0
+1163,20240415,103,Analytics Enterprise,5181, latam,Marketplace,Completed,6,199.0,59.7,1194.0
+1164,20240220,102,Analytics Pro,5085,EMEA,Direct,Completed,21,79.0,82.95,1659.0
+1165,20240812,104,Data Connector Pack,5062, latam,Partner,Completed,25,15.0,0.0,375.0
+1166,20240915,102,Analytics Pro,5095,LATAM,Partner,Completed,3,79.0,11.85,237.0
+1167,20240318,105,Premium Support,5035,LATAM,Partner,Completed,14,120.0,0.0,1680.0
+1168,20240822,105,Premium Support,5007, latam,Direct,Completed,22,120.0,132.0,2640.0
+1169,20240921,101,Analytics Starter,5080,LATAM,Direct,Completed,3,29.0,4.35,87.0
+1170,20240201,104,Data Connector Pack,5169,EMEA,Marketplace,Completed,25,15.0,0.0,375.0
+1171,20241119,106,Embedded Dashboards,5075,LATAM,Partner,Cancelled,22,49.0,161.7,1078.0
+1172,20240604,106,Embedded Dashboards,5088,North America,Partner,Cancelled,24,49.0,58.8,1176.0
+1173,20241108,102,Analytics Pro,5114,emea ,Marketplace,Cancelled,23,79.0,181.7,1817.0
+1174,20241112,106,Embedded Dashboards,5166,LATAM,Direct,Completed,15,49.0,36.75,735.0
+1175,20240213,101,Analytics Starter,5099,EMEA,Marketplace,Cancelled,18,29.0,26.1,522.0
+1176,20240525,102,Analytics Pro,5141,APAC,Marketplace,Completed,3,79.0,35.55,237.0
+1177,20241121,102,Analytics Pro,5138,APAC,Direct,Completed,1,79.0,0.0,79.0
+1178,20240804,105,Premium Support,5095,APAC,Marketplace,Cancelled,4,120.0,0.0,480.0
+1179,20240630,101,Analytics Starter,5114,APAC,Marketplace,Completed,2,29.0,0.0,58.0
+1180,20240820,103,Analytics Enterprise,5144,emea ,Partner,Completed,8,199.0,238.8,1592.0
+1181,20240525,106,Embedded Dashboards,5172,EMEA,Marketplace,Completed,23,49.0,169.05,1127.0
+1182,20240923,106,Embedded Dashboards,5083,emea ,Partner,Completed,8,49.0,0.0,392.0
+1183,20240220,102,Analytics Pro,5105,north america,Direct,Completed,23,79.0,181.7,1817.0
+1184,20240805,102,Analytics Pro,5114,north america,Partner,Cancelled,16,79.0,0.0,1264.0
+1185,20240725,105,Premium Support,5199,LATAM,Partner,Cancelled,18,120.0,324.0,2160.0
+1186,20240912,106,Embedded Dashboards,5176, latam,Marketplace,Completed,14,49.0,68.6,686.0
+1187,20240324,102,Analytics Pro,5124, latam,Direct,Cancelled,17,79.0,0.0,1343.0
+1188,20240927,101,Analytics Starter,5116, latam,Direct,Completed,23,29.0,0.0,667.0
+1189,20241013,103,Analytics Enterprise,5104,north america,Direct,Completed,4,199.0,119.4,796.0
+1190,20241019,103,Analytics Enterprise,5039,north america,Partner,Completed,2,199.0,59.7,398.0
+1191,20240710,103,Analytics Enterprise,5007,EMEA,Direct,Cancelled,10,199.0,199.0,1990.0
+1192,20240803,101,Analytics Starter,5055,EMEA,Marketplace,Completed,10,29.0,14.5,290.0
+1193,20240102,101,Analytics Starter,5017,North America,Partner,Completed,18,29.0,26.1,522.0
+1194,20241020,103,Analytics Enterprise,5086,LATAM,Partner,Cancelled,19,199.0,378.1,3781.0
+1195,20240308,102,Analytics Pro,5194, latam,Marketplace,Completed,17,79.0,134.3,1343.0
+1196,20240317,106,Embedded Dashboards,5159,LATAM,Partner,Completed,11,49.0,0.0,539.0
+1197,20240721,103,Analytics Enterprise,5171, latam,Marketplace,Completed,18,199.0,0.0,3582.0
+1198,20241126,101,Analytics Starter,5146,APAC,Marketplace,Completed,6,29.0,0.0,174.0
+1199,20241125,105,Premium Support,5158,North America,Marketplace,Cancelled,3,120.0,0.0,360.0
+1200,20240406,104,Data Connector Pack,5030,EMEA,Direct,Completed,17,15.0,0.0,255.0
+1201,20240415,102,Analytics Pro,5113,north america,Marketplace,Cancelled,23,79.0,272.55,1817.0
+1202,20240613,104,Data Connector Pack,5125,North America,Partner,Completed,19,15.0,0.0,285.0
+1203,20240402,104,Data Connector Pack,5081,LATAM,Partner,Completed,1,15.0,2.25,15.0
+1204,20240228,101,Analytics Starter,5073,EMEA,Direct,Completed,18,29.0,0.0,522.0
+1205,20240215,102,Analytics Pro,5173,EMEA,Direct,Cancelled,10,79.0,79.0,790.0
+1206,20240615,102,Analytics Pro,5076,LATAM,Direct,Completed,1,79.0,0.0,79.0
+1207,20240313,104,Data Connector Pack,5096,north america,Direct,Completed,11,15.0,8.25,165.0
+1208,20240502,105,Premium Support,5126,LATAM,Direct,Completed,19,120.0,0.0,2280.0
+1209,20240201,103,Analytics Enterprise,5104,north america,Partner,Completed,15,199.0,447.75,2985.0
+1210,20240727,106,Embedded Dashboards,5068,north america,Direct,Cancelled,8,49.0,0.0,392.0
+1211,20241129,102,Analytics Pro,5104, latam,Direct,Cancelled,10,79.0,118.5,790.0
+1212,20240414,102,Analytics Pro,5043,emea ,Marketplace,Completed,12,79.0,142.2,948.0
+1213,20241011,104,Data Connector Pack,5118,APAC,Marketplace,Completed,2,15.0,0.0,30.0
+1214,20240101,101,Analytics Starter,5153,APAC,Marketplace,Completed,16,29.0,23.2,464.0
+1215,20240628,106,Embedded Dashboards,5130,APAC,Direct,Completed,7,49.0,51.45,343.0
+1216,20240930,105,Premium Support,5022,LATAM,Marketplace,Completed,3,120.0,18.0,360.0
+1217,20240312,106,Embedded Dashboards,5110,emea ,Marketplace,Cancelled,18,49.0,44.1,882.0
+1218,20240611,106,Embedded Dashboards,5192, latam,Partner,Completed,11,49.0,26.95,539.0
+1219,20241205,103,Analytics Enterprise,5117,apac,Direct,Completed,11,199.0,0.0,2189.0
+1220,20241126,101,Analytics Starter,5001,North America,Marketplace,Completed,20,29.0,58.0,580.0
+1221,20240730,105,Premium Support,5195,LATAM,Marketplace,Completed,23,120.0,276.0,2760.0
+1222,20241128,106,Embedded Dashboards,5007, latam,Marketplace,Completed,3,49.0,22.05,147.0
+1223,20240629,104,Data Connector Pack,5099,EMEA,Marketplace,Completed,20,15.0,15.0,300.0
+1224,20240304,104,Data Connector Pack,5113,North America,Direct,Completed,12,15.0,0.0,180.0
+1225,20240523,106,Embedded Dashboards,5049,north america,Marketplace,Completed,23,49.0,56.35,1127.0
+1226,20240423,102,Analytics Pro,5009,APAC,Partner,Cancelled,16,79.0,63.2,1264.0
+1227,20240417,101,Analytics Starter,5028,APAC,Marketplace,Cancelled,7,29.0,20.3,203.0
+1228,20240909,102,Analytics Pro,5168,EMEA,Direct,Cancelled,18,79.0,0.0,1422.0
+1229,20240306,106,Embedded Dashboards,5066,emea ,Marketplace,Completed,3,49.0,0.0,147.0
+1230,20240408,106,Embedded Dashboards,5157,APAC,Marketplace,Cancelled,1,49.0,7.35,49.0
+1231,20240820,101,Analytics Starter,5082,LATAM,Partner,Completed,14,29.0,0.0,406.0
+1232,20240303,106,Embedded Dashboards,5126,apac,Marketplace,Completed,17,49.0,83.3,833.0
+1233,20240424,101,Analytics Starter,5136, latam,Partner,Completed,9,29.0,26.1,261.0
+1234,20240719,102,Analytics Pro,5146,North America,Marketplace,Completed,11,79.0,0.0,869.0
+1235,20241219,104,Data Connector Pack,5050,EMEA,Partner,Completed,3,15.0,0.0,45.0
+1236,20240202,106,Embedded Dashboards,5007, latam,Partner,Completed,21,49.0,0.0,1029.0
+1237,20241030,106,Embedded Dashboards,5063,north america,Partner,Completed,11,49.0,26.95,539.0
+1238,20240623,101,Analytics Starter,5060,north america,Marketplace,Cancelled,11,29.0,47.85,319.0
+1239,20240812,101,Analytics Starter,5148,north america,Direct,Completed,21,29.0,60.9,609.0
+1240,20240118,104,Data Connector Pack,5032,North America,Partner,Completed,11,15.0,0.0,165.0
+1241,20240603,105,Premium Support,5016,north america,Marketplace,Completed,21,120.0,252.0,2520.0
+1242,20241013,101,Analytics Starter,5102,north america,Marketplace,Completed,10,29.0,29.0,290.0
+1243,20240429,105,Premium Support,5002, latam,Partner,Completed,22,120.0,396.0,2640.0
+1244,20240807,105,Premium Support,5086,North America,Partner,Cancelled,20,120.0,0.0,2400.0
+1245,20240617,105,Premium Support,5026,North America,Marketplace,Completed,7,120.0,0.0,840.0
+1246,20241030,102,Analytics Pro,5163,APAC,Partner,Completed,19,79.0,0.0,1501.0
+1247,20240903,106,Embedded Dashboards,5047,emea ,Direct,Completed,20,49.0,98.0,980.0
+1248,20240131,102,Analytics Pro,5111,apac,Partner,Cancelled,10,79.0,118.5,790.0
+1249,20241004,102,Analytics Pro,5079,apac,Partner,Completed,5,79.0,39.5,395.0
+1250,20240105,105,Premium Support,5014,emea ,Marketplace,Cancelled,19,120.0,0.0,2280.0
+1251,20240128,104,Data Connector Pack,5051,emea ,Direct,Completed,12,15.0,0.0,180.0
+1252,20240406,106,Embedded Dashboards,5153,apac,Marketplace,Cancelled,16,49.0,78.4,784.0
+1253,20240620,105,Premium Support,5084,EMEA,Direct,Completed,10,120.0,120.0,1200.0
+1254,20240122,104,Data Connector Pack,5163,emea ,Marketplace,Completed,8,15.0,0.0,120.0
+1255,20240826,105,Premium Support,5123,apac,Marketplace,Completed,7,120.0,0.0,840.0
+1256,20240415,104,Data Connector Pack,5092,North America,Direct,Completed,6,15.0,0.0,90.0
+1257,20240116,105,Premium Support,5074, latam,Direct,Cancelled,4,120.0,0.0,480.0
+1258,20240703,101,Analytics Starter,5050,APAC,Direct,Completed,1,29.0,0.0,29.0
+1259,20240514,106,Embedded Dashboards,5141,emea ,Direct,Completed,6,49.0,14.7,294.0
+1260,20240112,102,Analytics Pro,5005,EMEA,Partner,Completed,9,79.0,0.0,711.0
+1261,20240622,102,Analytics Pro,5061,apac,Partner,Completed,10,79.0,79.0,790.0
+1262,20240926,105,Premium Support,5030,EMEA,Direct,Completed,14,120.0,0.0,1680.0
+1263,20240408,105,Premium Support,5081,LATAM,Marketplace,Completed,13,120.0,78.0,1560.0
+1264,20240124,105,Premium Support,5137,APAC,Direct,Completed,19,120.0,0.0,2280.0
+1265,20240506,101,Analytics Starter,5032, latam,Direct,Completed,21,29.0,30.45,609.0
+1266,20240828,106,Embedded Dashboards,5042,LATAM,Marketplace,Cancelled,20,49.0,0.0,980.0
+1267,20240710,104,Data Connector Pack,5045,apac,Marketplace,Completed,17,15.0,25.5,255.0
+1268,20240926,106,Embedded Dashboards,5121,APAC,Marketplace,Completed,16,49.0,78.4,784.0
+1269,20241122,105,Premium Support,5053,emea ,Direct,Completed,21,120.0,0.0,2520.0
+1270,20240430,104,Data Connector Pack,5108,LATAM,Marketplace,Completed,7,15.0,5.25,105.0
+1271,20240710,103,Analytics Enterprise,5034,north america,Partner,Completed,18,199.0,0.0,3582.0
+1272,20240922,103,Analytics Enterprise,5010, latam,Marketplace,Cancelled,8,199.0,238.8,1592.0
+1273,20240621,104,Data Connector Pack,5110,LATAM,Partner,Completed,15,15.0,22.5,225.0
+1274,20240611,103,Analytics Enterprise,5045, latam,Direct,Completed,13,199.0,0.0,2587.0
+1275,20241126,101,Analytics Starter,5075,north america,Partner,Completed,12,29.0,0.0,348.0
+1276,20240220,101,Analytics Starter,5009,emea ,Partner,Completed,3,29.0,4.35,87.0
+1277,20241211,103,Analytics Enterprise,5190,APAC,Direct,Cancelled,9,199.0,89.55,1791.0
+1278,20240311,106,Embedded Dashboards,5066,North America,Partner,Completed,24,49.0,176.4,1176.0
+1279,20240626,104,Data Connector Pack,5193,North America,Partner,Cancelled,13,15.0,29.25,195.0
+1280,20240317,104,Data Connector Pack,5185,emea ,Partner,Completed,8,15.0,0.0,120.0
+1281,20240921,105,Premium Support,5184, latam,Partner,Completed,18,120.0,216.0,2160.0
+1282,20240609,102,Analytics Pro,5053, latam,Partner,Cancelled,14,79.0,110.6,1106.0
+1283,20240116,103,Analytics Enterprise,5032,APAC,Marketplace,Completed,5,199.0,149.25,995.0
+1284,20240912,106,Embedded Dashboards,5057,LATAM,Partner,Completed,12,49.0,29.4,588.0
+1285,20241219,105,Premium Support,5150,North America,Marketplace,Completed,10,120.0,60.0,1200.0
+1286,20240312,102,Analytics Pro,5161,LATAM,Partner,Completed,11,79.0,130.35,869.0
+1287,20240719,101,Analytics Starter,5048, latam,Direct,Completed,18,29.0,52.2,522.0
+1288,20241018,104,Data Connector Pack,5023,EMEA,Direct,Cancelled,21,15.0,15.75,315.0
+1289,20240331,101,Analytics Starter,5125,North America,Direct,Completed,23,29.0,100.05,667.0
+1290,20240205,104,Data Connector Pack,5059,APAC,Marketplace,Cancelled,10,15.0,0.0,150.0
+1291,20240205,104,Data Connector Pack,5132,North America,Direct,Completed,2,15.0,1.5,30.0
+1292,20240729,104,Data Connector Pack,5033,LATAM,Partner,Completed,6,15.0,0.0,90.0
+1293,20240718,102,Analytics Pro,5079,LATAM,Marketplace,Completed,5,79.0,0.0,395.0
+1294,20240322,105,Premium Support,5150,emea ,Marketplace,Completed,19,120.0,114.0,2280.0
+1295,20240521,102,Analytics Pro,5114,north america,Partner,Cancelled,1,79.0,0.0,79.0
+1296,20240506,105,Premium Support,5125, latam,Partner,Cancelled,11,120.0,198.0,1320.0
+1297,20240121,106,Embedded Dashboards,5165, latam,Partner,Completed,3,49.0,7.35,147.0
+1298,20240719,105,Premium Support,5063,EMEA,Marketplace,Completed,6,120.0,72.0,720.0
+1299,20240822,104,Data Connector Pack,5178,north america,Partner,Completed,22,15.0,0.0,330.0
+1300,20240502,102,Analytics Pro,5074,north america,Marketplace,Completed,9,79.0,106.65,711.0
+1301,20240909,104,Data Connector Pack,5031,apac,Direct,Completed,25,15.0,56.25,375.0
+1302,20240915,103,Analytics Enterprise,5042,APAC,Direct,Cancelled,14,199.0,278.6,2786.0
+1303,20240123,104,Data Connector Pack,5163, latam,Partner,Completed,1,15.0,0.0,15.0
+1304,20240723,102,Analytics Pro,5002,APAC,Direct,Completed,13,79.0,0.0,1027.0
+1305,20240616,106,Embedded Dashboards,5124, latam,Direct,Completed,24,49.0,117.6,1176.0
+1306,20241007,106,Embedded Dashboards,5035, latam,Partner,Completed,8,49.0,39.2,392.0
+1307,20240328,101,Analytics Starter,5045,APAC,Direct,Cancelled,20,29.0,0.0,580.0
+1308,20240719,102,Analytics Pro,5173,APAC,Direct,Completed,3,79.0,0.0,237.0
+1309,20240702,102,Analytics Pro,5172,emea ,Partner,Completed,7,79.0,0.0,553.0
+1310,20241121,105,Premium Support,5099,APAC,Partner,Completed,21,120.0,0.0,2520.0
+1311,20241102,101,Analytics Starter,5196,emea ,Direct,Completed,2,29.0,5.8,58.0
+1312,20240502,102,Analytics Pro,5107,North America,Direct,Completed,3,79.0,0.0,237.0
+1313,20240408,106,Embedded Dashboards,5056,north america,Marketplace,Completed,22,49.0,0.0,1078.0
+1314,20240326,101,Analytics Starter,5027,apac,Partner,Cancelled,14,29.0,60.9,406.0
+1315,20241116,102,Analytics Pro,5138,LATAM,Partner,Completed,20,79.0,0.0,1580.0
+1316,20240428,102,Analytics Pro,5082,EMEA,Direct,Completed,4,79.0,15.8,316.0
+1317,20241130,103,Analytics Enterprise,5054, latam,Direct,Completed,1,199.0,19.9,199.0
+1318,20241202,103,Analytics Enterprise,5094,North America,Direct,Completed,21,199.0,626.85,4179.0
+1319,20240729,103,Analytics Enterprise,5127,north america,Marketplace,Cancelled,25,199.0,746.25,4975.0
+1320,20241018,102,Analytics Pro,5153,apac,Marketplace,Completed,9,79.0,0.0,711.0
+1321,20241213,106,Embedded Dashboards,5044,apac,Marketplace,Completed,5,49.0,12.25,245.0
+1322,20240204,103,Analytics Enterprise,5149, latam,Partner,Cancelled,1,199.0,29.85,199.0
+1323,20241123,106,Embedded Dashboards,5150,North America,Direct,Completed,8,49.0,58.8,392.0
+1324,20241111,101,Analytics Starter,5188,LATAM,Direct,Cancelled,10,29.0,0.0,290.0
+1325,20240210,101,Analytics Starter,5127,APAC,Direct,Completed,5,29.0,7.25,145.0
+1326,20240711,102,Analytics Pro,5060, latam,Marketplace,Completed,21,79.0,0.0,1659.0
+1327,20240309,103,Analytics Enterprise,5133,LATAM,Marketplace,Completed,11,199.0,0.0,2189.0
+1328,20240113,102,Analytics Pro,5087,emea ,Direct,Cancelled,24,79.0,94.8,1896.0
+1329,20240128,106,Embedded Dashboards,5155,LATAM,Marketplace,Completed,8,49.0,0.0,392.0
+1330,20240403,104,Data Connector Pack,5016, latam,Direct,Completed,21,15.0,0.0,315.0
+1331,20240127,106,Embedded Dashboards,5032,north america,Direct,Cancelled,5,49.0,0.0,245.0
+1332,20241008,102,Analytics Pro,5020,LATAM,Marketplace,Completed,8,79.0,94.8,632.0
+1333,20240608,102,Analytics Pro,5062,LATAM,Direct,Cancelled,24,79.0,0.0,1896.0
+1334,20240507,103,Analytics Enterprise,5114,emea ,Partner,Completed,10,199.0,298.5,1990.0
+1335,20240210,103,Analytics Enterprise,5042, latam,Partner,Completed,13,199.0,258.7,2587.0
+1336,20240915,105,Premium Support,5194,EMEA,Partner,Completed,24,120.0,288.0,2880.0
+1337,20240714,104,Data Connector Pack,5152,EMEA,Marketplace,Completed,3,15.0,2.25,45.0
+1338,20240511,104,Data Connector Pack,5116,APAC,Partner,Cancelled,15,15.0,11.25,225.0
+1339,20241106,104,Data Connector Pack,5034, latam,Direct,Completed,3,15.0,2.25,45.0
+1340,20240407,101,Analytics Starter,5186,apac,Partner,Completed,1,29.0,4.35,29.0
+1341,20240731,104,Data Connector Pack,5098, latam,Partner,Cancelled,24,15.0,18.0,360.0
+1342,20240206,104,Data Connector Pack,5098,EMEA,Direct,Completed,2,15.0,0.0,30.0
+1343,20240510,106,Embedded Dashboards,5181, latam,Marketplace,Completed,12,49.0,88.2,588.0
+1344,20241222,101,Analytics Starter,5108,emea ,Direct,Completed,21,29.0,60.9,609.0
+1345,20240118,103,Analytics Enterprise,5178,EMEA,Partner,Cancelled,21,199.0,0.0,4179.0
+1346,20240821,106,Embedded Dashboards,5063,EMEA,Direct,Completed,5,49.0,12.25,245.0
+1347,20240217,106,Embedded Dashboards,5101,north america,Marketplace,Completed,23,49.0,112.7,1127.0
+1348,20240804,102,Analytics Pro,5177,APAC,Marketplace,Cancelled,14,79.0,55.3,1106.0
+1349,20241203,104,Data Connector Pack,5187,LATAM,Marketplace,Completed,19,15.0,14.25,285.0
+1350,20240225,106,Embedded Dashboards,5036,APAC,Marketplace,Completed,19,49.0,46.55,931.0
+1351,20240722,106,Embedded Dashboards,5043, latam,Direct,Completed,10,49.0,0.0,490.0
+1352,20240205,106,Embedded Dashboards,5106,APAC,Marketplace,Completed,14,49.0,102.9,686.0
+1353,20240328,102,Analytics Pro,5180,EMEA,Direct,Completed,12,79.0,0.0,948.0
+1354,20240403,105,Premium Support,5145,emea ,Direct,Completed,4,120.0,48.0,480.0
+1355,20240131,106,Embedded Dashboards,5066,LATAM,Partner,Cancelled,6,49.0,0.0,294.0
+1356,20240225,106,Embedded Dashboards,5075,north america,Partner,Completed,6,49.0,0.0,294.0
+1357,20240521,101,Analytics Starter,5149,emea ,Partner,Completed,11,29.0,0.0,319.0
+1358,20241210,101,Analytics Starter,5068,North America,Marketplace,Cancelled,1,29.0,0.0,29.0
+1359,20240122,101,Analytics Starter,5001,LATAM,Marketplace,Cancelled,7,29.0,30.45,203.0
+1360,20240516,104,Data Connector Pack,5154,LATAM,Partner,Completed,16,15.0,12.0,240.0
+1361,20241215,103,Analytics Enterprise,5092,LATAM,Partner,Cancelled,11,199.0,0.0,2189.0
+1362,20240130,103,Analytics Enterprise,5000, latam,Marketplace,Completed,11,199.0,0.0,2189.0
+1363,20240312,101,Analytics Starter,5135,APAC,Marketplace,Completed,20,29.0,0.0,580.0
+1364,20240707,104,Data Connector Pack,5131,LATAM,Marketplace,Completed,20,15.0,30.0,300.0
+1365,20240102,106,Embedded Dashboards,5162,apac,Direct,Completed,11,49.0,0.0,539.0
+1366,20241213,104,Data Connector Pack,5124,LATAM,Marketplace,Cancelled,8,15.0,18.0,120.0
+1367,20240211,103,Analytics Enterprise,5168,north america,Marketplace,Completed,14,199.0,278.6,2786.0
+1368,20240530,105,Premium Support,5133,North America,Direct,Completed,7,120.0,0.0,840.0
+1369,20240214,103,Analytics Enterprise,5119,EMEA,Partner,Completed,22,199.0,656.7,4378.0
+1370,20240903,106,Embedded Dashboards,5062,emea ,Direct,Completed,18,49.0,0.0,882.0
+1371,20240224,104,Data Connector Pack,5041,apac,Partner,Completed,23,15.0,0.0,345.0
+1372,20240422,106,Embedded Dashboards,5171,north america,Marketplace,Completed,9,49.0,44.1,441.0
+1373,20240930,106,Embedded Dashboards,5023,apac,Direct,Cancelled,24,49.0,117.6,1176.0
+1374,20241103,101,Analytics Starter,5096,LATAM,Marketplace,Cancelled,21,29.0,30.45,609.0
+1375,20240811,102,Analytics Pro,5029,APAC,Direct,Completed,8,79.0,31.6,632.0
+1376,20240215,103,Analytics Enterprise,5048,north america,Marketplace,Completed,24,199.0,716.4,4776.0
+1377,20240306,103,Analytics Enterprise,5188,North America,Partner,Completed,13,199.0,388.05,2587.0
+1378,20241029,105,Premium Support,5108,apac,Partner,Completed,7,120.0,84.0,840.0
+1379,20240923,106,Embedded Dashboards,5056,north america,Partner,Completed,20,49.0,147.0,980.0
+1380,20241002,104,Data Connector Pack,5075,emea ,Partner,Completed,11,15.0,0.0,165.0
+1381,20240316,105,Premium Support,5191,North America,Marketplace,Completed,10,120.0,0.0,1200.0
+1382,20240607,105,Premium Support,5070, latam,Marketplace,Completed,23,120.0,0.0,2760.0
+1383,20240910,103,Analytics Enterprise,5015,apac,Direct,Completed,23,199.0,457.7,4577.0
+1384,20240425,106,Embedded Dashboards,5198,EMEA,Partner,Completed,24,49.0,0.0,1176.0
+1385,20240602,106,Embedded Dashboards,5140,LATAM,Partner,Completed,6,49.0,0.0,294.0
+1386,20241213,104,Data Connector Pack,5100,north america,Marketplace,Completed,12,15.0,18.0,180.0
+1387,20240524,106,Embedded Dashboards,5100,north america,Direct,Completed,7,49.0,51.45,343.0
+1388,20241024,101,Analytics Starter,5117,EMEA,Marketplace,Completed,23,29.0,33.35,667.0
+1389,20240814,106,Embedded Dashboards,5037,emea ,Direct,Completed,16,49.0,39.2,784.0
+1390,20241129,101,Analytics Starter,5026,EMEA,Partner,Completed,12,29.0,52.2,348.0
+1391,20241213,102,Analytics Pro,5091, latam,Direct,Completed,2,79.0,0.0,158.0
+1392,20240301,105,Premium Support,5151,LATAM,Direct,Completed,21,120.0,126.0,2520.0
+1393,20240505,101,Analytics Starter,5101, latam,Partner,Cancelled,4,29.0,0.0,116.0
+1394,20240329,106,Embedded Dashboards,5198,north america,Partner,Completed,24,49.0,117.6,1176.0
+1395,20240520,106,Embedded Dashboards,5094,North America,Direct,Completed,21,49.0,102.9,1029.0
+1396,20240212,101,Analytics Starter,5057,North America,Marketplace,Cancelled,16,29.0,69.6,464.0
+1397,20241020,104,Data Connector Pack,5151,EMEA,Partner,Completed,9,15.0,0.0,135.0
+1398,20241126,106,Embedded Dashboards,5146,EMEA,Direct,Completed,14,49.0,34.3,686.0
+1399,20240202,106,Embedded Dashboards,5103,North America,Partner,Cancelled,18,49.0,0.0,882.0
+1400,20241001,105,Premium Support,5132,north america,Direct,Completed,16,120.0,0.0,1920.0
+1401,20240402,105,Premium Support,5001, latam,Partner,Completed,23,120.0,0.0,2760.0
+1402,20240121,102,Analytics Pro,5167,EMEA,Direct,Cancelled,19,79.0,0.0,1501.0
+1403,20240511,101,Analytics Starter,5129,APAC,Partner,Cancelled,3,29.0,0.0,87.0
+1404,20240328,104,Data Connector Pack,5063,APAC,Direct,Cancelled,22,15.0,0.0,330.0
+1405,20240530,106,Embedded Dashboards,5035, latam,Marketplace,Completed,18,49.0,88.2,882.0
+1406,20240924,103,Analytics Enterprise,5130,emea ,Marketplace,Completed,20,199.0,597.0,3980.0
+1407,20241205,101,Analytics Starter,5048,EMEA,Partner,Completed,8,29.0,0.0,232.0
+1408,20240309,105,Premium Support,5151,apac,Partner,Completed,18,120.0,0.0,2160.0
+1409,20241114,104,Data Connector Pack,5065,APAC,Partner,Completed,3,15.0,6.75,45.0
+1410,20240723,104,Data Connector Pack,5173,LATAM,Marketplace,Completed,3,15.0,2.25,45.0
+1411,20241001,102,Analytics Pro,5162,emea ,Marketplace,Completed,3,79.0,11.85,237.0
+1412,20241015,106,Embedded Dashboards,5154,EMEA,Partner,Completed,21,49.0,154.35,1029.0
+1413,20240610,104,Data Connector Pack,5154,emea ,Direct,Completed,13,15.0,0.0,195.0
+1414,20240304,105,Premium Support,5104,north america,Partner,Completed,4,120.0,72.0,480.0
+1415,20240704,103,Analytics Enterprise,5037,emea ,Partner,Completed,25,199.0,248.75,4975.0
+1416,20240220,104,Data Connector Pack,5026,north america,Direct,Cancelled,8,15.0,12.0,120.0
+1417,20240605,105,Premium Support,5135,apac,Marketplace,Cancelled,16,120.0,0.0,1920.0
+1418,20240524,105,Premium Support,5025,North America,Direct,Completed,9,120.0,162.0,1080.0
+1419,20240718,102,Analytics Pro,5141,LATAM,Partner,Cancelled,12,79.0,142.2,948.0
+1420,20240306,103,Analytics Enterprise,5182,EMEA,Marketplace,Completed,1,199.0,29.85,199.0
+1421,20240314,104,Data Connector Pack,5013,apac,Marketplace,Completed,19,15.0,14.25,285.0
+1422,20241213,105,Premium Support,5046, latam,Partner,Completed,14,120.0,168.0,1680.0
+1423,20240914,103,Analytics Enterprise,5133,emea ,Partner,Completed,9,199.0,179.1,1791.0
+1424,20240605,104,Data Connector Pack,5023,north america,Direct,Completed,25,15.0,18.75,375.0
+1425,20240217,102,Analytics Pro,5021,APAC,Marketplace,Completed,19,79.0,0.0,1501.0
+1426,20240106,104,Data Connector Pack,5187,EMEA,Partner,Completed,22,15.0,49.5,330.0
+1427,20240920,106,Embedded Dashboards,5178,north america,Partner,Completed,22,49.0,161.7,1078.0
+1428,20241111,102,Analytics Pro,5182,LATAM,Marketplace,Cancelled,24,79.0,0.0,1896.0
+1429,20240625,102,Analytics Pro,5175,North America,Marketplace,Completed,24,79.0,284.4,1896.0
+1430,20240327,106,Embedded Dashboards,5057,EMEA,Direct,Completed,25,49.0,183.75,1225.0
+1431,20240309,105,Premium Support,5108, latam,Partner,Completed,12,120.0,0.0,1440.0
+1432,20240710,101,Analytics Starter,5138,north america,Partner,Completed,11,29.0,0.0,319.0
+1433,20240904,103,Analytics Enterprise,5000,LATAM,Direct,Completed,9,199.0,0.0,1791.0
+1434,20241125,105,Premium Support,5158, latam,Direct,Completed,2,120.0,24.0,240.0
+1435,20240104,105,Premium Support,5076,apac,Direct,Completed,15,120.0,90.0,1800.0
+1436,20240628,106,Embedded Dashboards,5090,North America,Direct,Completed,6,49.0,29.4,294.0
+1437,20240908,102,Analytics Pro,5131,EMEA,Partner,Completed,3,79.0,35.55,237.0
+1438,20240906,101,Analytics Starter,5057, latam,Partner,Completed,5,29.0,7.25,145.0
+1439,20240602,103,Analytics Enterprise,5137,APAC,Direct,Completed,14,199.0,0.0,2786.0
+1440,20241202,104,Data Connector Pack,5090,LATAM,Direct,Completed,6,15.0,0.0,90.0
+1441,20241229,102,Analytics Pro,5072,North America,Direct,Completed,4,79.0,0.0,316.0
+1442,20240803,106,Embedded Dashboards,5041,emea ,Partner,Completed,11,49.0,0.0,539.0
+1443,20240301,104,Data Connector Pack,5126,EMEA,Partner,Completed,16,15.0,36.0,240.0
+1444,20240913,106,Embedded Dashboards,5033,north america,Direct,Completed,24,49.0,117.6,1176.0
+1445,20240305,102,Analytics Pro,5003,emea ,Direct,Completed,12,79.0,142.2,948.0
+1446,20240807,105,Premium Support,5111, latam,Partner,Completed,24,120.0,0.0,2880.0
+1447,20240905,101,Analytics Starter,5063,EMEA,Marketplace,Cancelled,25,29.0,72.5,725.0
+1448,20240405,102,Analytics Pro,5067,emea ,Marketplace,Completed,9,79.0,0.0,711.0
+1449,20240411,104,Data Connector Pack,5179,EMEA,Direct,Cancelled,23,15.0,0.0,345.0
+1450,20241118,106,Embedded Dashboards,5030,EMEA,Partner,Completed,5,49.0,0.0,245.0
+1451,20240520,102,Analytics Pro,5004,emea ,Direct,Completed,5,79.0,39.5,395.0
+1452,20240713,104,Data Connector Pack,5179,emea ,Direct,Completed,17,15.0,12.75,255.0
+1453,20240806,104,Data Connector Pack,5109,North America,Partner,Completed,2,15.0,4.5,30.0
+1454,20240517,103,Analytics Enterprise,5182,LATAM,Direct,Completed,9,199.0,89.55,1791.0
+1455,20240125,102,Analytics Pro,5013,apac,Direct,Completed,2,79.0,0.0,158.0
+1456,20240829,103,Analytics Enterprise,5110,EMEA,Partner,Completed,20,199.0,0.0,3980.0
+1457,20240705,103,Analytics Enterprise,5024,North America,Marketplace,Cancelled,10,199.0,0.0,1990.0
+1458,20240307,103,Analytics Enterprise,5190,apac,Direct,Completed,12,199.0,119.4,2388.0
+1459,20240417,105,Premium Support,5027,EMEA,Marketplace,Cancelled,13,120.0,0.0,1560.0
+1460,20240302,101,Analytics Starter,5049, latam,Direct,Completed,19,29.0,0.0,551.0
+1461,20241006,105,Premium Support,5185, latam,Direct,Cancelled,11,120.0,66.0,1320.0
+1462,20240319,101,Analytics Starter,5107,APAC,Marketplace,Completed,5,29.0,0.0,145.0
+1463,20240706,104,Data Connector Pack,5111,north america,Partner,Completed,21,15.0,0.0,315.0
+1464,20240925,105,Premium Support,5153,APAC,Marketplace,Completed,1,120.0,0.0,120.0
+1465,20240528,101,Analytics Starter,5177,emea ,Marketplace,Completed,19,29.0,0.0,551.0
+1466,20240910,106,Embedded Dashboards,5019,EMEA,Partner,Cancelled,18,49.0,132.3,882.0
+1467,20240715,105,Premium Support,5102,APAC,Direct,Completed,25,120.0,300.0,3000.0
+1468,20240102,102,Analytics Pro,5151,North America,Marketplace,Completed,19,79.0,0.0,1501.0
+1469,20240914,106,Embedded Dashboards,5066,APAC,Direct,Completed,24,49.0,176.4,1176.0
+1470,20241228,103,Analytics Enterprise,5043,emea ,Direct,Cancelled,18,199.0,0.0,3582.0
+1471,20240501,103,Analytics Enterprise,5071,EMEA,Partner,Completed,2,199.0,0.0,398.0
+1472,20241124,102,Analytics Pro,5029,North America,Marketplace,Completed,7,79.0,82.95,553.0
+1473,20241119,105,Premium Support,5021,APAC,Marketplace,Completed,12,120.0,72.0,1440.0
+1474,20240728,105,Premium Support,5014,North America,Partner,Completed,10,120.0,60.0,1200.0
+1475,20240523,102,Analytics Pro,5137,north america,Marketplace,Completed,9,79.0,0.0,711.0
+1476,20241130,103,Analytics Enterprise,5141,emea ,Partner,Completed,21,199.0,626.85,4179.0
+1477,20240615,103,Analytics Enterprise,5161,LATAM,Direct,Completed,7,199.0,208.95,1393.0
+1478,20240428,106,Embedded Dashboards,5094,EMEA,Partner,Completed,24,49.0,117.6,1176.0
+1479,20240910,102,Analytics Pro,5045,emea ,Marketplace,Completed,15,79.0,0.0,1185.0
+1480,20240402,106,Embedded Dashboards,5079,EMEA,Direct,Completed,10,49.0,0.0,490.0
+1481,20241217,105,Premium Support,5036,north america,Partner,Completed,7,120.0,0.0,840.0
+1482,20240820,106,Embedded Dashboards,5185,EMEA,Marketplace,Completed,13,49.0,0.0,637.0
+1483,20241104,101,Analytics Starter,5005,north america,Direct,Completed,13,29.0,37.7,377.0
+1484,20240308,102,Analytics Pro,5068,EMEA,Marketplace,Cancelled,25,79.0,0.0,1975.0
+1485,20240107,101,Analytics Starter,5188,apac,Marketplace,Completed,4,29.0,17.4,116.0
+1486,20240413,102,Analytics Pro,5113,EMEA,Partner,Completed,16,79.0,189.6,1264.0
+1487,20240902,102,Analytics Pro,5139,APAC,Marketplace,Cancelled,8,79.0,0.0,632.0
+1488,20240304,101,Analytics Starter,5139,APAC,Direct,Cancelled,2,29.0,0.0,58.0
+1489,20240731,102,Analytics Pro,5006,emea ,Partner,Completed,1,79.0,0.0,79.0
+1490,20240316,103,Analytics Enterprise,5057,LATAM,Marketplace,Completed,21,199.0,208.95,4179.0
+1491,20240908,102,Analytics Pro,5026,APAC,Partner,Completed,4,79.0,0.0,316.0
+1492,20241111,103,Analytics Enterprise,5021,North America,Marketplace,Completed,4,199.0,39.8,796.0
+1493,20240401,104,Data Connector Pack,5153,EMEA,Marketplace,Completed,17,15.0,12.75,255.0
+1494,20240317,106,Embedded Dashboards,5159,APAC,Partner,Completed,22,49.0,53.9,1078.0
+1495,20240518,104,Data Connector Pack,5067,north america,Direct,Completed,22,15.0,16.5,330.0
+1496,20241201,102,Analytics Pro,5099, latam,Marketplace,Completed,11,79.0,0.0,869.0
+1497,20240204,101,Analytics Starter,5186,APAC,Direct,Completed,19,29.0,55.1,551.0
+1498,20240614,102,Analytics Pro,5090,apac,Partner,Completed,6,79.0,47.4,474.0
+1499,20240903,106,Embedded Dashboards,5162,apac,Direct,Completed,14,49.0,102.9,686.0
+1500,20240715,104,Data Connector Pack,5137, latam,Marketplace,Cancelled,18,15.0,27.0,270.0
+1501,20240427,104,Data Connector Pack,5183,LATAM,Marketplace,Cancelled,3,15.0,6.75,45.0
+1502,20241221,106,Embedded Dashboards,5060,apac,Direct,Completed,8,49.0,0.0,392.0
+1503,20240109,103,Analytics Enterprise,5034,north america,Direct,Completed,18,199.0,358.2,3582.0
+1504,20240703,102,Analytics Pro,5036,LATAM,Direct,Completed,10,79.0,79.0,790.0
+1505,20240424,101,Analytics Starter,5030,EMEA,Partner,Completed,24,29.0,0.0,696.0
+1506,20241222,104,Data Connector Pack,5179,north america,Marketplace,Cancelled,12,15.0,0.0,180.0
+1507,20240207,104,Data Connector Pack,5007,EMEA,Partner,Completed,20,15.0,0.0,300.0
+1508,20240210,102,Analytics Pro,5145,LATAM,Direct,Completed,3,79.0,0.0,237.0
+1509,20240828,106,Embedded Dashboards,5178,APAC,Partner,Completed,5,49.0,36.75,245.0
+1510,20240621,104,Data Connector Pack,5073,north america,Direct,Completed,21,15.0,0.0,315.0
+1511,20241124,101,Analytics Starter,5128,EMEA,Direct,Completed,20,29.0,0.0,580.0
+1512,20240804,106,Embedded Dashboards,5182,APAC,Marketplace,Cancelled,15,49.0,110.25,735.0
+1513,20240605,106,Embedded Dashboards,5040,APAC,Direct,Cancelled,8,49.0,39.2,392.0
+1514,20240712,102,Analytics Pro,5102,North America,Direct,Completed,24,79.0,0.0,1896.0
+1515,20240404,106,Embedded Dashboards,5019, latam,Partner,Completed,18,49.0,132.3,882.0
+1516,20241130,106,Embedded Dashboards,5042,North America,Partner,Completed,13,49.0,63.7,637.0
+1517,20240409,103,Analytics Enterprise,5019,apac,Marketplace,Completed,4,199.0,0.0,796.0
+1518,20240115,102,Analytics Pro,5138,north america,Direct,Completed,10,79.0,0.0,790.0
+1519,20241101,101,Analytics Starter,5048,emea ,Marketplace,Completed,25,29.0,36.25,725.0
+1520,20240503,103,Analytics Enterprise,5144,North America,Marketplace,Completed,3,199.0,89.55,597.0
+1521,20240124,101,Analytics Starter,5079,North America,Partner,Completed,11,29.0,0.0,319.0
+1522,20240722,105,Premium Support,5192,LATAM,Marketplace,Completed,7,120.0,42.0,840.0
+1523,20240307,106,Embedded Dashboards,5084,LATAM,Marketplace,Cancelled,22,49.0,0.0,1078.0
+1524,20240221,105,Premium Support,5006,LATAM,Partner,Cancelled,25,120.0,0.0,3000.0
+1525,20240120,103,Analytics Enterprise,5174, latam,Direct,Completed,6,199.0,0.0,1194.0
+1526,20240428,102,Analytics Pro,5196,EMEA,Marketplace,Cancelled,22,79.0,0.0,1738.0
+1527,20241107,106,Embedded Dashboards,5114,EMEA,Partner,Completed,17,49.0,41.65,833.0
+1528,20240703,105,Premium Support,5182,LATAM,Direct,Completed,14,120.0,0.0,1680.0
+1529,20241108,105,Premium Support,5145, latam,Direct,Completed,3,120.0,0.0,360.0
+1530,20240314,103,Analytics Enterprise,5127,north america,Partner,Completed,18,199.0,0.0,3582.0
+1531,20240327,103,Analytics Enterprise,5071,apac,Partner,Completed,6,199.0,0.0,1194.0
+1532,20240206,102,Analytics Pro,5066, latam,Partner,Completed,23,79.0,181.7,1817.0
+1533,20241128,102,Analytics Pro,5124,North America,Partner,Completed,4,79.0,47.4,316.0
+1534,20240724,104,Data Connector Pack,5112,apac,Marketplace,Cancelled,20,15.0,0.0,300.0
+1535,20240609,103,Analytics Enterprise,5129, latam,Partner,Completed,3,199.0,59.7,597.0
+1536,20241113,106,Embedded Dashboards,5179,North America,Direct,Completed,2,49.0,0.0,98.0
+1537,20240528,104,Data Connector Pack,5102,north america,Direct,Completed,6,15.0,13.5,90.0
+1538,20240824,106,Embedded Dashboards,5119, latam,Marketplace,Cancelled,3,49.0,7.35,147.0
+1539,20240826,101,Analytics Starter,5187,north america,Partner,Completed,3,29.0,0.0,87.0
+1540,20240412,104,Data Connector Pack,5081,apac,Marketplace,Completed,11,15.0,0.0,165.0
+1541,20240418,106,Embedded Dashboards,5029,APAC,Partner,Completed,24,49.0,117.6,1176.0
+1542,20241006,102,Analytics Pro,5163,emea ,Partner,Cancelled,16,79.0,0.0,1264.0
+1543,20240117,105,Premium Support,5015,apac,Partner,Completed,25,120.0,300.0,3000.0
+1544,20240419,101,Analytics Starter,5194,LATAM,Partner,Completed,7,29.0,0.0,203.0
+1545,20241121,102,Analytics Pro,5017,APAC,Partner,Completed,3,79.0,0.0,237.0
+1546,20240601,106,Embedded Dashboards,5134,emea ,Marketplace,Completed,15,49.0,73.5,735.0
+1547,20240404,101,Analytics Starter,5087,APAC,Direct,Completed,3,29.0,8.7,87.0
+1548,20240627,104,Data Connector Pack,5137,EMEA,Marketplace,Completed,16,15.0,24.0,240.0
+1549,20240630,106,Embedded Dashboards,5002,emea ,Direct,Cancelled,19,49.0,93.1,931.0
+1550,20241111,102,Analytics Pro,5003,EMEA,Partner,Completed,11,79.0,43.45,869.0
+1551,20240912,103,Analytics Enterprise,5067,North America,Partner,Completed,4,199.0,79.6,796.0
+1552,20241120,104,Data Connector Pack,5024,North America,Direct,Completed,21,15.0,47.25,315.0
+1553,20240803,106,Embedded Dashboards,5153,LATAM,Direct,Completed,18,49.0,0.0,882.0
+1554,20240417,102,Analytics Pro,5003,apac,Partner,Completed,22,79.0,260.7,1738.0
+1555,20240603,103,Analytics Enterprise,5179, latam,Marketplace,Completed,17,199.0,0.0,3383.0
+1556,20240730,104,Data Connector Pack,5138,LATAM,Marketplace,Completed,12,15.0,9.0,180.0
+1557,20240228,102,Analytics Pro,5095,EMEA,Marketplace,Cancelled,15,79.0,118.5,1185.0
+1558,20240324,105,Premium Support,5072,LATAM,Marketplace,Completed,14,120.0,168.0,1680.0
+1559,20241225,105,Premium Support,5026,north america,Marketplace,Completed,4,120.0,0.0,480.0
+1560,20241111,104,Data Connector Pack,5191,north america,Marketplace,Completed,4,15.0,6.0,60.0
+1561,20240914,105,Premium Support,5107,emea ,Direct,Completed,2,120.0,12.0,240.0
+1562,20241009,104,Data Connector Pack,5120,north america,Partner,Completed,4,15.0,0.0,60.0
+1563,20240730,106,Embedded Dashboards,5001,apac,Direct,Cancelled,23,49.0,112.7,1127.0
+1564,20240525,103,Analytics Enterprise,5078,LATAM,Marketplace,Completed,22,199.0,218.9,4378.0
+1565,20240103,104,Data Connector Pack,5006,EMEA,Partner,Cancelled,2,15.0,0.0,30.0
+1566,20241103,103,Analytics Enterprise,5146,LATAM,Direct,Cancelled,11,199.0,0.0,2189.0
+1567,20240719,102,Analytics Pro,5013,LATAM,Direct,Completed,20,79.0,158.0,1580.0
+1568,20240329,104,Data Connector Pack,5040,LATAM,Direct,Completed,11,15.0,24.75,165.0
+1569,20241229,102,Analytics Pro,5161,LATAM,Marketplace,Completed,17,79.0,0.0,1343.0
+1570,20241010,102,Analytics Pro,5023,north america,Direct,Completed,11,79.0,0.0,869.0
+1571,20240106,106,Embedded Dashboards,5039,North America,Marketplace,Cancelled,25,49.0,183.75,1225.0
+1572,20240210,105,Premium Support,5190,EMEA,Partner,Completed,13,120.0,0.0,1560.0
+1573,20240405,102,Analytics Pro,5076,emea ,Marketplace,Completed,21,79.0,0.0,1659.0
+1574,20240712,103,Analytics Enterprise,5070,north america,Direct,Completed,22,199.0,0.0,4378.0
+1575,20241122,105,Premium Support,5117,north america,Direct,Completed,4,120.0,0.0,480.0
+1576,20240524,103,Analytics Enterprise,5019, latam,Partner,Completed,6,199.0,0.0,1194.0
+1577,20240719,101,Analytics Starter,5105,north america,Partner,Completed,16,29.0,0.0,464.0
+1578,20240417,106,Embedded Dashboards,5080, latam,Direct,Completed,14,49.0,68.6,686.0
+1579,20240601,101,Analytics Starter,5161,North America,Direct,Completed,6,29.0,26.1,174.0
+1580,20240626,104,Data Connector Pack,5139,North America,Direct,Cancelled,20,15.0,45.0,300.0
+1581,20240510,101,Analytics Starter,5007,North America,Marketplace,Cancelled,7,29.0,30.45,203.0
+1582,20240319,102,Analytics Pro,5055,North America,Partner,Completed,12,79.0,0.0,948.0
+1583,20240422,101,Analytics Starter,5068,APAC,Partner,Completed,24,29.0,0.0,696.0
+1584,20240217,103,Analytics Enterprise,5166,APAC,Partner,Completed,23,199.0,686.55,4577.0
+1585,20240811,105,Premium Support,5064,EMEA,Direct,Completed,13,120.0,0.0,1560.0
+1586,20240720,101,Analytics Starter,5079,EMEA,Direct,Completed,19,29.0,82.65,551.0
+1587,20240809,104,Data Connector Pack,5191,APAC,Partner,Cancelled,14,15.0,31.5,210.0
+1588,20240225,105,Premium Support,5051,apac,Partner,Completed,13,120.0,156.0,1560.0
+1589,20240818,102,Analytics Pro,5064,LATAM,Partner,Cancelled,2,79.0,23.7,158.0
+1590,20241126,105,Premium Support,5007,north america,Direct,Completed,12,120.0,144.0,1440.0
+1591,20240807,102,Analytics Pro,5018,emea ,Marketplace,Completed,12,79.0,0.0,948.0
+1592,20240709,102,Analytics Pro,5031,North America,Partner,Completed,25,79.0,98.75,1975.0
+1593,20240617,102,Analytics Pro,5082,emea ,Marketplace,Completed,15,79.0,177.75,1185.0
+1594,20240716,103,Analytics Enterprise,5134,emea ,Direct,Cancelled,20,199.0,0.0,3980.0
+1595,20240522,106,Embedded Dashboards,5146,LATAM,Marketplace,Completed,20,49.0,0.0,980.0
+1596,20240611,103,Analytics Enterprise,5012, latam,Partner,Completed,7,199.0,0.0,1393.0
+1597,20240520,104,Data Connector Pack,5115,EMEA,Marketplace,Completed,4,15.0,0.0,60.0
+1598,20241029,104,Data Connector Pack,5005,APAC,Direct,Cancelled,8,15.0,18.0,120.0
+1599,20240103,104,Data Connector Pack,5103,North America,Marketplace,Cancelled,10,15.0,0.0,150.0
+1600,20240121,103,Analytics Enterprise,5017, latam,Direct,Completed,21,199.0,0.0,4179.0
+1601,20240603,103,Analytics Enterprise,5102,north america,Marketplace,Completed,11,199.0,109.45,2189.0
+1602,20240909,105,Premium Support,5076, latam,Partner,Completed,2,120.0,24.0,240.0
+1603,20240710,105,Premium Support,5057,North America,Direct,Completed,4,120.0,0.0,480.0
+1604,20240223,103,Analytics Enterprise,5057,EMEA,Direct,Completed,23,199.0,457.7,4577.0
+1605,20240707,105,Premium Support,5066,North America,Direct,Completed,1,120.0,0.0,120.0
+1606,20240604,101,Analytics Starter,5176,LATAM,Partner,Completed,9,29.0,13.05,261.0
+1607,20240311,105,Premium Support,5032,apac,Direct,Cancelled,15,120.0,0.0,1800.0
+1608,20240730,106,Embedded Dashboards,5133,emea ,Marketplace,Completed,15,49.0,0.0,735.0
+1609,20241204,104,Data Connector Pack,5197, latam,Direct,Completed,9,15.0,6.75,135.0
+1610,20240515,103,Analytics Enterprise,5090,emea ,Marketplace,Completed,23,199.0,0.0,4577.0
+1611,20241221,101,Analytics Starter,5015,emea ,Direct,Completed,3,29.0,8.7,87.0
+1612,20240827,104,Data Connector Pack,5026,apac,Direct,Cancelled,7,15.0,10.5,105.0
+1613,20240927,105,Premium Support,5181, latam,Marketplace,Completed,11,120.0,66.0,1320.0
+1614,20240915,101,Analytics Starter,5093,LATAM,Partner,Cancelled,5,29.0,0.0,145.0
+1615,20240919,102,Analytics Pro,5048,north america,Partner,Completed,25,79.0,197.5,1975.0
+1616,20240325,106,Embedded Dashboards,5165,north america,Direct,Completed,10,49.0,73.5,490.0
+1617,20240224,106,Embedded Dashboards,5004, latam,Direct,Completed,4,49.0,0.0,196.0
+1618,20240115,104,Data Connector Pack,5115,apac,Partner,Completed,22,15.0,49.5,330.0
+1619,20241008,101,Analytics Starter,5054,EMEA,Partner,Cancelled,12,29.0,34.8,348.0
+1620,20240808,105,Premium Support,5112,APAC,Partner,Completed,11,120.0,0.0,1320.0
+1621,20240126,106,Embedded Dashboards,5049,APAC,Direct,Completed,13,49.0,63.7,637.0
+1622,20240331,105,Premium Support,5155, latam,Marketplace,Completed,9,120.0,162.0,1080.0
+1623,20240225,106,Embedded Dashboards,5028,emea ,Direct,Completed,2,49.0,0.0,98.0
+1624,20240119,105,Premium Support,5016,north america,Partner,Completed,9,120.0,0.0,1080.0
+1625,20241113,106,Embedded Dashboards,5100,LATAM,Direct,Completed,23,49.0,112.7,1127.0
+1626,20241220,103,Analytics Enterprise,5043,emea ,Partner,Completed,16,199.0,0.0,3184.0
+1627,20241227,105,Premium Support,5024,EMEA,Marketplace,Cancelled,10,120.0,0.0,1200.0
+1628,20240901,106,Embedded Dashboards,5043,apac,Marketplace,Completed,10,49.0,0.0,490.0
+1629,20240326,102,Analytics Pro,5036,North America,Marketplace,Completed,11,79.0,86.9,869.0
+1630,20240807,103,Analytics Enterprise,5067,north america,Direct,Completed,1,199.0,0.0,199.0
+1631,20241031,103,Analytics Enterprise,5000, latam,Direct,Completed,16,199.0,477.6,3184.0
+1632,20240226,101,Analytics Starter,5174,APAC,Direct,Cancelled,1,29.0,4.35,29.0
+1633,20240914,102,Analytics Pro,5198,north america,Direct,Completed,25,79.0,0.0,1975.0
+1634,20240620,104,Data Connector Pack,5139,APAC,Marketplace,Completed,16,15.0,12.0,240.0
+1635,20240509,103,Analytics Enterprise,5090,APAC,Marketplace,Completed,15,199.0,0.0,2985.0
+1636,20240922,106,Embedded Dashboards,5028,APAC,Marketplace,Cancelled,20,49.0,98.0,980.0
+1637,20241123,101,Analytics Starter,5056,EMEA,Partner,Completed,5,29.0,14.5,145.0
+1638,20240116,102,Analytics Pro,5092,emea ,Marketplace,Completed,19,79.0,150.1,1501.0
+1639,20240409,104,Data Connector Pack,5070, latam,Marketplace,Completed,21,15.0,0.0,315.0
+1640,20240515,106,Embedded Dashboards,5100,LATAM,Partner,Completed,12,49.0,29.4,588.0
+1641,20240407,101,Analytics Starter,5179,apac,Marketplace,Completed,19,29.0,82.65,551.0
+1642,20240809,104,Data Connector Pack,5073,north america,Direct,Completed,19,15.0,14.25,285.0
+1643,20241216,102,Analytics Pro,5133,APAC,Marketplace,Cancelled,15,79.0,0.0,1185.0
+1644,20241206,102,Analytics Pro,5073,north america,Partner,Completed,10,79.0,79.0,790.0
+1645,20240820,101,Analytics Starter,5151,north america,Direct,Completed,7,29.0,10.15,203.0
+1646,20240605,101,Analytics Starter,5169,North America,Direct,Completed,14,29.0,20.3,406.0
+1647,20240311,103,Analytics Enterprise,5170,EMEA,Direct,Completed,10,199.0,298.5,1990.0
+1648,20240314,106,Embedded Dashboards,5149,north america,Partner,Completed,7,49.0,34.3,343.0
+1649,20240117,104,Data Connector Pack,5173,LATAM,Partner,Completed,12,15.0,0.0,180.0
+1650,20240220,103,Analytics Enterprise,5079,EMEA,Marketplace,Completed,10,199.0,298.5,1990.0
+1651,20241213,103,Analytics Enterprise,5174,emea ,Partner,Completed,19,199.0,0.0,3781.0
+1652,20240801,105,Premium Support,5078,north america,Partner,Cancelled,7,120.0,42.0,840.0
+1653,20241117,104,Data Connector Pack,5096,LATAM,Direct,Completed,18,15.0,0.0,270.0
+1654,20240926,104,Data Connector Pack,5128,apac,Partner,Completed,23,15.0,17.25,345.0
+1655,20240806,104,Data Connector Pack,5118,North America,Marketplace,Completed,14,15.0,21.0,210.0
+1656,20240803,101,Analytics Starter,5157,APAC,Direct,Cancelled,25,29.0,0.0,725.0
+1657,20240919,103,Analytics Enterprise,5139,APAC,Direct,Completed,5,199.0,149.25,995.0
+1658,20240305,104,Data Connector Pack,5118, latam,Direct,Completed,22,15.0,0.0,330.0
+1659,20240129,103,Analytics Enterprise,5085,north america,Partner,Cancelled,21,199.0,0.0,4179.0
+1660,20240903,106,Embedded Dashboards,5031,North America,Marketplace,Completed,11,49.0,0.0,539.0
+1661,20240921,102,Analytics Pro,5034,emea ,Marketplace,Completed,18,79.0,142.2,1422.0
+1662,20240603,106,Embedded Dashboards,5124,emea ,Direct,Completed,10,49.0,0.0,490.0
+1663,20240101,102,Analytics Pro,5133,north america,Direct,Completed,20,79.0,0.0,1580.0
+1664,20240223,104,Data Connector Pack,5113,LATAM,Direct,Completed,1,15.0,2.25,15.0
+1665,20240602,104,Data Connector Pack,5060,APAC,Marketplace,Completed,16,15.0,0.0,240.0
+1666,20241202,105,Premium Support,5037,North America,Direct,Completed,4,120.0,48.0,480.0
+1667,20241202,102,Analytics Pro,5189,emea ,Partner,Completed,6,79.0,71.1,474.0
+1668,20240528,103,Analytics Enterprise,5150, latam,Partner,Completed,22,199.0,0.0,4378.0
+1669,20240719,104,Data Connector Pack,5118,LATAM,Partner,Completed,23,15.0,0.0,345.0
+1670,20240115,103,Analytics Enterprise,5144,LATAM,Direct,Cancelled,15,199.0,0.0,2985.0
+1671,20240604,101,Analytics Starter,5113,North America,Partner,Completed,21,29.0,91.35,609.0
+1672,20240827,106,Embedded Dashboards,5002,EMEA,Partner,Cancelled,15,49.0,36.75,735.0
+1673,20240914,102,Analytics Pro,5099,north america,Direct,Completed,12,79.0,142.2,948.0
+1674,20240629,106,Embedded Dashboards,5086, latam,Marketplace,Completed,24,49.0,176.4,1176.0
+1675,20240522,106,Embedded Dashboards,5017, latam,Partner,Completed,10,49.0,49.0,490.0
+1676,20241106,106,Embedded Dashboards,5181,APAC,Direct,Completed,6,49.0,44.1,294.0
+1677,20241028,105,Premium Support,5158,LATAM,Direct,Completed,12,120.0,216.0,1440.0
+1678,20240116,106,Embedded Dashboards,5024,north america,Partner,Completed,6,49.0,0.0,294.0
+1679,20240614,102,Analytics Pro,5026,EMEA,Marketplace,Completed,25,79.0,0.0,1975.0
+1680,20240803,101,Analytics Starter,5064,north america,Direct,Completed,2,29.0,8.7,58.0
+1681,20240814,103,Analytics Enterprise,5044,apac,Direct,Completed,20,199.0,0.0,3980.0
+1682,20240712,102,Analytics Pro,5142,emea ,Direct,Completed,21,79.0,248.85,1659.0
+1683,20240908,104,Data Connector Pack,5057,emea ,Marketplace,Completed,22,15.0,16.5,330.0
+1684,20240810,105,Premium Support,5149,North America,Marketplace,Completed,7,120.0,0.0,840.0
+1685,20240414,101,Analytics Starter,5092,LATAM,Marketplace,Cancelled,5,29.0,0.0,145.0
+1686,20240206,103,Analytics Enterprise,5127,emea ,Direct,Cancelled,6,199.0,179.1,1194.0
+1687,20240830,105,Premium Support,5158,EMEA,Direct,Completed,12,120.0,72.0,1440.0
+1688,20240806,106,Embedded Dashboards,5145,north america,Direct,Cancelled,13,49.0,0.0,637.0
+1689,20240601,101,Analytics Starter,5059,North America,Marketplace,Cancelled,4,29.0,11.6,116.0
+1690,20240618,101,Analytics Starter,5064,LATAM,Marketplace,Completed,8,29.0,11.6,232.0
+1691,20240204,102,Analytics Pro,5136,emea ,Marketplace,Cancelled,10,79.0,0.0,790.0
+1692,20240913,103,Analytics Enterprise,5014,north america,Marketplace,Completed,13,199.0,388.05,2587.0
+1693,20240514,106,Embedded Dashboards,5086,LATAM,Partner,Completed,1,49.0,0.0,49.0
+1694,20240620,101,Analytics Starter,5140,apac,Marketplace,Completed,5,29.0,0.0,145.0
+1695,20240430,104,Data Connector Pack,5156,North America,Partner,Completed,3,15.0,6.75,45.0
+1696,20240801,105,Premium Support,5020, latam,Direct,Completed,24,120.0,432.0,2880.0
+1697,20240122,101,Analytics Starter,5129,emea ,Marketplace,Completed,2,29.0,5.8,58.0
+1698,20240808,104,Data Connector Pack,5005,North America,Direct,Completed,10,15.0,0.0,150.0
+1699,20240930,105,Premium Support,5141, latam,Direct,Completed,13,120.0,0.0,1560.0
+1700,20240712,106,Embedded Dashboards,5179,LATAM,Marketplace,Completed,5,49.0,24.5,245.0
+1701,20240229,104,Data Connector Pack,5094,apac,Direct,Completed,4,15.0,9.0,60.0
+1702,20240811,101,Analytics Starter,5023,North America,Direct,Completed,8,29.0,0.0,232.0
+1703,20241001,105,Premium Support,5184,emea ,Direct,Completed,2,120.0,0.0,240.0
+1704,20240130,102,Analytics Pro,5072,North America,Partner,Completed,15,79.0,0.0,1185.0
+1705,20241104,106,Embedded Dashboards,5033,LATAM,Partner,Completed,8,49.0,19.6,392.0
+1706,20241202,101,Analytics Starter,5139,emea ,Partner,Completed,3,29.0,4.35,87.0
+1707,20240422,104,Data Connector Pack,5093,APAC,Marketplace,Completed,23,15.0,17.25,345.0
+1708,20240926,103,Analytics Enterprise,5128,north america,Direct,Completed,11,199.0,328.35,2189.0
+1709,20240729,106,Embedded Dashboards,5071,north america,Direct,Completed,20,49.0,98.0,980.0
+1710,20240923,102,Analytics Pro,5053,north america,Partner,Completed,10,79.0,118.5,790.0
+1711,20240119,102,Analytics Pro,5166, latam,Direct,Completed,23,79.0,181.7,1817.0
+1712,20240912,101,Analytics Starter,5150,LATAM,Partner,Completed,9,29.0,13.05,261.0
+1713,20240131,103,Analytics Enterprise,5126,North America,Partner,Completed,20,199.0,398.0,3980.0
+1714,20240815,101,Analytics Starter,5097,EMEA,Marketplace,Completed,8,29.0,0.0,232.0
+1715,20240929,101,Analytics Starter,5008,apac,Direct,Cancelled,22,29.0,31.9,638.0
+1716,20240621,103,Analytics Enterprise,5055,North America,Partner,Cancelled,25,199.0,746.25,4975.0
+1717,20240810,104,Data Connector Pack,5027,LATAM,Marketplace,Completed,24,15.0,0.0,360.0
+1718,20240930,104,Data Connector Pack,5184,APAC,Direct,Completed,14,15.0,31.5,210.0
+1719,20240827,106,Embedded Dashboards,5003,APAC,Marketplace,Completed,8,49.0,0.0,392.0
+1720,20240213,102,Analytics Pro,5075,apac,Marketplace,Completed,25,79.0,296.25,1975.0
+1721,20240120,105,Premium Support,5068,APAC,Marketplace,Cancelled,9,120.0,54.0,1080.0
+1722,20240107,101,Analytics Starter,5169,apac,Partner,Completed,10,29.0,43.5,290.0
+1723,20240815,104,Data Connector Pack,5002, latam,Direct,Completed,1,15.0,1.5,15.0
+1724,20240902,106,Embedded Dashboards,5104,North America,Marketplace,Completed,18,49.0,0.0,882.0
+1725,20240521,105,Premium Support,5016, latam,Direct,Completed,18,120.0,108.0,2160.0
+1726,20240521,103,Analytics Enterprise,5058,EMEA,Direct,Cancelled,16,199.0,0.0,3184.0
+1727,20241201,101,Analytics Starter,5167,North America,Direct,Cancelled,8,29.0,0.0,232.0
+1728,20240813,105,Premium Support,5141,emea ,Direct,Completed,11,120.0,0.0,1320.0
+1729,20240511,101,Analytics Starter,5138,North America,Marketplace,Completed,22,29.0,31.9,638.0
+1730,20240628,101,Analytics Starter,5113,north america,Marketplace,Completed,3,29.0,13.05,87.0
+1731,20240501,102,Analytics Pro,5095,LATAM,Direct,Completed,11,79.0,130.35,869.0
+1732,20240524,102,Analytics Pro,5155,apac,Partner,Completed,1,79.0,3.95,79.0
+1733,20241129,103,Analytics Enterprise,5159,North America,Direct,Completed,16,199.0,159.2,3184.0
+1734,20240123,103,Analytics Enterprise,5006,north america,Marketplace,Completed,5,199.0,149.25,995.0
+1735,20240609,105,Premium Support,5148,apac,Direct,Completed,23,120.0,414.0,2760.0
+1736,20241025,101,Analytics Starter,5097,north america,Direct,Completed,22,29.0,0.0,638.0
+1737,20241016,105,Premium Support,5187,LATAM,Marketplace,Completed,19,120.0,342.0,2280.0
+1738,20240927,101,Analytics Starter,5168, latam,Partner,Completed,20,29.0,58.0,580.0
+1739,20240409,105,Premium Support,5084,emea ,Partner,Completed,10,120.0,0.0,1200.0
+1740,20240821,103,Analytics Enterprise,5177,emea ,Partner,Completed,24,199.0,0.0,4776.0
+1741,20240704,101,Analytics Starter,5129,north america,Partner,Completed,12,29.0,52.2,348.0
+1742,20241105,102,Analytics Pro,5058,EMEA,Marketplace,Completed,15,79.0,118.5,1185.0
+1743,20240727,106,Embedded Dashboards,5155,APAC,Partner,Completed,19,49.0,0.0,931.0
+1744,20240609,101,Analytics Starter,5107,EMEA,Marketplace,Completed,3,29.0,8.7,87.0
+1745,20241119,102,Analytics Pro,5003,EMEA,Direct,Completed,6,79.0,47.4,474.0
+1746,20240514,105,Premium Support,5190,north america,Direct,Completed,23,120.0,276.0,2760.0
+1747,20240808,101,Analytics Starter,5018,EMEA,Marketplace,Cancelled,23,29.0,0.0,667.0
+1748,20240717,104,Data Connector Pack,5102,emea ,Marketplace,Completed,12,15.0,0.0,180.0
+1749,20240301,103,Analytics Enterprise,5155,north america,Marketplace,Completed,11,199.0,328.35,2189.0
+1750,20240207,106,Embedded Dashboards,5104, latam,Marketplace,Completed,12,49.0,58.8,588.0
+1751,20240528,104,Data Connector Pack,5187,EMEA,Marketplace,Cancelled,23,15.0,0.0,345.0
+1752,20240917,101,Analytics Starter,5151,apac,Marketplace,Completed,5,29.0,0.0,145.0
+1753,20240713,103,Analytics Enterprise,5130,APAC,Direct,Completed,15,199.0,0.0,2985.0
+1754,20240601,104,Data Connector Pack,5144,LATAM,Partner,Completed,11,15.0,0.0,165.0
+1755,20240715,103,Analytics Enterprise,5036,North America,Marketplace,Completed,25,199.0,0.0,4975.0
+1756,20240808,105,Premium Support,5157,apac,Direct,Completed,9,120.0,162.0,1080.0
+1757,20240525,102,Analytics Pro,5070, latam,Partner,Completed,4,79.0,15.8,316.0
+1758,20240327,103,Analytics Enterprise,5192,north america,Direct,Completed,9,199.0,268.65,1791.0
+1759,20240313,101,Analytics Starter,5130,EMEA,Direct,Cancelled,7,29.0,30.45,203.0
+1760,20240121,105,Premium Support,5001, latam,Direct,Completed,18,120.0,0.0,2160.0
+1761,20240414,103,Analytics Enterprise,5187, latam,Marketplace,Completed,19,199.0,378.1,3781.0
+1762,20240820,103,Analytics Enterprise,5113,LATAM,Partner,Completed,4,199.0,0.0,796.0
+1763,20240214,102,Analytics Pro,5090,north america,Marketplace,Completed,9,79.0,0.0,711.0
+1764,20240208,103,Analytics Enterprise,5085,APAC,Partner,Cancelled,6,199.0,179.1,1194.0
+1765,20241210,101,Analytics Starter,5009,LATAM,Direct,Cancelled,23,29.0,33.35,667.0
+1766,20240611,102,Analytics Pro,5162,North America,Direct,Completed,18,79.0,0.0,1422.0
+1767,20241027,104,Data Connector Pack,5067, latam,Direct,Completed,8,15.0,0.0,120.0
+1768,20240405,106,Embedded Dashboards,5033,emea ,Marketplace,Completed,16,49.0,39.2,784.0
+1769,20240921,106,Embedded Dashboards,5000,LATAM,Direct,Completed,24,49.0,0.0,1176.0
+1770,20241012,105,Premium Support,5009,LATAM,Marketplace,Completed,7,120.0,0.0,840.0
+1771,20241110,104,Data Connector Pack,5060,apac,Partner,Cancelled,21,15.0,47.25,315.0
+1772,20241202,102,Analytics Pro,5074, latam,Partner,Completed,10,79.0,0.0,790.0
+1773,20241102,103,Analytics Enterprise,5075,north america,Direct,Completed,18,199.0,358.2,3582.0
+1774,20240527,104,Data Connector Pack,5063,LATAM,Direct,Completed,15,15.0,11.25,225.0
+1775,20240825,103,Analytics Enterprise,5088,LATAM,Marketplace,Completed,22,199.0,0.0,4378.0
+1776,20240904,104,Data Connector Pack,5175,emea ,Direct,Completed,20,15.0,30.0,300.0
+1777,20240517,105,Premium Support,5015,apac,Partner,Completed,7,120.0,84.0,840.0
+1778,20240729,104,Data Connector Pack,5102,APAC,Direct,Completed,15,15.0,22.5,225.0
+1779,20240905,106,Embedded Dashboards,5162,North America,Partner,Completed,8,49.0,19.6,392.0
+1780,20240728,102,Analytics Pro,5137,emea ,Marketplace,Completed,19,79.0,0.0,1501.0
+1781,20241110,105,Premium Support,5154,North America,Marketplace,Completed,11,120.0,0.0,1320.0
+1782,20240713,101,Analytics Starter,5090,north america,Marketplace,Completed,25,29.0,36.25,725.0
+1783,20240922,102,Analytics Pro,5050,EMEA,Marketplace,Completed,12,79.0,142.2,948.0
+1784,20240427,103,Analytics Enterprise,5084,LATAM,Direct,Cancelled,6,199.0,59.7,1194.0
+1785,20240507,101,Analytics Starter,5193,north america,Marketplace,Completed,2,29.0,0.0,58.0
+1786,20240905,101,Analytics Starter,5077,North America,Direct,Completed,6,29.0,8.7,174.0
+1787,20240118,103,Analytics Enterprise,5096,LATAM,Direct,Completed,24,199.0,0.0,4776.0
+1788,20240213,101,Analytics Starter,5184,LATAM,Direct,Completed,3,29.0,13.05,87.0
+1789,20241004,105,Premium Support,5188,LATAM,Direct,Cancelled,5,120.0,0.0,600.0
+1790,20240608,103,Analytics Enterprise,5190,North America,Partner,Completed,14,199.0,417.9,2786.0
+1791,20240822,102,Analytics Pro,5167, latam,Partner,Completed,4,79.0,15.8,316.0
+1792,20240807,101,Analytics Starter,5143,APAC,Partner,Completed,8,29.0,23.2,232.0
+1793,20241225,105,Premium Support,5097,North America,Partner,Completed,17,120.0,0.0,2040.0
+1794,20240709,105,Premium Support,5115,emea ,Marketplace,Completed,23,120.0,0.0,2760.0
+1795,20240722,102,Analytics Pro,5122,north america,Marketplace,Completed,15,79.0,59.25,1185.0
+1796,20240619,102,Analytics Pro,5024,EMEA,Direct,Completed,21,79.0,0.0,1659.0
+1797,20241030,102,Analytics Pro,5103, latam,Marketplace,Cancelled,3,79.0,0.0,237.0
+1798,20240429,101,Analytics Starter,5064,LATAM,Partner,Completed,25,29.0,72.5,725.0
+1799,20240318,101,Analytics Starter,5153,LATAM,Direct,Completed,11,29.0,47.85,319.0
+1800,20241219,102,Analytics Pro,5125, latam,Partner,Completed,25,79.0,296.25,1975.0
+1801,20240613,104,Data Connector Pack,5131,north america,Direct,Completed,23,15.0,34.5,345.0
+1802,20241224,101,Analytics Starter,5193,North America,Direct,Cancelled,13,29.0,0.0,377.0
+1803,20240303,102,Analytics Pro,5029,North America,Partner,Completed,7,79.0,55.3,553.0
+1804,20240328,106,Embedded Dashboards,5035,LATAM,Partner,Completed,17,49.0,83.3,833.0
+1805,20240531,101,Analytics Starter,5184,APAC,Marketplace,Completed,14,29.0,20.3,406.0
+1806,20241110,103,Analytics Enterprise,5036,APAC,Marketplace,Completed,19,199.0,0.0,3781.0
+1807,20241110,106,Embedded Dashboards,5154,APAC,Partner,Completed,12,49.0,88.2,588.0
+1808,20240417,103,Analytics Enterprise,5042, latam,Direct,Completed,24,199.0,0.0,4776.0
+1809,20240801,102,Analytics Pro,5017,North America,Partner,Completed,5,79.0,39.5,395.0
+1810,20240412,106,Embedded Dashboards,5117,apac,Direct,Completed,4,49.0,29.4,196.0
+1811,20241115,104,Data Connector Pack,5017,apac,Marketplace,Cancelled,20,15.0,0.0,300.0
+1812,20240425,103,Analytics Enterprise,5049,APAC,Partner,Completed,21,199.0,0.0,4179.0
+1813,20241026,106,Embedded Dashboards,5159,LATAM,Partner,Cancelled,10,49.0,24.5,490.0
+1814,20241004,106,Embedded Dashboards,5019,EMEA,Direct,Completed,22,49.0,0.0,1078.0
+1815,20240523,102,Analytics Pro,5026,EMEA,Marketplace,Cancelled,9,79.0,106.65,711.0
+1816,20241126,104,Data Connector Pack,5197,APAC,Marketplace,Cancelled,11,15.0,24.75,165.0
+1817,20241208,104,Data Connector Pack,5000,emea ,Direct,Completed,7,15.0,0.0,105.0
+1818,20241110,102,Analytics Pro,5121,North America,Partner,Completed,5,79.0,0.0,395.0
+1819,20240127,102,Analytics Pro,5108, latam,Partner,Completed,17,79.0,134.3,1343.0
+1820,20240913,101,Analytics Starter,5100,LATAM,Partner,Completed,8,29.0,34.8,232.0
+1821,20240630,103,Analytics Enterprise,5135,north america,Marketplace,Completed,17,199.0,169.15,3383.0
+1822,20240326,106,Embedded Dashboards,5111, latam,Partner,Completed,9,49.0,0.0,441.0
+1823,20241216,101,Analytics Starter,5166,apac,Direct,Completed,18,29.0,52.2,522.0
+1824,20240706,104,Data Connector Pack,5186,LATAM,Direct,Cancelled,25,15.0,18.75,375.0
+1825,20241013,102,Analytics Pro,5045,North America,Direct,Completed,13,79.0,51.35,1027.0
+1826,20240703,105,Premium Support,5150,APAC,Partner,Completed,7,120.0,0.0,840.0
+1827,20240707,103,Analytics Enterprise,5155,APAC,Direct,Completed,17,199.0,0.0,3383.0
+1828,20241124,104,Data Connector Pack,5178,APAC,Partner,Completed,13,15.0,0.0,195.0
+1829,20241019,101,Analytics Starter,5155, latam,Partner,Completed,23,29.0,66.7,667.0
+1830,20240830,106,Embedded Dashboards,5026,North America,Partner,Completed,21,49.0,154.35,1029.0
+1831,20241109,106,Embedded Dashboards,5033,north america,Partner,Completed,5,49.0,0.0,245.0
+1832,20240129,104,Data Connector Pack,5080,north america,Marketplace,Completed,21,15.0,0.0,315.0
+1833,20240409,106,Embedded Dashboards,5085,apac,Marketplace,Completed,20,49.0,0.0,980.0
+1834,20241027,106,Embedded Dashboards,5003,LATAM,Partner,Completed,12,49.0,88.2,588.0
+1835,20240203,102,Analytics Pro,5037,APAC,Direct,Completed,25,79.0,296.25,1975.0
+1836,20240815,101,Analytics Starter,5050,LATAM,Direct,Completed,9,29.0,39.15,261.0
+1837,20240608,103,Analytics Enterprise,5030,apac,Partner,Cancelled,18,199.0,179.1,3582.0
+1838,20241222,101,Analytics Starter,5022,north america,Direct,Completed,19,29.0,55.1,551.0
+1839,20240214,102,Analytics Pro,5160,North America,Direct,Completed,11,79.0,130.35,869.0
+1840,20240421,106,Embedded Dashboards,5020,emea ,Partner,Completed,12,49.0,58.8,588.0
+1841,20240308,103,Analytics Enterprise,5180,APAC,Direct,Completed,2,199.0,39.8,398.0
+1842,20240312,105,Premium Support,5057,emea ,Partner,Completed,11,120.0,132.0,1320.0
+1843,20240331,103,Analytics Enterprise,5067,north america,Partner,Completed,9,199.0,179.1,1791.0
+1844,20241023,103,Analytics Enterprise,5115,EMEA,Direct,Cancelled,12,199.0,358.2,2388.0
+1845,20240716,102,Analytics Pro,5053,LATAM,Partner,Completed,18,79.0,213.3,1422.0
+1846,20240416,103,Analytics Enterprise,5141,APAC,Direct,Cancelled,23,199.0,686.55,4577.0
+1847,20240417,103,Analytics Enterprise,5066,North America,Direct,Cancelled,7,199.0,139.3,1393.0
+1848,20241203,106,Embedded Dashboards,5035, latam,Marketplace,Completed,6,49.0,29.4,294.0
+1849,20240709,105,Premium Support,5008,apac,Marketplace,Completed,13,120.0,234.0,1560.0
+1850,20241118,103,Analytics Enterprise,5107, latam,Partner,Completed,1,199.0,0.0,199.0
+1851,20241127,101,Analytics Starter,5078,EMEA,Partner,Cancelled,6,29.0,8.7,174.0
+1852,20240405,101,Analytics Starter,5116,LATAM,Marketplace,Completed,15,29.0,65.25,435.0
+1853,20240830,102,Analytics Pro,5153,apac,Partner,Completed,9,79.0,35.55,711.0
+1854,20240602,101,Analytics Starter,5027,LATAM,Partner,Completed,8,29.0,34.8,232.0
+1855,20241022,104,Data Connector Pack,5041,EMEA,Partner,Cancelled,19,15.0,0.0,285.0
+1856,20241223,105,Premium Support,5192,EMEA,Direct,Completed,7,120.0,126.0,840.0
+1857,20240128,101,Analytics Starter,5088, latam,Partner,Completed,10,29.0,0.0,290.0
+1858,20240823,101,Analytics Starter,5051,EMEA,Partner,Completed,22,29.0,0.0,638.0
+1859,20240211,102,Analytics Pro,5111,north america,Marketplace,Completed,8,79.0,0.0,632.0
+1860,20240319,106,Embedded Dashboards,5001, latam,Direct,Completed,18,49.0,44.1,882.0
+1861,20240221,104,Data Connector Pack,5178,emea ,Partner,Completed,18,15.0,27.0,270.0
+1862,20240825,106,Embedded Dashboards,5099,EMEA,Partner,Completed,8,49.0,0.0,392.0
+1863,20240723,103,Analytics Enterprise,5152,LATAM,Marketplace,Completed,10,199.0,199.0,1990.0
+1864,20240626,104,Data Connector Pack,5006,emea ,Marketplace,Completed,22,15.0,49.5,330.0
+1865,20240430,103,Analytics Enterprise,5128,North America,Marketplace,Cancelled,12,199.0,119.4,2388.0
+1866,20240722,101,Analytics Starter,5035, latam,Direct,Completed,21,29.0,0.0,609.0
+1867,20240418,103,Analytics Enterprise,5086,LATAM,Marketplace,Completed,14,199.0,0.0,2786.0
+1868,20240805,102,Analytics Pro,5099, latam,Direct,Completed,10,79.0,39.5,790.0
+1869,20240803,102,Analytics Pro,5174,north america,Partner,Completed,6,79.0,47.4,474.0
+1870,20240626,106,Embedded Dashboards,5167,LATAM,Direct,Completed,24,49.0,0.0,1176.0
+1871,20240612,102,Analytics Pro,5098, latam,Direct,Completed,19,79.0,225.15,1501.0
+1872,20241130,106,Embedded Dashboards,5197,North America,Partner,Completed,13,49.0,63.7,637.0
+1873,20240512,106,Embedded Dashboards,5154, latam,Marketplace,Completed,21,49.0,0.0,1029.0
+1874,20240830,106,Embedded Dashboards,5093,north america,Direct,Completed,11,49.0,80.85,539.0
+1875,20240929,104,Data Connector Pack,5038,North America,Partner,Cancelled,22,15.0,0.0,330.0
+1876,20240512,102,Analytics Pro,5186, latam,Partner,Completed,17,79.0,201.45,1343.0
+1877,20240825,103,Analytics Enterprise,5125, latam,Partner,Completed,2,199.0,0.0,398.0
+1878,20241102,106,Embedded Dashboards,5108,apac,Marketplace,Completed,12,49.0,29.4,588.0
+1879,20240113,105,Premium Support,5075,apac,Partner,Completed,9,120.0,0.0,1080.0
+1880,20240816,103,Analytics Enterprise,5152,north america,Partner,Completed,10,199.0,0.0,1990.0
+1881,20240929,106,Embedded Dashboards,5044,north america,Marketplace,Completed,13,49.0,0.0,637.0
+1882,20240305,106,Embedded Dashboards,5110,APAC,Partner,Completed,5,49.0,24.5,245.0
+1883,20241218,105,Premium Support,5145, latam,Direct,Completed,8,120.0,144.0,960.0
+1884,20240616,103,Analytics Enterprise,5155,north america,Partner,Cancelled,2,199.0,0.0,398.0
+1885,20240210,103,Analytics Enterprise,5108,LATAM,Direct,Completed,21,199.0,208.95,4179.0
+1886,20240511,106,Embedded Dashboards,5110,north america,Direct,Cancelled,21,49.0,0.0,1029.0
+1887,20240513,103,Analytics Enterprise,5138,emea ,Marketplace,Completed,20,199.0,597.0,3980.0
+1888,20240710,105,Premium Support,5194,LATAM,Partner,Completed,16,120.0,0.0,1920.0
+1889,20240521,105,Premium Support,5154,LATAM,Direct,Completed,22,120.0,0.0,2640.0
+1890,20240519,101,Analytics Starter,5004,LATAM,Marketplace,Completed,14,29.0,0.0,406.0
+1891,20240520,103,Analytics Enterprise,5162,apac,Direct,Completed,15,199.0,447.75,2985.0
+1892,20240425,101,Analytics Starter,5056,north america,Marketplace,Completed,23,29.0,33.35,667.0
+1893,20241230,105,Premium Support,5107,apac,Marketplace,Completed,15,120.0,270.0,1800.0
+1894,20240831,105,Premium Support,5087,apac,Partner,Completed,1,120.0,6.0,120.0
+1895,20240318,104,Data Connector Pack,5053,EMEA,Marketplace,Completed,24,15.0,36.0,360.0
+1896,20240510,104,Data Connector Pack,5020, latam,Marketplace,Completed,2,15.0,4.5,30.0
+1897,20240212,102,Analytics Pro,5094,APAC,Partner,Completed,24,79.0,284.4,1896.0
+1898,20240819,106,Embedded Dashboards,5039,EMEA,Marketplace,Completed,15,49.0,0.0,735.0
+1899,20241016,104,Data Connector Pack,5192,APAC,Marketplace,Completed,14,15.0,0.0,210.0
+1900,20240430,104,Data Connector Pack,5096,north america,Direct,Completed,18,15.0,0.0,270.0
+1901,20240421,102,Analytics Pro,5074,EMEA,Direct,Completed,4,79.0,47.4,316.0
+1902,20241008,104,Data Connector Pack,5107,APAC,Partner,Completed,12,15.0,0.0,180.0
+1903,20241118,101,Analytics Starter,5128,LATAM,Direct,Completed,22,29.0,31.9,638.0
+1904,20240910,104,Data Connector Pack,5040,EMEA,Partner,Completed,10,15.0,15.0,150.0
+1905,20240102,105,Premium Support,5167,EMEA,Marketplace,Completed,11,120.0,132.0,1320.0
+1906,20240715,105,Premium Support,5107,LATAM,Direct,Completed,21,120.0,252.0,2520.0
+1907,20241112,102,Analytics Pro,5158,north america,Marketplace,Cancelled,5,79.0,59.25,395.0
+1908,20240728,101,Analytics Starter,5063,EMEA,Marketplace,Completed,11,29.0,47.85,319.0
+1909,20241216,101,Analytics Starter,5190,LATAM,Marketplace,Cancelled,12,29.0,0.0,348.0
+1910,20240408,102,Analytics Pro,5185,emea ,Direct,Completed,15,79.0,59.25,1185.0
+1911,20241230,102,Analytics Pro,5075,north america,Direct,Completed,11,79.0,0.0,869.0
+1912,20241022,104,Data Connector Pack,5175, latam,Direct,Completed,15,15.0,0.0,225.0
+1913,20240824,105,Premium Support,5154,apac,Direct,Completed,21,120.0,0.0,2520.0
+1914,20240824,106,Embedded Dashboards,5191,North America,Marketplace,Completed,3,49.0,0.0,147.0
+1915,20240923,104,Data Connector Pack,5106,APAC,Marketplace,Cancelled,13,15.0,0.0,195.0
+1916,20240302,106,Embedded Dashboards,5165,North America,Partner,Completed,25,49.0,183.75,1225.0
+1917,20240131,103,Analytics Enterprise,5093,LATAM,Marketplace,Cancelled,13,199.0,0.0,2587.0
+1918,20241118,106,Embedded Dashboards,5031,north america,Direct,Completed,15,49.0,73.5,735.0
+1919,20241023,101,Analytics Starter,5093,LATAM,Marketplace,Completed,24,29.0,0.0,696.0
+1920,20240313,102,Analytics Pro,5067,north america,Partner,Completed,16,79.0,0.0,1264.0
+1921,20240822,106,Embedded Dashboards,5193,APAC,Partner,Completed,16,49.0,0.0,784.0
+1922,20241218,104,Data Connector Pack,5179,APAC,Marketplace,Completed,11,15.0,16.5,165.0
+1923,20241031,101,Analytics Starter,5037,APAC,Direct,Completed,25,29.0,0.0,725.0
+1924,20240708,105,Premium Support,5078,EMEA,Marketplace,Completed,12,120.0,72.0,1440.0
+1925,20240831,106,Embedded Dashboards,5039,EMEA,Direct,Cancelled,15,49.0,36.75,735.0
+1926,20240529,104,Data Connector Pack,5007,emea ,Marketplace,Completed,9,15.0,0.0,135.0
+1927,20240316,105,Premium Support,5093,LATAM,Partner,Cancelled,1,120.0,6.0,120.0
+1928,20240328,103,Analytics Enterprise,5150,apac,Marketplace,Completed,21,199.0,0.0,4179.0
+1929,20240712,104,Data Connector Pack,5134, latam,Direct,Completed,21,15.0,0.0,315.0
+1930,20240713,101,Analytics Starter,5087,emea ,Partner,Completed,22,29.0,0.0,638.0
+1931,20240424,102,Analytics Pro,5199,north america,Marketplace,Completed,9,79.0,106.65,711.0
+1932,20240701,104,Data Connector Pack,5163,North America,Marketplace,Cancelled,15,15.0,33.75,225.0
+1933,20240426,106,Embedded Dashboards,5170,North America,Partner,Completed,7,49.0,17.15,343.0
+1934,20240617,105,Premium Support,5141,north america,Direct,Completed,3,120.0,18.0,360.0
+1935,20241017,105,Premium Support,5065,EMEA,Marketplace,Completed,8,120.0,0.0,960.0
+1936,20240426,106,Embedded Dashboards,5045,North America,Marketplace,Completed,23,49.0,112.7,1127.0
+1937,20241009,103,Analytics Enterprise,5187,north america,Direct,Cancelled,3,199.0,0.0,597.0
+1938,20240604,101,Analytics Starter,5062, latam,Partner,Completed,7,29.0,0.0,203.0
+1939,20241001,101,Analytics Starter,5050, latam,Direct,Completed,11,29.0,0.0,319.0
+1940,20240212,104,Data Connector Pack,5138,emea ,Marketplace,Completed,7,15.0,0.0,105.0
+1941,20240602,105,Premium Support,5110,north america,Marketplace,Completed,1,120.0,18.0,120.0
+1942,20241125,102,Analytics Pro,5193, latam,Direct,Completed,19,79.0,225.15,1501.0
+1943,20240727,105,Premium Support,5161,EMEA,Partner,Cancelled,9,120.0,108.0,1080.0
+1944,20240904,105,Premium Support,5067,emea ,Partner,Completed,10,120.0,60.0,1200.0
+1945,20241213,105,Premium Support,5160, latam,Direct,Completed,17,120.0,102.0,2040.0
+1946,20240906,101,Analytics Starter,5120, latam,Direct,Completed,11,29.0,47.85,319.0
+1947,20240203,104,Data Connector Pack,5024, latam,Partner,Cancelled,22,15.0,16.5,330.0
+1948,20240403,102,Analytics Pro,5195,emea ,Direct,Completed,25,79.0,0.0,1975.0
+1949,20240913,103,Analytics Enterprise,5120,north america,Marketplace,Completed,11,199.0,328.35,2189.0
+1950,20241108,102,Analytics Pro,5082,EMEA,Direct,Completed,19,79.0,0.0,1501.0
+1951,20240328,102,Analytics Pro,5083, latam,Marketplace,Cancelled,20,79.0,0.0,1580.0
+1952,20240801,106,Embedded Dashboards,5067, latam,Partner,Completed,9,49.0,0.0,441.0
+1953,20240315,103,Analytics Enterprise,5190,apac,Partner,Completed,11,199.0,109.45,2189.0
+1954,20240805,105,Premium Support,5001,LATAM,Direct,Completed,13,120.0,156.0,1560.0
+1955,20240630,106,Embedded Dashboards,5196,APAC,Direct,Completed,5,49.0,24.5,245.0
+1956,20240416,106,Embedded Dashboards,5075,apac,Direct,Completed,23,49.0,56.35,1127.0
+1957,20240806,104,Data Connector Pack,5143,emea ,Direct,Cancelled,11,15.0,24.75,165.0
+1958,20240914,104,Data Connector Pack,5019,emea ,Direct,Completed,9,15.0,0.0,135.0
+1959,20240902,106,Embedded Dashboards,5011,LATAM,Marketplace,Completed,19,49.0,93.1,931.0
+1960,20240507,103,Analytics Enterprise,5096,North America,Direct,Completed,20,199.0,597.0,3980.0
+1961,20241123,103,Analytics Enterprise,5094, latam,Partner,Completed,9,199.0,268.65,1791.0
+1962,20240829,102,Analytics Pro,5083,LATAM,Direct,Completed,24,79.0,0.0,1896.0
+1963,20241028,103,Analytics Enterprise,5143,north america,Partner,Completed,19,199.0,0.0,3781.0
+1964,20240616,105,Premium Support,5142,APAC,Marketplace,Completed,18,120.0,108.0,2160.0
+1965,20240312,101,Analytics Starter,5092, latam,Marketplace,Completed,23,29.0,33.35,667.0
+1966,20240404,103,Analytics Enterprise,5117,apac,Partner,Completed,15,199.0,0.0,2985.0
+1967,20241212,106,Embedded Dashboards,5154,North America,Direct,Completed,9,49.0,22.05,441.0
+1968,20241124,104,Data Connector Pack,5124,North America,Marketplace,Completed,14,15.0,21.0,210.0
+1969,20240919,103,Analytics Enterprise,5111,North America,Marketplace,Completed,1,199.0,29.85,199.0
+1970,20241002,104,Data Connector Pack,5085,north america,Marketplace,Completed,10,15.0,22.5,150.0
+1971,20241016,101,Analytics Starter,5136,EMEA,Marketplace,Completed,18,29.0,0.0,522.0
+1972,20241020,104,Data Connector Pack,5192,north america,Marketplace,Completed,20,15.0,0.0,300.0
+1973,20240521,104,Data Connector Pack,5166,apac,Direct,Completed,15,15.0,0.0,225.0
+1974,20241127,105,Premium Support,5135,LATAM,Direct,Completed,11,120.0,132.0,1320.0
+1975,20241021,103,Analytics Enterprise,5099,North America,Direct,Completed,1,199.0,29.85,199.0
+1976,20240614,104,Data Connector Pack,5057,apac,Marketplace,Completed,5,15.0,3.75,75.0
+1977,20241130,106,Embedded Dashboards,5090,EMEA,Direct,Completed,7,49.0,51.45,343.0
+1978,20240415,103,Analytics Enterprise,5006,North America,Direct,Cancelled,6,199.0,0.0,1194.0
+1979,20240627,101,Analytics Starter,5058,emea ,Direct,Completed,11,29.0,15.95,319.0
+1980,20240324,104,Data Connector Pack,5055,apac,Direct,Completed,9,15.0,0.0,135.0
+1981,20240813,101,Analytics Starter,5113,emea ,Partner,Completed,13,29.0,0.0,377.0
+1982,20240816,104,Data Connector Pack,5052,LATAM,Marketplace,Completed,13,15.0,0.0,195.0
+1983,20240217,102,Analytics Pro,5185,north america,Direct,Completed,17,79.0,201.45,1343.0
+1984,20240302,104,Data Connector Pack,5091,apac,Partner,Completed,24,15.0,54.0,360.0
+1985,20240417,101,Analytics Starter,5122,APAC,Marketplace,Completed,17,29.0,24.65,493.0
+1986,20240821,101,Analytics Starter,5107,LATAM,Direct,Completed,1,29.0,2.9,29.0
+1987,20240703,103,Analytics Enterprise,5166,APAC,Direct,Completed,3,199.0,59.7,597.0
+1988,20241129,106,Embedded Dashboards,5004,APAC,Marketplace,Completed,13,49.0,63.7,637.0
+1989,20240124,102,Analytics Pro,5144,North America,Direct,Cancelled,8,79.0,0.0,632.0
+1990,20240320,102,Analytics Pro,5195,North America,Direct,Cancelled,23,79.0,181.7,1817.0
+1991,20240417,106,Embedded Dashboards,5095,LATAM,Direct,Completed,22,49.0,53.9,1078.0
+1992,20240329,102,Analytics Pro,5189,EMEA,Partner,Completed,17,79.0,0.0,1343.0
+1993,20240324,101,Analytics Starter,5078,LATAM,Marketplace,Completed,16,29.0,0.0,464.0
+1994,20240515,105,Premium Support,5006,apac,Direct,Completed,11,120.0,0.0,1320.0
+1995,20240118,106,Embedded Dashboards,5011,LATAM,Marketplace,Cancelled,5,49.0,24.5,245.0
+1996,20240327,102,Analytics Pro,5089,emea ,Direct,Completed,4,79.0,0.0,316.0
+1997,20240203,101,Analytics Starter,5106, latam,Direct,Cancelled,16,29.0,46.4,464.0
+1998,20241122,101,Analytics Starter,5120,APAC,Direct,Completed,10,29.0,29.0,290.0
+1999,20241202,105,Premium Support,5171,north america,Partner,Completed,12,120.0,216.0,1440.0
+2000,20241019,102,Analytics Pro,5131,EMEA,Direct,Completed,5,79.0,0.0,395.0
