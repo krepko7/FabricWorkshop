@@ -95,6 +95,10 @@ All relationships are **many‑to‑one** from the fact to each dimension, **sin
 
 > 💡 Because `dim_date` is referenced twice (assessment date and due date), create **two** relationships to it and mark one **inactive**; activate it in measures with `USERELATIONSHIP`.
 
+## Fabric Data Agent
+
+A ready-to-use grounding/instructions file for a **Microsoft Fabric Data Agent** is provided in [`data-agent-instructions.md`](data-agent-instructions.md). It describes every table and column, the join relationships, business definitions (compliance rate, open findings, overdue remediation, etc.), and example questions — paste it into the agent's **Instructions**.
+
 ## Using this data in the workshop
 
 Upload these CSVs to your Lakehouse and **Load to Tables** exactly as in [Module 02](../modules/02-ingest-data.md), then build a semantic model ([Module 03](../modules/03-semantic-model.md)) using the relationships above. It pairs especially well with:
