@@ -1,0 +1,6 @@
+StatusKey,StatusName,IsPassing,SortOrder
+1,Compliant,TRUE,1
+2,Partially Compliant,FALSE,2
+3,Non-Compliant,FALSE,3
+4,In Remediation,FALSE,4
+5,Not Assessed,FALSE,0

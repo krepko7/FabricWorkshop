@@ -1,0 +1,61 @@
+ControlKey,ControlCode,ControlName,FrameworkKey,ControlDomain,ControlType,IsAutomatable
+5001,CC1.1,Multi-Factor Authentication,1,Access Control,Detective,FALSE
+5002,CC2.2,Least Privilege Access Reviews,1,Encryption & Key Management,Corrective,TRUE
+5003,CC3.3,Data-at-Rest Encryption,1,Logging & Monitoring,Preventive,TRUE
+5004,CC4.4,Data-in-Transit Encryption,1,Risk Management,Detective,FALSE
+5005,CC5.5,Key Rotation,1,Incident Response,Corrective,TRUE
+5006,CC6.6,Centralized Audit Logging,1,Data Protection,Preventive,TRUE
+5007,CC7.7,Security Event Monitoring,1,Vendor Management,Detective,TRUE
+5008,CC1.8,Annual Risk Assessment,1,Business Continuity,Corrective,TRUE
+5009,CC2.9,Vendor Risk Due Diligence,1,Change Management,Preventive,FALSE
+5010,CC3.1,Incident Response Plan,1,Physical Security,Detective,TRUE
+5011,A.5.1,Breach Notification Process,2,Access Control,Corrective,FALSE
+5012,A.6.2,Data Retention & Disposal,2,Encryption & Key Management,Preventive,FALSE
+5013,A.7.3,Backup & Recovery Testing,2,Logging & Monitoring,Detective,FALSE
+5014,A.8.4,Change Approval Workflow,2,Risk Management,Corrective,FALSE
+5015,A.9.5,Vulnerability Scanning,2,Incident Response,Preventive,FALSE
+5016,A.10.6,Penetration Testing,2,Data Protection,Detective,TRUE
+5017,A.11.7,Security Awareness Training,2,Vendor Management,Corrective,TRUE
+5018,A.12.8,Physical Access Controls,2,Business Continuity,Preventive,TRUE
+5019,A.13.9,Network Segmentation,2,Change Management,Detective,FALSE
+5020,A.14.10,Endpoint Protection,2,Physical Security,Corrective,TRUE
+5021,§164.308(a)(1),Privacy Impact Assessment,3,Access Control,Preventive,TRUE
+5022,§164.309(a)(2),Data Subject Access Requests,3,Encryption & Key Management,Detective,FALSE
+5023,§164.310(a)(3),Secure SDLC Review,3,Logging & Monitoring,Corrective,TRUE
+5024,§164.311(a)(4),Configuration Hardening,3,Risk Management,Preventive,TRUE
+5025,§164.312(a)(5),Disaster Recovery Plan,3,Incident Response,Detective,TRUE
+5026,§164.308(a)(6),Multi-Factor Authentication,3,Data Protection,Corrective,TRUE
+5027,§164.309(a)(7),Least Privilege Access Reviews,3,Vendor Management,Preventive,TRUE
+5028,§164.310(a)(8),Data-at-Rest Encryption,3,Business Continuity,Detective,FALSE
+5029,§164.311(a)(1),Data-in-Transit Encryption,3,Change Management,Corrective,TRUE
+5030,§164.312(a)(2),Key Rotation,3,Physical Security,Preventive,TRUE
+5031,Art.5,Centralized Audit Logging,4,Access Control,Detective,TRUE
+5032,Art.6,Security Event Monitoring,4,Encryption & Key Management,Corrective,TRUE
+5033,Art.25,Annual Risk Assessment,4,Logging & Monitoring,Preventive,TRUE
+5034,Art.28,Vendor Risk Due Diligence,4,Risk Management,Detective,FALSE
+5035,Art.30,Incident Response Plan,4,Incident Response,Corrective,TRUE
+5036,Art.32,Breach Notification Process,4,Data Protection,Preventive,FALSE
+5037,Art.33,Data Retention & Disposal,4,Vendor Management,Detective,FALSE
+5038,Art.35,Backup & Recovery Testing,4,Business Continuity,Corrective,TRUE
+5039,Art.5,Change Approval Workflow,4,Change Management,Preventive,FALSE
+5040,Art.6,Vulnerability Scanning,4,Physical Security,Detective,TRUE
+5041,Req 1.1,Penetration Testing,5,Access Control,Corrective,TRUE
+5042,Req 2.2,Security Awareness Training,5,Encryption & Key Management,Preventive,FALSE
+5043,Req 3.3,Physical Access Controls,5,Logging & Monitoring,Detective,FALSE
+5044,Req 4.4,Network Segmentation,5,Risk Management,Corrective,TRUE
+5045,Req 5.5,Endpoint Protection,5,Incident Response,Preventive,FALSE
+5046,Req 6.6,Privacy Impact Assessment,5,Data Protection,Detective,TRUE
+5047,Req 7.1,Data Subject Access Requests,5,Vendor Management,Corrective,TRUE
+5048,Req 8.2,Secure SDLC Review,5,Business Continuity,Preventive,FALSE
+5049,Req 9.3,Configuration Hardening,5,Change Management,Detective,FALSE
+5050,Req 10.4,Disaster Recovery Plan,5,Physical Security,Corrective,TRUE
+5051,GV.1,Multi-Factor Authentication,6,Access Control,Preventive,TRUE
+5052,ID.2,Least Privilege Access Reviews,6,Encryption & Key Management,Detective,TRUE
+5053,PR.3,Data-at-Rest Encryption,6,Logging & Monitoring,Corrective,TRUE
+5054,DE.4,Data-in-Transit Encryption,6,Risk Management,Preventive,TRUE
+5055,RS.5,Key Rotation,6,Incident Response,Detective,TRUE
+5056,RC.1,Centralized Audit Logging,6,Data Protection,Corrective,FALSE
+5057,GV.2,Security Event Monitoring,6,Vendor Management,Preventive,FALSE
+5058,ID.3,Annual Risk Assessment,6,Business Continuity,Detective,TRUE
+5059,PR.4,Vendor Risk Due Diligence,6,Change Management,Corrective,TRUE
+5060,DE.5,Incident Response Plan,6,Physical Security,Preventive,FALSE

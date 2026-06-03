@@ -34,7 +34,7 @@ You work with **Contoso ISV Analytics**, an independent software vendor (ISV) th
 4. Securely **share curated data with its own customers** (data‑as‑a‑product).
 5. Let customers query that data from **ClickHouse Cloud**.
 
-The sample dataset lives in [`data/`](data/) — see [`data/README.md`](data/README.md) for the schema.
+The sample dataset lives in [`data/`](data/) — see [`data/README.md`](data/README.md) for the schema. A larger, multi‑dimension **compliance (GRC)** dataset is also provided in [`datafull/`](datafull/) for a more realistic star schema (1 fact + 8 dimensions) — see [`datafull/README.md`](datafull/README.md).
 
 ---
 
@@ -70,6 +70,10 @@ fabricworkshop/
 │   ├── date_dimension.csv     ← sample date dimension (2024)
 │   ├── sales_fact.csv         ← sample sales fact table
 │   └── README.md              ← data dictionary / schema
+├── datafull/                  ← richer compliance (GRC) star schema
+│   ├── fact_control_assessment.csv   ← fact (8,000 rows)
+│   ├── dim_*.csv              ← 8 dimensions (date, customer, framework, …)
+│   └── README.md              ← data dictionary / schema
 ├── modules/
 │   ├── 00-prerequisites.md
 │   ├── 01-getting-started.md
@@ -81,7 +85,8 @@ fabricworkshop/
 │   ├── 07-powerbi-copilot-optional.md
 │   └── 08-summary.md
 └── scripts/
-    └── generate_sample_data.py  ← regenerates the sample CSVs
+    ├── generate_sample_data.py  ← regenerates the simple sales CSVs
+    └── generate_datafull.py      ← regenerates the compliance (GRC) CSVs
 ```
 
 ---

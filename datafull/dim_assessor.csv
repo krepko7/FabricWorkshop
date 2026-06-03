@@ -1,0 +1,25 @@
+AssessorKey,AssessorName,Email,Role,Team,IsExternalAuditor
+701,Morgan Singh,morgan.singh@contoso-trust.com,Lead Auditor,Customer Success,FALSE
+702,Casey Nguyen,casey.nguyen@contoso-trust.com,Compliance Analyst,Audit,FALSE
+703,Morgan Yamamoto,morgan.yamamoto@contoso-trust.com,Lead Auditor,Security Assurance,FALSE
+704,Finley Andersson,finley.andersson@contoso-trust.com,Compliance Analyst,Security Assurance,TRUE
+705,Jordan Andersson,jordan.andersson@contoso-trust.com,Compliance Manager,Audit,FALSE
+706,Hayden Rossi,hayden.rossi@contoso-trust.com,Compliance Analyst,Privacy Office,FALSE
+707,Alex Park,alex.park@contoso-trust.com,GRC Consultant,Customer Success,FALSE
+708,Avery Garcia,avery.garcia@contoso-trust.com,Lead Auditor,Privacy Office,FALSE
+709,Alex Costa,alex.costa@contoso-trust.com,Lead Auditor,Privacy Office,FALSE
+710,Casey Nguyen,casey.nguyen2@contoso-trust.com,Compliance Manager,Audit,FALSE
+711,Morgan Costa,morgan.costa@contoso-trust.com,Compliance Analyst,Audit,FALSE
+712,Taylor Rossi,taylor.rossi@contoso-trust.com,Security Engineer,Security Assurance,TRUE
+713,Jamie Kowalski,jamie.kowalski@contoso-trust.com,Security Engineer,Customer Success,TRUE
+714,Kendall Chen,kendall.chen@contoso-trust.com,Security Engineer,Customer Success,FALSE
+715,Parker Müller,parker.müller@contoso-trust.com,Lead Auditor,Privacy Office,FALSE
+716,Casey Haas,casey.haas@contoso-trust.com,Compliance Analyst,Security Assurance,FALSE
+717,Sawyer Kowalski,sawyer.kowalski@contoso-trust.com,Security Engineer,Customer Success,TRUE
+718,Riley Dubois,riley.dubois@contoso-trust.com,Security Engineer,Customer Success,TRUE
+719,Parker Khan,parker.khan@contoso-trust.com,Compliance Manager,Privacy Office,FALSE
+720,Dakota Khan,dakota.khan@contoso-trust.com,Compliance Manager,Audit,FALSE
+721,Morgan Park,morgan.park@contoso-trust.com,Lead Auditor,Security Assurance,FALSE
+722,Skyler Khan,skyler.khan@contoso-trust.com,GRC Consultant,Customer Success,FALSE
+723,Kendall Park,kendall.park@contoso-trust.com,Security Engineer,Customer Success,TRUE
+724,Emerson Yamamoto,emerson.yamamoto@contoso-trust.com,GRC Consultant,Privacy Office,TRUE

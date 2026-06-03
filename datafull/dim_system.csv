@@ -1,0 +1,51 @@
+SystemKey,SystemName,SystemType,Environment,CloudProvider,Criticality,HostsPII
+9001,Audit Cloud,Cloud Storage,Development,AWS,High,TRUE
+9002,Reporting Web,Web Application,Production,GCP,Low,TRUE
+9003,Customer Portal Identity,Identity Provider,Production,On-Premises,Critical,TRUE
+9004,Vault Data,Data Warehouse,Production,Azure,Medium,TRUE
+9005,Payments Network,Network Device,Development,AWS,High,TRUE
+9006,Search Identity,Identity Provider,Production,Azure,Low,TRUE
+9007,Reporting Identity,Identity Provider,Production,GCP,High,FALSE
+9008,Identity Web,Web Application,Production,On-Premises,High,TRUE
+9009,Search API,API Service,Production,GCP,Medium,TRUE
+9010,Vault Network,Network Device,Production,GCP,High,FALSE
+9011,Customer Portal Data,Data Warehouse,Production,On-Premises,Medium,TRUE
+9012,Vault Web,Web Application,Production,GCP,Low,FALSE
+9013,Billing Database,Database,Production,AWS,Critical,TRUE
+9014,Customer Portal Database,Database,Production,Azure,High,TRUE
+9015,Analytics Data,Data Warehouse,Production,AWS,Low,TRUE
+9016,Gateway Network,Network Device,Production,GCP,Low,TRUE
+9017,Scheduler Data,Data Warehouse,Production,On-Premises,Critical,FALSE
+9018,Ingestion API,API Service,Production,Azure,Critical,TRUE
+9019,Vault Cloud,Cloud Storage,Staging,AWS,Medium,TRUE
+9020,Vault Cloud,Cloud Storage,Production,Azure,Medium,TRUE
+9021,Billing Identity,Identity Provider,Development,AWS,Medium,TRUE
+9022,Reporting Cloud,Cloud Storage,Production,Azure,Medium,TRUE
+9023,Ingestion Cloud,Cloud Storage,Staging,Azure,High,FALSE
+9024,Analytics Data,Data Warehouse,Production,On-Premises,Medium,TRUE
+9025,Search Network,Network Device,Production,Azure,Medium,FALSE
+9026,Reporting Container,Container Platform,Production,AWS,Medium,TRUE
+9027,Scheduler Identity,Identity Provider,Staging,AWS,Critical,TRUE
+9028,Scheduler Database,Database,Production,GCP,Medium,FALSE
+9029,Reporting API,API Service,Staging,GCP,Low,FALSE
+9030,Customer Portal Network,Network Device,Staging,Azure,Medium,TRUE
+9031,Catalog Identity,Identity Provider,Production,Azure,Medium,FALSE
+9032,Messaging Web,Web Application,Production,Azure,Medium,TRUE
+9033,Billing Cloud,Cloud Storage,Production,AWS,Medium,FALSE
+9034,Gateway Web,Web Application,Staging,Azure,Low,FALSE
+9035,Scheduler Web,Web Application,Development,GCP,High,TRUE
+9036,Notification Web,Web Application,Staging,Azure,Medium,FALSE
+9037,Scheduler Container,Container Platform,Production,Azure,Medium,FALSE
+9038,Billing Container,Container Platform,Production,Azure,High,TRUE
+9039,Notification Container,Container Platform,Production,Azure,Critical,FALSE
+9040,Ingestion Database,Database,Production,AWS,Medium,FALSE
+9041,Ingestion API,API Service,Production,AWS,Low,TRUE
+9042,Payments Container,Container Platform,Staging,On-Premises,Medium,FALSE
+9043,Notification Data,Data Warehouse,Development,Azure,Critical,FALSE
+9044,Payments Network,Network Device,Development,GCP,Medium,FALSE
+9045,Payments Cloud,Cloud Storage,Staging,GCP,Medium,TRUE
+9046,Analytics Cloud,Cloud Storage,Production,Azure,High,FALSE
+9047,Reporting Web,Web Application,Staging,On-Premises,Medium,FALSE
+9048,Notification Data,Data Warehouse,Staging,GCP,Low,TRUE
+9049,Billing API,API Service,Production,On-Premises,Critical,TRUE
+9050,Ingestion Container,Container Platform,Production,AWS,Critical,TRUE

@@ -1,0 +1,7 @@
+FrameworkKey,FrameworkName,Version,Category,Authority
+1,SOC 2,2017 TSC,Security & Trust,AICPA
+2,ISO/IEC 27001,2022,Information Security,ISO
+3,HIPAA,Security Rule,Healthcare Privacy,HHS
+4,GDPR,2016/679,Data Privacy,European Union
+5,PCI DSS,v4.0,Payment Security,PCI SSC
+6,NIST CSF,2.0,Cybersecurity,NIST

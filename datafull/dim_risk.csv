@@ -1,0 +1,5 @@
+RiskKey,RiskLevel,RiskScore,RiskGuidance
+1,Low,1,Acceptable with monitoring
+2,Medium,2,Mitigation recommended
+3,High,3,Mitigation required
+4,Critical,4,Immediate action required

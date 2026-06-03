@@ -1,0 +1,41 @@
+CustomerKey,CustomerName,Industry,Region,Country,CustomerTier,EmployeeCount,ContractStartDate,IsActive
+1001,Woodgrove Systems,Manufacturing,LATAM,Brazil,SMB,156,2023-12-25,TRUE
+1002,Fourth Coffee Partners,Government,LATAM,Mexico,Enterprise,36536,2021-05-18,FALSE
+1003,Adventure Partners,Government,EMEA,Netherlands,SMB,180,2023-01-25,TRUE
+1004,Wide World Corp,Education,North America,United States,SMB,101,2021-06-14,TRUE
+1005,Proseware Health,Government,LATAM,Brazil,Enterprise,53120,2020-05-28,TRUE
+1006,Wide World Holdings,Technology,LATAM,Brazil,Enterprise,15809,2021-08-12,TRUE
+1007,Lucerne Holdings,Technology,EMEA,France,SMB,104,2023-03-22,TRUE
+1008,Litware Health,Government,North America,United States,Enterprise,17477,2023-12-08,TRUE
+1009,Graphic Design Holdings,Education,APAC,Japan,SMB,71,2024-07-22,TRUE
+1010,Margie Labs,Energy,APAC,Singapore,Mid-Market,1145,2022-09-04,TRUE
+1011,VanArsdel Retail,Education,LATAM,Brazil,SMB,209,2020-10-22,TRUE
+1012,Coho Health,Financial Services,North America,United States,Mid-Market,2314,2021-11-20,TRUE
+1013,Litware Bank,Healthcare,LATAM,Brazil,SMB,172,2020-10-18,TRUE
+1014,Northwind Bank,Retail,EMEA,France,SMB,168,2021-01-04,TRUE
+1015,Litware Industries,Retail,EMEA,Netherlands,SMB,122,2023-11-15,TRUE
+1016,Contoso Sub Labs,Retail,LATAM,Mexico,Enterprise,51824,2021-05-13,TRUE
+1017,Wingtip Group,Healthcare,LATAM,Brazil,Mid-Market,1127,2021-09-14,TRUE
+1018,Fourth Coffee Group,Technology,LATAM,Brazil,SMB,77,2022-09-09,TRUE
+1019,Tailspin Labs,Energy,North America,Canada,SMB,61,2022-05-09,TRUE
+1020,Blue Yonder Holdings,Government,LATAM,Mexico,SMB,128,2020-02-04,TRUE
+1021,Fabrikam Corp,Government,EMEA,United Kingdom,Enterprise,38112,2022-04-04,TRUE
+1022,Woodgrove Holdings,Manufacturing,EMEA,Germany,SMB,131,2020-10-23,TRUE
+1023,VanArsdel Bank,Energy,EMEA,United Kingdom,SMB,166,2024-10-14,TRUE
+1024,Margie Holdings,Manufacturing,EMEA,France,SMB,101,2020-07-13,TRUE
+1025,Trey Retail,Manufacturing,EMEA,Germany,Mid-Market,1044,2023-10-10,TRUE
+1026,Lucerne Retail,Government,North America,Canada,SMB,92,2024-03-21,TRUE
+1027,Margie Systems,Manufacturing,EMEA,United Kingdom,SMB,67,2024-07-24,TRUE
+1028,Northwind Holdings,Financial Services,LATAM,Mexico,Mid-Market,1984,2020-12-05,TRUE
+1029,Fabrikam Systems,Education,EMEA,United Kingdom,Mid-Market,937,2024-04-28,TRUE
+1030,Tailspin Industries,Education,LATAM,Mexico,SMB,220,2024-05-05,TRUE
+1031,Woodgrove Retail,Education,North America,United States,SMB,195,2021-12-26,TRUE
+1032,Wide World Partners,Manufacturing,EMEA,France,Enterprise,27533,2021-01-20,TRUE
+1033,VanArsdel Systems,Education,APAC,Japan,SMB,209,2024-03-23,TRUE
+1034,Coho Systems,Education,EMEA,Germany,SMB,155,2024-11-04,TRUE
+1035,Margie Group,Energy,LATAM,Brazil,Mid-Market,378,2022-08-22,TRUE
+1036,Lucerne Industries,Technology,APAC,Japan,Mid-Market,514,2024-08-12,TRUE
+1037,Graphic Design Group,Education,APAC,Japan,Mid-Market,452,2021-12-04,TRUE
+1038,Blue Yonder Industries,Retail,North America,United States,Enterprise,46418,2024-09-22,TRUE
+1039,Blue Yonder Systems,Energy,APAC,Singapore,Mid-Market,1257,2021-11-24,TRUE
+1040,Wide World Health,Government,APAC,Singapore,SMB,108,2024-09-09,TRUE
